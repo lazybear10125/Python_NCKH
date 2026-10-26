@@ -1,0 +1,8 @@
+﻿Chuyến,Số tàu,Giờ xuất bến bình thường,Giờ xuất bến khi có sự cố,Độ chậm trễ thực tế (phút),Giãn cách thực tế (phút),Trạng thái
+012,03,07:12:00,07:22:00,10.0,16.0,Chậm trễ 10 phút
+013,05,07:18:00,07:26:30,8.5,4.5,Đang điều chỉnh
+014,07,07:24:00,07:31:00,7.0,4.5,Đang điều chỉnh
+015,09,07:30:00,07:36:00,6.0,5.0,Tiệm cận khôi phục
+016,01,07:36:00,07:42:00,6.0,6.0,Đã khôi phục
+017,03,07:42:00,07:48:00,6.0,6.0,Bình thường
+TỔNG / TRUNG BÌNH (TOTAL),5 đoàn,07:12 - 07:42,07:22 - 07:48,7.2,7.0,Khôi phục trạng thái cân bằng

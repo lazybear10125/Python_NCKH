@@ -1,0 +1,2689 @@
+﻿TripID,TrainID,Direction,StationIdx,StationName,ArrivalTime,DepartureTime,DwellSec
+1,Tàu 01,Outbound,0,Cát Linh,05:30:00,05:30:00,0
+1,Tàu 01,Outbound,1,La Thành,05:31:08,05:31:50,42
+1,Tàu 01,Outbound,2,Thái Hà,05:32:56,05:33:36,40
+1,Tàu 01,Outbound,3,Láng,05:34:47,05:35:32,45
+1,Tàu 01,Outbound,4,Thượng Đình,05:36:57,05:37:40,43
+1,Tàu 01,Outbound,5,Vành Đai 3,05:38:51,05:39:31,40
+1,Tàu 01,Outbound,6,Phùng Khoang,05:40:54,05:41:36,42
+1,Tàu 01,Outbound,7,Văn Quán,05:42:49,05:43:30,41
+1,Tàu 01,Outbound,8,Hà Đông,05:44:48,05:45:28,40
+1,Tàu 01,Outbound,9,La Khê,05:46:55,05:47:37,42
+1,Tàu 01,Outbound,10,Văn Khê,05:49:10,05:49:52,42
+1,Tàu 01,Outbound,11,Yên Nghĩa,05:51:42,05:52:18,36
+2,Tàu 02,Inbound,11,Yên Nghĩa,05:30:00,05:30:00,0
+2,Tàu 02,Inbound,10,Văn Khê,05:31:49,05:32:31,42
+2,Tàu 02,Inbound,9,La Khê,05:34:04,05:34:46,42
+2,Tàu 02,Inbound,8,Hà Đông,05:36:13,05:36:53,40
+2,Tàu 02,Inbound,7,Văn Quán,05:38:11,05:38:52,41
+2,Tàu 02,Inbound,6,Phùng Khoang,05:40:05,05:40:47,42
+2,Tàu 02,Inbound,5,Vành Đai 3,05:42:10,05:42:50,40
+2,Tàu 02,Inbound,4,Thượng Đình,05:44:01,05:44:44,43
+2,Tàu 02,Inbound,3,Láng,05:46:09,05:46:54,45
+2,Tàu 02,Inbound,2,Thái Hà,05:48:05,05:48:45,40
+2,Tàu 02,Inbound,1,La Thành,05:49:51,05:50:33,42
+2,Tàu 02,Inbound,0,Cát Linh,05:51:42,05:52:12,30
+3,Tàu 03,Outbound,0,Cát Linh,05:40:00,05:40:00,0
+3,Tàu 03,Outbound,1,La Thành,05:41:08,05:41:50,42
+3,Tàu 03,Outbound,2,Thái Hà,05:42:56,05:43:36,40
+3,Tàu 03,Outbound,3,Láng,05:44:47,05:45:32,45
+3,Tàu 03,Outbound,4,Thượng Đình,05:46:57,05:47:40,43
+3,Tàu 03,Outbound,5,Vành Đai 3,05:48:51,05:49:31,40
+3,Tàu 03,Outbound,6,Phùng Khoang,05:50:54,05:51:36,42
+3,Tàu 03,Outbound,7,Văn Quán,05:52:49,05:53:30,41
+3,Tàu 03,Outbound,8,Hà Đông,05:54:48,05:55:28,40
+3,Tàu 03,Outbound,9,La Khê,05:56:55,05:57:37,42
+3,Tàu 03,Outbound,10,Văn Khê,05:59:10,05:59:52,42
+3,Tàu 03,Outbound,11,Yên Nghĩa,06:01:42,06:02:18,36
+4,Tàu 04,Inbound,11,Yên Nghĩa,05:40:00,05:40:00,0
+4,Tàu 04,Inbound,10,Văn Khê,05:41:49,05:42:31,42
+4,Tàu 04,Inbound,9,La Khê,05:44:04,05:44:46,42
+4,Tàu 04,Inbound,8,Hà Đông,05:46:13,05:46:53,40
+4,Tàu 04,Inbound,7,Văn Quán,05:48:11,05:48:52,41
+4,Tàu 04,Inbound,6,Phùng Khoang,05:50:05,05:50:47,42
+4,Tàu 04,Inbound,5,Vành Đai 3,05:52:10,05:52:50,40
+4,Tàu 04,Inbound,4,Thượng Đình,05:54:01,05:54:44,43
+4,Tàu 04,Inbound,3,Láng,05:56:09,05:56:54,45
+4,Tàu 04,Inbound,2,Thái Hà,05:58:05,05:58:45,40
+4,Tàu 04,Inbound,1,La Thành,05:59:51,06:00:33,42
+4,Tàu 04,Inbound,0,Cát Linh,06:01:42,06:02:12,30
+5,Tàu 05,Outbound,0,Cát Linh,05:50:00,05:50:00,0
+5,Tàu 05,Outbound,1,La Thành,05:51:08,05:51:50,42
+5,Tàu 05,Outbound,2,Thái Hà,05:52:56,05:53:36,40
+5,Tàu 05,Outbound,3,Láng,05:54:47,05:55:32,45
+5,Tàu 05,Outbound,4,Thượng Đình,05:56:57,05:57:40,43
+5,Tàu 05,Outbound,5,Vành Đai 3,05:58:51,05:59:31,40
+5,Tàu 05,Outbound,6,Phùng Khoang,06:00:54,06:01:36,42
+5,Tàu 05,Outbound,7,Văn Quán,06:02:49,06:03:30,41
+5,Tàu 05,Outbound,8,Hà Đông,06:04:48,06:05:28,40
+5,Tàu 05,Outbound,9,La Khê,06:06:55,06:07:37,42
+5,Tàu 05,Outbound,10,Văn Khê,06:09:10,06:09:52,42
+5,Tàu 05,Outbound,11,Yên Nghĩa,06:11:42,06:12:18,36
+6,Tàu 06,Inbound,11,Yên Nghĩa,05:50:00,05:50:00,0
+6,Tàu 06,Inbound,10,Văn Khê,05:51:49,05:52:31,42
+6,Tàu 06,Inbound,9,La Khê,05:54:04,05:54:46,42
+6,Tàu 06,Inbound,8,Hà Đông,05:56:13,05:56:53,40
+6,Tàu 06,Inbound,7,Văn Quán,05:58:11,05:58:52,41
+6,Tàu 06,Inbound,6,Phùng Khoang,06:00:05,06:00:47,42
+6,Tàu 06,Inbound,5,Vành Đai 3,06:02:10,06:02:50,40
+6,Tàu 06,Inbound,4,Thượng Đình,06:04:01,06:04:44,43
+6,Tàu 06,Inbound,3,Láng,06:06:09,06:06:54,45
+6,Tàu 06,Inbound,2,Thái Hà,06:08:05,06:08:45,40
+6,Tàu 06,Inbound,1,La Thành,06:09:51,06:10:33,42
+6,Tàu 06,Inbound,0,Cát Linh,06:11:42,06:12:12,30
+7,Tàu 07,Outbound,0,Cát Linh,06:00:00,06:00:00,0
+7,Tàu 07,Outbound,1,La Thành,06:01:08,06:01:50,42
+7,Tàu 07,Outbound,2,Thái Hà,06:02:56,06:03:36,40
+7,Tàu 07,Outbound,3,Láng,06:04:47,06:05:32,45
+7,Tàu 07,Outbound,4,Thượng Đình,06:06:57,06:07:40,43
+7,Tàu 07,Outbound,5,Vành Đai 3,06:08:51,06:09:31,40
+7,Tàu 07,Outbound,6,Phùng Khoang,06:10:54,06:11:36,42
+7,Tàu 07,Outbound,7,Văn Quán,06:12:49,06:13:30,41
+7,Tàu 07,Outbound,8,Hà Đông,06:14:48,06:15:28,40
+7,Tàu 07,Outbound,9,La Khê,06:16:55,06:17:37,42
+7,Tàu 07,Outbound,10,Văn Khê,06:19:10,06:19:52,42
+7,Tàu 07,Outbound,11,Yên Nghĩa,06:21:42,06:22:18,36
+8,Tàu 08,Inbound,11,Yên Nghĩa,06:00:00,06:00:00,0
+8,Tàu 08,Inbound,10,Văn Khê,06:01:49,06:02:31,42
+8,Tàu 08,Inbound,9,La Khê,06:04:04,06:04:46,42
+8,Tàu 08,Inbound,8,Hà Đông,06:06:13,06:06:53,40
+8,Tàu 08,Inbound,7,Văn Quán,06:08:11,06:08:52,41
+8,Tàu 08,Inbound,6,Phùng Khoang,06:10:05,06:10:47,42
+8,Tàu 08,Inbound,5,Vành Đai 3,06:12:10,06:12:50,40
+8,Tàu 08,Inbound,4,Thượng Đình,06:14:01,06:14:44,43
+8,Tàu 08,Inbound,3,Láng,06:16:09,06:16:54,45
+8,Tàu 08,Inbound,2,Thái Hà,06:18:05,06:18:45,40
+8,Tàu 08,Inbound,1,La Thành,06:19:51,06:20:33,42
+8,Tàu 08,Inbound,0,Cát Linh,06:21:42,06:22:12,30
+9,Tàu 09,Outbound,0,Cát Linh,06:10:00,06:10:00,0
+9,Tàu 09,Outbound,1,La Thành,06:11:08,06:11:50,42
+9,Tàu 09,Outbound,2,Thái Hà,06:12:56,06:13:36,40
+9,Tàu 09,Outbound,3,Láng,06:14:47,06:15:32,45
+9,Tàu 09,Outbound,4,Thượng Đình,06:16:57,06:17:40,43
+9,Tàu 09,Outbound,5,Vành Đai 3,06:18:51,06:19:31,40
+9,Tàu 09,Outbound,6,Phùng Khoang,06:20:54,06:21:36,42
+9,Tàu 09,Outbound,7,Văn Quán,06:22:49,06:23:30,41
+9,Tàu 09,Outbound,8,Hà Đông,06:24:48,06:25:28,40
+9,Tàu 09,Outbound,9,La Khê,06:26:55,06:27:37,42
+9,Tàu 09,Outbound,10,Văn Khê,06:29:10,06:29:52,42
+9,Tàu 09,Outbound,11,Yên Nghĩa,06:31:42,06:32:18,36
+10,Tàu 10,Inbound,11,Yên Nghĩa,06:10:00,06:10:00,0
+10,Tàu 10,Inbound,10,Văn Khê,06:11:49,06:12:31,42
+10,Tàu 10,Inbound,9,La Khê,06:14:04,06:14:46,42
+10,Tàu 10,Inbound,8,Hà Đông,06:16:13,06:16:53,40
+10,Tàu 10,Inbound,7,Văn Quán,06:18:11,06:18:52,41
+10,Tàu 10,Inbound,6,Phùng Khoang,06:20:05,06:20:47,42
+10,Tàu 10,Inbound,5,Vành Đai 3,06:22:10,06:22:50,40
+10,Tàu 10,Inbound,4,Thượng Đình,06:24:01,06:24:44,43
+10,Tàu 10,Inbound,3,Láng,06:26:09,06:26:54,45
+10,Tàu 10,Inbound,2,Thái Hà,06:28:05,06:28:45,40
+10,Tàu 10,Inbound,1,La Thành,06:29:51,06:30:33,42
+10,Tàu 10,Inbound,0,Cát Linh,06:31:42,06:32:12,30
+11,Tàu 01,Outbound,0,Cát Linh,06:20:00,06:20:00,0
+11,Tàu 01,Outbound,1,La Thành,06:21:08,06:21:50,42
+11,Tàu 01,Outbound,2,Thái Hà,06:22:56,06:23:36,40
+11,Tàu 01,Outbound,3,Láng,06:24:47,06:25:32,45
+11,Tàu 01,Outbound,4,Thượng Đình,06:26:57,06:27:40,43
+11,Tàu 01,Outbound,5,Vành Đai 3,06:28:51,06:29:31,40
+11,Tàu 01,Outbound,6,Phùng Khoang,06:30:54,06:31:36,42
+11,Tàu 01,Outbound,7,Văn Quán,06:32:49,06:33:30,41
+11,Tàu 01,Outbound,8,Hà Đông,06:34:48,06:35:28,40
+11,Tàu 01,Outbound,9,La Khê,06:36:55,06:37:37,42
+11,Tàu 01,Outbound,10,Văn Khê,06:39:10,06:39:52,42
+11,Tàu 01,Outbound,11,Yên Nghĩa,06:41:42,06:42:18,36
+12,Tàu 02,Inbound,11,Yên Nghĩa,06:20:00,06:20:00,0
+12,Tàu 02,Inbound,10,Văn Khê,06:21:49,06:22:31,42
+12,Tàu 02,Inbound,9,La Khê,06:24:04,06:24:46,42
+12,Tàu 02,Inbound,8,Hà Đông,06:26:13,06:26:53,40
+12,Tàu 02,Inbound,7,Văn Quán,06:28:11,06:28:52,41
+12,Tàu 02,Inbound,6,Phùng Khoang,06:30:05,06:30:47,42
+12,Tàu 02,Inbound,5,Vành Đai 3,06:32:10,06:32:50,40
+12,Tàu 02,Inbound,4,Thượng Đình,06:34:01,06:34:44,43
+12,Tàu 02,Inbound,3,Láng,06:36:09,06:36:54,45
+12,Tàu 02,Inbound,2,Thái Hà,06:38:05,06:38:45,40
+12,Tàu 02,Inbound,1,La Thành,06:39:51,06:40:33,42
+12,Tàu 02,Inbound,0,Cát Linh,06:41:42,06:42:12,30
+13,Tàu 03,Outbound,0,Cát Linh,06:30:00,06:30:00,0
+13,Tàu 03,Outbound,1,La Thành,06:31:08,06:31:50,42
+13,Tàu 03,Outbound,2,Thái Hà,06:32:56,06:33:36,40
+13,Tàu 03,Outbound,3,Láng,06:34:47,06:35:32,45
+13,Tàu 03,Outbound,4,Thượng Đình,06:36:57,06:37:40,43
+13,Tàu 03,Outbound,5,Vành Đai 3,06:38:51,06:39:31,40
+13,Tàu 03,Outbound,6,Phùng Khoang,06:40:54,06:41:36,42
+13,Tàu 03,Outbound,7,Văn Quán,06:42:49,06:43:30,41
+13,Tàu 03,Outbound,8,Hà Đông,06:44:48,06:45:28,40
+13,Tàu 03,Outbound,9,La Khê,06:46:55,06:47:37,42
+13,Tàu 03,Outbound,10,Văn Khê,06:49:10,06:49:52,42
+13,Tàu 03,Outbound,11,Yên Nghĩa,06:51:42,06:52:18,36
+14,Tàu 04,Inbound,11,Yên Nghĩa,06:30:00,06:30:00,0
+14,Tàu 04,Inbound,10,Văn Khê,06:31:49,06:32:31,42
+14,Tàu 04,Inbound,9,La Khê,06:34:04,06:34:46,42
+14,Tàu 04,Inbound,8,Hà Đông,06:36:13,06:36:53,40
+14,Tàu 04,Inbound,7,Văn Quán,06:38:11,06:38:52,41
+14,Tàu 04,Inbound,6,Phùng Khoang,06:40:05,06:40:47,42
+14,Tàu 04,Inbound,5,Vành Đai 3,06:42:10,06:42:50,40
+14,Tàu 04,Inbound,4,Thượng Đình,06:44:01,06:44:44,43
+14,Tàu 04,Inbound,3,Láng,06:46:09,06:46:54,45
+14,Tàu 04,Inbound,2,Thái Hà,06:48:05,06:48:45,40
+14,Tàu 04,Inbound,1,La Thành,06:49:51,06:50:33,42
+14,Tàu 04,Inbound,0,Cát Linh,06:51:42,06:52:12,30
+15,Tàu 05,Outbound,0,Cát Linh,06:40:00,06:40:00,0
+15,Tàu 05,Outbound,1,La Thành,06:41:08,06:41:50,42
+15,Tàu 05,Outbound,2,Thái Hà,06:42:56,06:43:36,40
+15,Tàu 05,Outbound,3,Láng,06:44:47,06:45:32,45
+15,Tàu 05,Outbound,4,Thượng Đình,06:46:57,06:47:40,43
+15,Tàu 05,Outbound,5,Vành Đai 3,06:48:51,06:49:31,40
+15,Tàu 05,Outbound,6,Phùng Khoang,06:50:54,06:51:36,42
+15,Tàu 05,Outbound,7,Văn Quán,06:52:49,06:53:30,41
+15,Tàu 05,Outbound,8,Hà Đông,06:54:48,06:55:28,40
+15,Tàu 05,Outbound,9,La Khê,06:56:55,06:57:37,42
+15,Tàu 05,Outbound,10,Văn Khê,06:59:10,06:59:52,42
+15,Tàu 05,Outbound,11,Yên Nghĩa,07:01:42,07:02:18,36
+16,Tàu 06,Inbound,11,Yên Nghĩa,06:40:00,06:40:00,0
+16,Tàu 06,Inbound,10,Văn Khê,06:41:49,06:42:31,42
+16,Tàu 06,Inbound,9,La Khê,06:44:04,06:44:46,42
+16,Tàu 06,Inbound,8,Hà Đông,06:46:13,06:46:53,40
+16,Tàu 06,Inbound,7,Văn Quán,06:48:11,06:48:52,41
+16,Tàu 06,Inbound,6,Phùng Khoang,06:50:05,06:50:47,42
+16,Tàu 06,Inbound,5,Vành Đai 3,06:52:10,06:52:50,40
+16,Tàu 06,Inbound,4,Thượng Đình,06:54:01,06:54:44,43
+16,Tàu 06,Inbound,3,Láng,06:56:09,06:56:54,45
+16,Tàu 06,Inbound,2,Thái Hà,06:58:05,06:58:45,40
+16,Tàu 06,Inbound,1,La Thành,06:59:51,07:00:33,42
+16,Tàu 06,Inbound,0,Cát Linh,07:01:42,07:02:12,30
+17,Tàu 07,Outbound,0,Cát Linh,06:50:00,06:50:00,0
+17,Tàu 07,Outbound,1,La Thành,06:51:08,06:51:50,42
+17,Tàu 07,Outbound,2,Thái Hà,06:52:56,06:53:36,40
+17,Tàu 07,Outbound,3,Láng,06:54:47,06:55:32,45
+17,Tàu 07,Outbound,4,Thượng Đình,06:56:57,06:57:40,43
+17,Tàu 07,Outbound,5,Vành Đai 3,06:58:51,06:59:31,40
+17,Tàu 07,Outbound,6,Phùng Khoang,07:00:54,07:01:36,42
+17,Tàu 07,Outbound,7,Văn Quán,07:02:49,07:03:30,41
+17,Tàu 07,Outbound,8,Hà Đông,07:04:48,07:05:28,40
+17,Tàu 07,Outbound,9,La Khê,07:06:55,07:07:37,42
+17,Tàu 07,Outbound,10,Văn Khê,07:09:10,07:09:52,42
+17,Tàu 07,Outbound,11,Yên Nghĩa,07:11:42,07:12:18,36
+18,Tàu 08,Inbound,11,Yên Nghĩa,06:50:00,06:50:00,0
+18,Tàu 08,Inbound,10,Văn Khê,06:51:49,06:52:31,42
+18,Tàu 08,Inbound,9,La Khê,06:54:04,06:54:46,42
+18,Tàu 08,Inbound,8,Hà Đông,06:56:13,06:56:53,40
+18,Tàu 08,Inbound,7,Văn Quán,06:58:11,06:58:52,41
+18,Tàu 08,Inbound,6,Phùng Khoang,07:00:05,07:00:47,42
+18,Tàu 08,Inbound,5,Vành Đai 3,07:02:10,07:02:50,40
+18,Tàu 08,Inbound,4,Thượng Đình,07:04:01,07:04:44,43
+18,Tàu 08,Inbound,3,Láng,07:06:09,07:06:54,45
+18,Tàu 08,Inbound,2,Thái Hà,07:08:05,07:08:45,40
+18,Tàu 08,Inbound,1,La Thành,07:09:51,07:10:33,42
+18,Tàu 08,Inbound,0,Cát Linh,07:11:42,07:12:12,30
+19,Tàu 09,Outbound,0,Cát Linh,07:00:00,07:00:00,0
+19,Tàu 09,Outbound,1,La Thành,07:01:08,07:01:50,42
+19,Tàu 09,Outbound,2,Thái Hà,07:02:56,07:03:36,40
+19,Tàu 09,Outbound,3,Láng,07:04:47,07:05:32,45
+19,Tàu 09,Outbound,4,Thượng Đình,07:06:57,07:07:40,43
+19,Tàu 09,Outbound,5,Vành Đai 3,07:08:51,07:09:31,40
+19,Tàu 09,Outbound,6,Phùng Khoang,07:10:54,07:11:36,42
+19,Tàu 09,Outbound,7,Văn Quán,07:12:49,07:13:30,41
+19,Tàu 09,Outbound,8,Hà Đông,07:14:48,07:15:28,40
+19,Tàu 09,Outbound,9,La Khê,07:16:55,07:17:37,42
+19,Tàu 09,Outbound,10,Văn Khê,07:19:10,07:19:52,42
+19,Tàu 09,Outbound,11,Yên Nghĩa,07:21:42,07:22:18,36
+20,Tàu 10,Inbound,11,Yên Nghĩa,07:00:00,07:00:00,0
+20,Tàu 10,Inbound,10,Văn Khê,07:01:49,07:02:31,42
+20,Tàu 10,Inbound,9,La Khê,07:04:04,07:04:46,42
+20,Tàu 10,Inbound,8,Hà Đông,07:06:13,07:06:53,40
+20,Tàu 10,Inbound,7,Văn Quán,07:08:11,07:08:52,41
+20,Tàu 10,Inbound,6,Phùng Khoang,07:10:05,07:10:47,42
+20,Tàu 10,Inbound,5,Vành Đai 3,07:12:10,07:12:50,40
+20,Tàu 10,Inbound,4,Thượng Đình,07:14:01,07:14:44,43
+20,Tàu 10,Inbound,3,Láng,07:16:09,07:16:54,45
+20,Tàu 10,Inbound,2,Thái Hà,07:18:05,07:18:45,40
+20,Tàu 10,Inbound,1,La Thành,07:19:51,07:20:33,42
+20,Tàu 10,Inbound,0,Cát Linh,07:21:42,07:22:12,30
+21,Tàu 01,Outbound,0,Cát Linh,07:06:00,07:06:00,0
+21,Tàu 01,Outbound,1,La Thành,07:07:08,07:07:50,42
+21,Tàu 01,Outbound,2,Thái Hà,07:08:56,07:09:36,40
+21,Tàu 01,Outbound,3,Láng,07:10:47,07:11:32,45
+21,Tàu 01,Outbound,4,Thượng Đình,07:12:57,07:13:40,43
+21,Tàu 01,Outbound,5,Vành Đai 3,07:14:51,07:15:31,40
+21,Tàu 01,Outbound,6,Phùng Khoang,07:16:54,07:17:36,42
+21,Tàu 01,Outbound,7,Văn Quán,07:18:49,07:19:30,41
+21,Tàu 01,Outbound,8,Hà Đông,07:20:48,07:21:28,40
+21,Tàu 01,Outbound,9,La Khê,07:22:55,07:23:37,42
+21,Tàu 01,Outbound,10,Văn Khê,07:25:10,07:25:52,42
+21,Tàu 01,Outbound,11,Yên Nghĩa,07:27:42,07:28:18,36
+22,Tàu 02,Inbound,11,Yên Nghĩa,07:06:00,07:06:00,0
+22,Tàu 02,Inbound,10,Văn Khê,07:07:49,07:08:31,42
+22,Tàu 02,Inbound,9,La Khê,07:10:04,07:10:46,42
+22,Tàu 02,Inbound,8,Hà Đông,07:12:13,07:12:53,40
+22,Tàu 02,Inbound,7,Văn Quán,07:14:11,07:14:52,41
+22,Tàu 02,Inbound,6,Phùng Khoang,07:16:05,07:16:47,42
+22,Tàu 02,Inbound,5,Vành Đai 3,07:18:10,07:18:50,40
+22,Tàu 02,Inbound,4,Thượng Đình,07:20:01,07:20:44,43
+22,Tàu 02,Inbound,3,Láng,07:22:09,07:22:54,45
+22,Tàu 02,Inbound,2,Thái Hà,07:24:05,07:24:45,40
+22,Tàu 02,Inbound,1,La Thành,07:25:51,07:26:33,42
+22,Tàu 02,Inbound,0,Cát Linh,07:27:42,07:28:12,30
+23,Tàu 03,Outbound,0,Cát Linh,07:12:00,07:12:00,0
+23,Tàu 03,Outbound,1,La Thành,07:13:08,07:13:50,42
+23,Tàu 03,Outbound,2,Thái Hà,07:14:56,07:15:36,40
+23,Tàu 03,Outbound,3,Láng,07:16:47,07:17:32,45
+23,Tàu 03,Outbound,4,Thượng Đình,07:18:57,07:19:40,43
+23,Tàu 03,Outbound,5,Vành Đai 3,07:20:51,07:21:31,40
+23,Tàu 03,Outbound,6,Phùng Khoang,07:22:54,07:23:36,42
+23,Tàu 03,Outbound,7,Văn Quán,07:24:49,07:25:30,41
+23,Tàu 03,Outbound,8,Hà Đông,07:26:48,07:27:28,40
+23,Tàu 03,Outbound,9,La Khê,07:28:55,07:29:37,42
+23,Tàu 03,Outbound,10,Văn Khê,07:31:10,07:31:52,42
+23,Tàu 03,Outbound,11,Yên Nghĩa,07:33:42,07:34:18,36
+24,Tàu 04,Inbound,11,Yên Nghĩa,07:12:00,07:12:00,0
+24,Tàu 04,Inbound,10,Văn Khê,07:13:49,07:14:31,42
+24,Tàu 04,Inbound,9,La Khê,07:16:04,07:16:46,42
+24,Tàu 04,Inbound,8,Hà Đông,07:18:13,07:18:53,40
+24,Tàu 04,Inbound,7,Văn Quán,07:20:11,07:20:52,41
+24,Tàu 04,Inbound,6,Phùng Khoang,07:22:05,07:22:47,42
+24,Tàu 04,Inbound,5,Vành Đai 3,07:24:10,07:24:50,40
+24,Tàu 04,Inbound,4,Thượng Đình,07:26:01,07:26:44,43
+24,Tàu 04,Inbound,3,Láng,07:28:09,07:28:54,45
+24,Tàu 04,Inbound,2,Thái Hà,07:30:05,07:30:45,40
+24,Tàu 04,Inbound,1,La Thành,07:31:51,07:32:33,42
+24,Tàu 04,Inbound,0,Cát Linh,07:33:42,07:34:12,30
+25,Tàu 05,Outbound,0,Cát Linh,07:18:00,07:18:00,0
+25,Tàu 05,Outbound,1,La Thành,07:19:08,07:19:50,42
+25,Tàu 05,Outbound,2,Thái Hà,07:20:56,07:21:36,40
+25,Tàu 05,Outbound,3,Láng,07:22:47,07:23:32,45
+25,Tàu 05,Outbound,4,Thượng Đình,07:24:57,07:25:40,43
+25,Tàu 05,Outbound,5,Vành Đai 3,07:26:51,07:27:31,40
+25,Tàu 05,Outbound,6,Phùng Khoang,07:28:54,07:29:36,42
+25,Tàu 05,Outbound,7,Văn Quán,07:30:49,07:31:30,41
+25,Tàu 05,Outbound,8,Hà Đông,07:32:48,07:33:28,40
+25,Tàu 05,Outbound,9,La Khê,07:34:55,07:35:37,42
+25,Tàu 05,Outbound,10,Văn Khê,07:37:10,07:37:52,42
+25,Tàu 05,Outbound,11,Yên Nghĩa,07:39:42,07:40:18,36
+26,Tàu 06,Inbound,11,Yên Nghĩa,07:18:00,07:18:00,0
+26,Tàu 06,Inbound,10,Văn Khê,07:19:49,07:20:31,42
+26,Tàu 06,Inbound,9,La Khê,07:22:04,07:22:46,42
+26,Tàu 06,Inbound,8,Hà Đông,07:24:13,07:24:53,40
+26,Tàu 06,Inbound,7,Văn Quán,07:26:11,07:26:52,41
+26,Tàu 06,Inbound,6,Phùng Khoang,07:28:05,07:28:47,42
+26,Tàu 06,Inbound,5,Vành Đai 3,07:30:10,07:30:50,40
+26,Tàu 06,Inbound,4,Thượng Đình,07:32:01,07:32:44,43
+26,Tàu 06,Inbound,3,Láng,07:34:09,07:34:54,45
+26,Tàu 06,Inbound,2,Thái Hà,07:36:05,07:36:45,40
+26,Tàu 06,Inbound,1,La Thành,07:37:51,07:38:33,42
+26,Tàu 06,Inbound,0,Cát Linh,07:39:42,07:40:12,30
+27,Tàu 07,Outbound,0,Cát Linh,07:24:00,07:24:00,0
+27,Tàu 07,Outbound,1,La Thành,07:25:08,07:25:50,42
+27,Tàu 07,Outbound,2,Thái Hà,07:26:56,07:27:36,40
+27,Tàu 07,Outbound,3,Láng,07:28:47,07:29:32,45
+27,Tàu 07,Outbound,4,Thượng Đình,07:30:57,07:31:40,43
+27,Tàu 07,Outbound,5,Vành Đai 3,07:32:51,07:33:31,40
+27,Tàu 07,Outbound,6,Phùng Khoang,07:34:54,07:35:36,42
+27,Tàu 07,Outbound,7,Văn Quán,07:36:49,07:37:30,41
+27,Tàu 07,Outbound,8,Hà Đông,07:38:48,07:39:28,40
+27,Tàu 07,Outbound,9,La Khê,07:40:55,07:41:37,42
+27,Tàu 07,Outbound,10,Văn Khê,07:43:10,07:43:52,42
+27,Tàu 07,Outbound,11,Yên Nghĩa,07:45:42,07:46:18,36
+28,Tàu 08,Inbound,11,Yên Nghĩa,07:24:00,07:24:00,0
+28,Tàu 08,Inbound,10,Văn Khê,07:25:49,07:26:31,42
+28,Tàu 08,Inbound,9,La Khê,07:28:04,07:28:46,42
+28,Tàu 08,Inbound,8,Hà Đông,07:30:13,07:30:53,40
+28,Tàu 08,Inbound,7,Văn Quán,07:32:11,07:32:52,41
+28,Tàu 08,Inbound,6,Phùng Khoang,07:34:05,07:34:47,42
+28,Tàu 08,Inbound,5,Vành Đai 3,07:36:10,07:36:50,40
+28,Tàu 08,Inbound,4,Thượng Đình,07:38:01,07:38:44,43
+28,Tàu 08,Inbound,3,Láng,07:40:09,07:40:54,45
+28,Tàu 08,Inbound,2,Thái Hà,07:42:05,07:42:45,40
+28,Tàu 08,Inbound,1,La Thành,07:43:51,07:44:33,42
+28,Tàu 08,Inbound,0,Cát Linh,07:45:42,07:46:12,30
+29,Tàu 09,Outbound,0,Cát Linh,07:30:00,07:30:00,0
+29,Tàu 09,Outbound,1,La Thành,07:31:08,07:31:50,42
+29,Tàu 09,Outbound,2,Thái Hà,07:32:56,07:33:36,40
+29,Tàu 09,Outbound,3,Láng,07:34:47,07:35:32,45
+29,Tàu 09,Outbound,4,Thượng Đình,07:36:57,07:37:40,43
+29,Tàu 09,Outbound,5,Vành Đai 3,07:38:51,07:39:31,40
+29,Tàu 09,Outbound,6,Phùng Khoang,07:40:54,07:41:36,42
+29,Tàu 09,Outbound,7,Văn Quán,07:42:49,07:43:30,41
+29,Tàu 09,Outbound,8,Hà Đông,07:44:48,07:45:28,40
+29,Tàu 09,Outbound,9,La Khê,07:46:55,07:47:37,42
+29,Tàu 09,Outbound,10,Văn Khê,07:49:10,07:49:52,42
+29,Tàu 09,Outbound,11,Yên Nghĩa,07:51:42,07:52:18,36
+30,Tàu 10,Inbound,11,Yên Nghĩa,07:30:00,07:30:00,0
+30,Tàu 10,Inbound,10,Văn Khê,07:31:49,07:32:31,42
+30,Tàu 10,Inbound,9,La Khê,07:34:04,07:34:46,42
+30,Tàu 10,Inbound,8,Hà Đông,07:36:13,07:36:53,40
+30,Tàu 10,Inbound,7,Văn Quán,07:38:11,07:38:52,41
+30,Tàu 10,Inbound,6,Phùng Khoang,07:40:05,07:40:47,42
+30,Tàu 10,Inbound,5,Vành Đai 3,07:42:10,07:42:50,40
+30,Tàu 10,Inbound,4,Thượng Đình,07:44:01,07:44:44,43
+30,Tàu 10,Inbound,3,Láng,07:46:09,07:46:54,45
+30,Tàu 10,Inbound,2,Thái Hà,07:48:05,07:48:45,40
+30,Tàu 10,Inbound,1,La Thành,07:49:51,07:50:33,42
+30,Tàu 10,Inbound,0,Cát Linh,07:51:42,07:52:12,30
+31,Tàu 01,Outbound,0,Cát Linh,07:36:00,07:36:00,0
+31,Tàu 01,Outbound,1,La Thành,07:37:08,07:37:50,42
+31,Tàu 01,Outbound,2,Thái Hà,07:38:56,07:39:36,40
+31,Tàu 01,Outbound,3,Láng,07:40:47,07:41:32,45
+31,Tàu 01,Outbound,4,Thượng Đình,07:42:57,07:43:40,43
+31,Tàu 01,Outbound,5,Vành Đai 3,07:44:51,07:45:31,40
+31,Tàu 01,Outbound,6,Phùng Khoang,07:46:54,07:47:36,42
+31,Tàu 01,Outbound,7,Văn Quán,07:48:49,07:49:30,41
+31,Tàu 01,Outbound,8,Hà Đông,07:50:48,07:51:28,40
+31,Tàu 01,Outbound,9,La Khê,07:52:55,07:53:37,42
+31,Tàu 01,Outbound,10,Văn Khê,07:55:10,07:55:52,42
+31,Tàu 01,Outbound,11,Yên Nghĩa,07:57:42,07:58:18,36
+32,Tàu 02,Inbound,11,Yên Nghĩa,07:36:00,07:36:00,0
+32,Tàu 02,Inbound,10,Văn Khê,07:37:49,07:38:31,42
+32,Tàu 02,Inbound,9,La Khê,07:40:04,07:40:46,42
+32,Tàu 02,Inbound,8,Hà Đông,07:42:13,07:42:53,40
+32,Tàu 02,Inbound,7,Văn Quán,07:44:11,07:44:52,41
+32,Tàu 02,Inbound,6,Phùng Khoang,07:46:05,07:46:47,42
+32,Tàu 02,Inbound,5,Vành Đai 3,07:48:10,07:48:50,40
+32,Tàu 02,Inbound,4,Thượng Đình,07:50:01,07:50:44,43
+32,Tàu 02,Inbound,3,Láng,07:52:09,07:52:54,45
+32,Tàu 02,Inbound,2,Thái Hà,07:54:05,07:54:45,40
+32,Tàu 02,Inbound,1,La Thành,07:55:51,07:56:33,42
+32,Tàu 02,Inbound,0,Cát Linh,07:57:42,07:58:12,30
+33,Tàu 03,Outbound,0,Cát Linh,07:42:00,07:42:00,0
+33,Tàu 03,Outbound,1,La Thành,07:43:08,07:43:50,42
+33,Tàu 03,Outbound,2,Thái Hà,07:44:56,07:45:36,40
+33,Tàu 03,Outbound,3,Láng,07:46:47,07:47:32,45
+33,Tàu 03,Outbound,4,Thượng Đình,07:48:57,07:49:40,43
+33,Tàu 03,Outbound,5,Vành Đai 3,07:50:51,07:51:31,40
+33,Tàu 03,Outbound,6,Phùng Khoang,07:52:54,07:53:36,42
+33,Tàu 03,Outbound,7,Văn Quán,07:54:49,07:55:30,41
+33,Tàu 03,Outbound,8,Hà Đông,07:56:48,07:57:28,40
+33,Tàu 03,Outbound,9,La Khê,07:58:55,07:59:37,42
+33,Tàu 03,Outbound,10,Văn Khê,08:01:10,08:01:52,42
+33,Tàu 03,Outbound,11,Yên Nghĩa,08:03:42,08:04:18,36
+34,Tàu 04,Inbound,11,Yên Nghĩa,07:42:00,07:42:00,0
+34,Tàu 04,Inbound,10,Văn Khê,07:43:49,07:44:31,42
+34,Tàu 04,Inbound,9,La Khê,07:46:04,07:46:46,42
+34,Tàu 04,Inbound,8,Hà Đông,07:48:13,07:48:53,40
+34,Tàu 04,Inbound,7,Văn Quán,07:50:11,07:50:52,41
+34,Tàu 04,Inbound,6,Phùng Khoang,07:52:05,07:52:47,42
+34,Tàu 04,Inbound,5,Vành Đai 3,07:54:10,07:54:50,40
+34,Tàu 04,Inbound,4,Thượng Đình,07:56:01,07:56:44,43
+34,Tàu 04,Inbound,3,Láng,07:58:09,07:58:54,45
+34,Tàu 04,Inbound,2,Thái Hà,08:00:05,08:00:45,40
+34,Tàu 04,Inbound,1,La Thành,08:01:51,08:02:33,42
+34,Tàu 04,Inbound,0,Cát Linh,08:03:42,08:04:12,30
+35,Tàu 05,Outbound,0,Cát Linh,07:48:00,07:48:00,0
+35,Tàu 05,Outbound,1,La Thành,07:49:08,07:49:50,42
+35,Tàu 05,Outbound,2,Thái Hà,07:50:56,07:51:36,40
+35,Tàu 05,Outbound,3,Láng,07:52:47,07:53:32,45
+35,Tàu 05,Outbound,4,Thượng Đình,07:54:57,07:55:40,43
+35,Tàu 05,Outbound,5,Vành Đai 3,07:56:51,07:57:31,40
+35,Tàu 05,Outbound,6,Phùng Khoang,07:58:54,07:59:36,42
+35,Tàu 05,Outbound,7,Văn Quán,08:00:49,08:01:30,41
+35,Tàu 05,Outbound,8,Hà Đông,08:02:48,08:03:28,40
+35,Tàu 05,Outbound,9,La Khê,08:04:55,08:05:37,42
+35,Tàu 05,Outbound,10,Văn Khê,08:07:10,08:07:52,42
+35,Tàu 05,Outbound,11,Yên Nghĩa,08:09:42,08:10:18,36
+36,Tàu 06,Inbound,11,Yên Nghĩa,07:48:00,07:48:00,0
+36,Tàu 06,Inbound,10,Văn Khê,07:49:49,07:50:31,42
+36,Tàu 06,Inbound,9,La Khê,07:52:04,07:52:46,42
+36,Tàu 06,Inbound,8,Hà Đông,07:54:13,07:54:53,40
+36,Tàu 06,Inbound,7,Văn Quán,07:56:11,07:56:52,41
+36,Tàu 06,Inbound,6,Phùng Khoang,07:58:05,07:58:47,42
+36,Tàu 06,Inbound,5,Vành Đai 3,08:00:10,08:00:50,40
+36,Tàu 06,Inbound,4,Thượng Đình,08:02:01,08:02:44,43
+36,Tàu 06,Inbound,3,Láng,08:04:09,08:04:54,45
+36,Tàu 06,Inbound,2,Thái Hà,08:06:05,08:06:45,40
+36,Tàu 06,Inbound,1,La Thành,08:07:51,08:08:33,42
+36,Tàu 06,Inbound,0,Cát Linh,08:09:42,08:10:12,30
+37,Tàu 07,Outbound,0,Cát Linh,07:54:00,07:54:00,0
+37,Tàu 07,Outbound,1,La Thành,07:55:08,07:55:50,42
+37,Tàu 07,Outbound,2,Thái Hà,07:56:56,07:57:36,40
+37,Tàu 07,Outbound,3,Láng,07:58:47,07:59:32,45
+37,Tàu 07,Outbound,4,Thượng Đình,08:00:57,08:01:40,43
+37,Tàu 07,Outbound,5,Vành Đai 3,08:02:51,08:03:31,40
+37,Tàu 07,Outbound,6,Phùng Khoang,08:04:54,08:05:36,42
+37,Tàu 07,Outbound,7,Văn Quán,08:06:49,08:07:30,41
+37,Tàu 07,Outbound,8,Hà Đông,08:08:48,08:09:28,40
+37,Tàu 07,Outbound,9,La Khê,08:10:55,08:11:37,42
+37,Tàu 07,Outbound,10,Văn Khê,08:13:10,08:13:52,42
+37,Tàu 07,Outbound,11,Yên Nghĩa,08:15:42,08:16:18,36
+38,Tàu 08,Inbound,11,Yên Nghĩa,07:54:00,07:54:00,0
+38,Tàu 08,Inbound,10,Văn Khê,07:55:49,07:56:31,42
+38,Tàu 08,Inbound,9,La Khê,07:58:04,07:58:46,42
+38,Tàu 08,Inbound,8,Hà Đông,08:00:13,08:00:53,40
+38,Tàu 08,Inbound,7,Văn Quán,08:02:11,08:02:52,41
+38,Tàu 08,Inbound,6,Phùng Khoang,08:04:05,08:04:47,42
+38,Tàu 08,Inbound,5,Vành Đai 3,08:06:10,08:06:50,40
+38,Tàu 08,Inbound,4,Thượng Đình,08:08:01,08:08:44,43
+38,Tàu 08,Inbound,3,Láng,08:10:09,08:10:54,45
+38,Tàu 08,Inbound,2,Thái Hà,08:12:05,08:12:45,40
+38,Tàu 08,Inbound,1,La Thành,08:13:51,08:14:33,42
+38,Tàu 08,Inbound,0,Cát Linh,08:15:42,08:16:12,30
+39,Tàu 09,Outbound,0,Cát Linh,08:00:00,08:00:00,0
+39,Tàu 09,Outbound,1,La Thành,08:01:08,08:01:50,42
+39,Tàu 09,Outbound,2,Thái Hà,08:02:56,08:03:36,40
+39,Tàu 09,Outbound,3,Láng,08:04:47,08:05:32,45
+39,Tàu 09,Outbound,4,Thượng Đình,08:06:57,08:07:40,43
+39,Tàu 09,Outbound,5,Vành Đai 3,08:08:51,08:09:31,40
+39,Tàu 09,Outbound,6,Phùng Khoang,08:10:54,08:11:36,42
+39,Tàu 09,Outbound,7,Văn Quán,08:12:49,08:13:30,41
+39,Tàu 09,Outbound,8,Hà Đông,08:14:48,08:15:28,40
+39,Tàu 09,Outbound,9,La Khê,08:16:55,08:17:37,42
+39,Tàu 09,Outbound,10,Văn Khê,08:19:10,08:19:52,42
+39,Tàu 09,Outbound,11,Yên Nghĩa,08:21:42,08:22:18,36
+40,Tàu 10,Inbound,11,Yên Nghĩa,08:00:00,08:00:00,0
+40,Tàu 10,Inbound,10,Văn Khê,08:01:49,08:02:31,42
+40,Tàu 10,Inbound,9,La Khê,08:04:04,08:04:46,42
+40,Tàu 10,Inbound,8,Hà Đông,08:06:13,08:06:53,40
+40,Tàu 10,Inbound,7,Văn Quán,08:08:11,08:08:52,41
+40,Tàu 10,Inbound,6,Phùng Khoang,08:10:05,08:10:47,42
+40,Tàu 10,Inbound,5,Vành Đai 3,08:12:10,08:12:50,40
+40,Tàu 10,Inbound,4,Thượng Đình,08:14:01,08:14:44,43
+40,Tàu 10,Inbound,3,Láng,08:16:09,08:16:54,45
+40,Tàu 10,Inbound,2,Thái Hà,08:18:05,08:18:45,40
+40,Tàu 10,Inbound,1,La Thành,08:19:51,08:20:33,42
+40,Tàu 10,Inbound,0,Cát Linh,08:21:42,08:22:12,30
+41,Tàu 01,Outbound,0,Cát Linh,08:06:00,08:06:00,0
+41,Tàu 01,Outbound,1,La Thành,08:07:08,08:07:50,42
+41,Tàu 01,Outbound,2,Thái Hà,08:08:56,08:09:36,40
+41,Tàu 01,Outbound,3,Láng,08:10:47,08:11:32,45
+41,Tàu 01,Outbound,4,Thượng Đình,08:12:57,08:13:40,43
+41,Tàu 01,Outbound,5,Vành Đai 3,08:14:51,08:15:31,40
+41,Tàu 01,Outbound,6,Phùng Khoang,08:16:54,08:17:36,42
+41,Tàu 01,Outbound,7,Văn Quán,08:18:49,08:19:30,41
+41,Tàu 01,Outbound,8,Hà Đông,08:20:48,08:21:28,40
+41,Tàu 01,Outbound,9,La Khê,08:22:55,08:23:37,42
+41,Tàu 01,Outbound,10,Văn Khê,08:25:10,08:25:52,42
+41,Tàu 01,Outbound,11,Yên Nghĩa,08:27:42,08:28:18,36
+42,Tàu 02,Inbound,11,Yên Nghĩa,08:06:00,08:06:00,0
+42,Tàu 02,Inbound,10,Văn Khê,08:07:49,08:08:31,42
+42,Tàu 02,Inbound,9,La Khê,08:10:04,08:10:46,42
+42,Tàu 02,Inbound,8,Hà Đông,08:12:13,08:12:53,40
+42,Tàu 02,Inbound,7,Văn Quán,08:14:11,08:14:52,41
+42,Tàu 02,Inbound,6,Phùng Khoang,08:16:05,08:16:47,42
+42,Tàu 02,Inbound,5,Vành Đai 3,08:18:10,08:18:50,40
+42,Tàu 02,Inbound,4,Thượng Đình,08:20:01,08:20:44,43
+42,Tàu 02,Inbound,3,Láng,08:22:09,08:22:54,45
+42,Tàu 02,Inbound,2,Thái Hà,08:24:05,08:24:45,40
+42,Tàu 02,Inbound,1,La Thành,08:25:51,08:26:33,42
+42,Tàu 02,Inbound,0,Cát Linh,08:27:42,08:28:12,30
+43,Tàu 03,Outbound,0,Cát Linh,08:12:00,08:12:00,0
+43,Tàu 03,Outbound,1,La Thành,08:13:08,08:13:50,42
+43,Tàu 03,Outbound,2,Thái Hà,08:14:56,08:15:36,40
+43,Tàu 03,Outbound,3,Láng,08:16:47,08:17:32,45
+43,Tàu 03,Outbound,4,Thượng Đình,08:18:57,08:19:40,43
+43,Tàu 03,Outbound,5,Vành Đai 3,08:20:51,08:21:31,40
+43,Tàu 03,Outbound,6,Phùng Khoang,08:22:54,08:23:36,42
+43,Tàu 03,Outbound,7,Văn Quán,08:24:49,08:25:30,41
+43,Tàu 03,Outbound,8,Hà Đông,08:26:48,08:27:28,40
+43,Tàu 03,Outbound,9,La Khê,08:28:55,08:29:37,42
+43,Tàu 03,Outbound,10,Văn Khê,08:31:10,08:31:52,42
+43,Tàu 03,Outbound,11,Yên Nghĩa,08:33:42,08:34:18,36
+44,Tàu 04,Inbound,11,Yên Nghĩa,08:12:00,08:12:00,0
+44,Tàu 04,Inbound,10,Văn Khê,08:13:49,08:14:31,42
+44,Tàu 04,Inbound,9,La Khê,08:16:04,08:16:46,42
+44,Tàu 04,Inbound,8,Hà Đông,08:18:13,08:18:53,40
+44,Tàu 04,Inbound,7,Văn Quán,08:20:11,08:20:52,41
+44,Tàu 04,Inbound,6,Phùng Khoang,08:22:05,08:22:47,42
+44,Tàu 04,Inbound,5,Vành Đai 3,08:24:10,08:24:50,40
+44,Tàu 04,Inbound,4,Thượng Đình,08:26:01,08:26:44,43
+44,Tàu 04,Inbound,3,Láng,08:28:09,08:28:54,45
+44,Tàu 04,Inbound,2,Thái Hà,08:30:05,08:30:45,40
+44,Tàu 04,Inbound,1,La Thành,08:31:51,08:32:33,42
+44,Tàu 04,Inbound,0,Cát Linh,08:33:42,08:34:12,30
+45,Tàu 05,Outbound,0,Cát Linh,08:18:00,08:18:00,0
+45,Tàu 05,Outbound,1,La Thành,08:19:08,08:19:50,42
+45,Tàu 05,Outbound,2,Thái Hà,08:20:56,08:21:36,40
+45,Tàu 05,Outbound,3,Láng,08:22:47,08:23:32,45
+45,Tàu 05,Outbound,4,Thượng Đình,08:24:57,08:25:40,43
+45,Tàu 05,Outbound,5,Vành Đai 3,08:26:51,08:27:31,40
+45,Tàu 05,Outbound,6,Phùng Khoang,08:28:54,08:29:36,42
+45,Tàu 05,Outbound,7,Văn Quán,08:30:49,08:31:30,41
+45,Tàu 05,Outbound,8,Hà Đông,08:32:48,08:33:28,40
+45,Tàu 05,Outbound,9,La Khê,08:34:55,08:35:37,42
+45,Tàu 05,Outbound,10,Văn Khê,08:37:10,08:37:52,42
+45,Tàu 05,Outbound,11,Yên Nghĩa,08:39:42,08:40:18,36
+46,Tàu 06,Inbound,11,Yên Nghĩa,08:18:00,08:18:00,0
+46,Tàu 06,Inbound,10,Văn Khê,08:19:49,08:20:31,42
+46,Tàu 06,Inbound,9,La Khê,08:22:04,08:22:46,42
+46,Tàu 06,Inbound,8,Hà Đông,08:24:13,08:24:53,40
+46,Tàu 06,Inbound,7,Văn Quán,08:26:11,08:26:52,41
+46,Tàu 06,Inbound,6,Phùng Khoang,08:28:05,08:28:47,42
+46,Tàu 06,Inbound,5,Vành Đai 3,08:30:10,08:30:50,40
+46,Tàu 06,Inbound,4,Thượng Đình,08:32:01,08:32:44,43
+46,Tàu 06,Inbound,3,Láng,08:34:09,08:34:54,45
+46,Tàu 06,Inbound,2,Thái Hà,08:36:05,08:36:45,40
+46,Tàu 06,Inbound,1,La Thành,08:37:51,08:38:33,42
+46,Tàu 06,Inbound,0,Cát Linh,08:39:42,08:40:12,30
+47,Tàu 07,Outbound,0,Cát Linh,08:24:00,08:24:00,0
+47,Tàu 07,Outbound,1,La Thành,08:25:08,08:25:50,42
+47,Tàu 07,Outbound,2,Thái Hà,08:26:56,08:27:36,40
+47,Tàu 07,Outbound,3,Láng,08:28:47,08:29:32,45
+47,Tàu 07,Outbound,4,Thượng Đình,08:30:57,08:31:40,43
+47,Tàu 07,Outbound,5,Vành Đai 3,08:32:51,08:33:31,40
+47,Tàu 07,Outbound,6,Phùng Khoang,08:34:54,08:35:36,42
+47,Tàu 07,Outbound,7,Văn Quán,08:36:49,08:37:30,41
+47,Tàu 07,Outbound,8,Hà Đông,08:38:48,08:39:28,40
+47,Tàu 07,Outbound,9,La Khê,08:40:55,08:41:37,42
+47,Tàu 07,Outbound,10,Văn Khê,08:43:10,08:43:52,42
+47,Tàu 07,Outbound,11,Yên Nghĩa,08:45:42,08:46:18,36
+48,Tàu 08,Inbound,11,Yên Nghĩa,08:24:00,08:24:00,0
+48,Tàu 08,Inbound,10,Văn Khê,08:25:49,08:26:31,42
+48,Tàu 08,Inbound,9,La Khê,08:28:04,08:28:46,42
+48,Tàu 08,Inbound,8,Hà Đông,08:30:13,08:30:53,40
+48,Tàu 08,Inbound,7,Văn Quán,08:32:11,08:32:52,41
+48,Tàu 08,Inbound,6,Phùng Khoang,08:34:05,08:34:47,42
+48,Tàu 08,Inbound,5,Vành Đai 3,08:36:10,08:36:50,40
+48,Tàu 08,Inbound,4,Thượng Đình,08:38:01,08:38:44,43
+48,Tàu 08,Inbound,3,Láng,08:40:09,08:40:54,45
+48,Tàu 08,Inbound,2,Thái Hà,08:42:05,08:42:45,40
+48,Tàu 08,Inbound,1,La Thành,08:43:51,08:44:33,42
+48,Tàu 08,Inbound,0,Cát Linh,08:45:42,08:46:12,30
+49,Tàu 09,Outbound,0,Cát Linh,08:30:00,08:30:00,0
+49,Tàu 09,Outbound,1,La Thành,08:31:08,08:31:50,42
+49,Tàu 09,Outbound,2,Thái Hà,08:32:56,08:33:36,40
+49,Tàu 09,Outbound,3,Láng,08:34:47,08:35:32,45
+49,Tàu 09,Outbound,4,Thượng Đình,08:36:57,08:37:40,43
+49,Tàu 09,Outbound,5,Vành Đai 3,08:38:51,08:39:31,40
+49,Tàu 09,Outbound,6,Phùng Khoang,08:40:54,08:41:36,42
+49,Tàu 09,Outbound,7,Văn Quán,08:42:49,08:43:30,41
+49,Tàu 09,Outbound,8,Hà Đông,08:44:48,08:45:28,40
+49,Tàu 09,Outbound,9,La Khê,08:46:55,08:47:37,42
+49,Tàu 09,Outbound,10,Văn Khê,08:49:10,08:49:52,42
+49,Tàu 09,Outbound,11,Yên Nghĩa,08:51:42,08:52:18,36
+50,Tàu 10,Inbound,11,Yên Nghĩa,08:30:00,08:30:00,0
+50,Tàu 10,Inbound,10,Văn Khê,08:31:49,08:32:31,42
+50,Tàu 10,Inbound,9,La Khê,08:34:04,08:34:46,42
+50,Tàu 10,Inbound,8,Hà Đông,08:36:13,08:36:53,40
+50,Tàu 10,Inbound,7,Văn Quán,08:38:11,08:38:52,41
+50,Tàu 10,Inbound,6,Phùng Khoang,08:40:05,08:40:47,42
+50,Tàu 10,Inbound,5,Vành Đai 3,08:42:10,08:42:50,40
+50,Tàu 10,Inbound,4,Thượng Đình,08:44:01,08:44:44,43
+50,Tàu 10,Inbound,3,Láng,08:46:09,08:46:54,45
+50,Tàu 10,Inbound,2,Thái Hà,08:48:05,08:48:45,40
+50,Tàu 10,Inbound,1,La Thành,08:49:51,08:50:33,42
+50,Tàu 10,Inbound,0,Cát Linh,08:51:42,08:52:12,30
+51,Tàu 01,Outbound,0,Cát Linh,08:36:00,08:36:00,0
+51,Tàu 01,Outbound,1,La Thành,08:37:08,08:37:50,42
+51,Tàu 01,Outbound,2,Thái Hà,08:38:56,08:39:36,40
+51,Tàu 01,Outbound,3,Láng,08:40:47,08:41:32,45
+51,Tàu 01,Outbound,4,Thượng Đình,08:42:57,08:43:40,43
+51,Tàu 01,Outbound,5,Vành Đai 3,08:44:51,08:45:31,40
+51,Tàu 01,Outbound,6,Phùng Khoang,08:46:54,08:47:36,42
+51,Tàu 01,Outbound,7,Văn Quán,08:48:49,08:49:30,41
+51,Tàu 01,Outbound,8,Hà Đông,08:50:48,08:51:28,40
+51,Tàu 01,Outbound,9,La Khê,08:52:55,08:53:37,42
+51,Tàu 01,Outbound,10,Văn Khê,08:55:10,08:55:52,42
+51,Tàu 01,Outbound,11,Yên Nghĩa,08:57:42,08:58:18,36
+52,Tàu 02,Inbound,11,Yên Nghĩa,08:36:00,08:36:00,0
+52,Tàu 02,Inbound,10,Văn Khê,08:37:49,08:38:31,42
+52,Tàu 02,Inbound,9,La Khê,08:40:04,08:40:46,42
+52,Tàu 02,Inbound,8,Hà Đông,08:42:13,08:42:53,40
+52,Tàu 02,Inbound,7,Văn Quán,08:44:11,08:44:52,41
+52,Tàu 02,Inbound,6,Phùng Khoang,08:46:05,08:46:47,42
+52,Tàu 02,Inbound,5,Vành Đai 3,08:48:10,08:48:50,40
+52,Tàu 02,Inbound,4,Thượng Đình,08:50:01,08:50:44,43
+52,Tàu 02,Inbound,3,Láng,08:52:09,08:52:54,45
+52,Tàu 02,Inbound,2,Thái Hà,08:54:05,08:54:45,40
+52,Tàu 02,Inbound,1,La Thành,08:55:51,08:56:33,42
+52,Tàu 02,Inbound,0,Cát Linh,08:57:42,08:58:12,30
+53,Tàu 03,Outbound,0,Cát Linh,08:46:00,08:46:00,0
+53,Tàu 03,Outbound,1,La Thành,08:47:08,08:47:50,42
+53,Tàu 03,Outbound,2,Thái Hà,08:48:56,08:49:36,40
+53,Tàu 03,Outbound,3,Láng,08:50:47,08:51:32,45
+53,Tàu 03,Outbound,4,Thượng Đình,08:52:57,08:53:40,43
+53,Tàu 03,Outbound,5,Vành Đai 3,08:54:51,08:55:31,40
+53,Tàu 03,Outbound,6,Phùng Khoang,08:56:54,08:57:36,42
+53,Tàu 03,Outbound,7,Văn Quán,08:58:49,08:59:30,41
+53,Tàu 03,Outbound,8,Hà Đông,09:00:48,09:01:28,40
+53,Tàu 03,Outbound,9,La Khê,09:02:55,09:03:37,42
+53,Tàu 03,Outbound,10,Văn Khê,09:05:10,09:05:52,42
+53,Tàu 03,Outbound,11,Yên Nghĩa,09:07:42,09:08:18,36
+54,Tàu 04,Inbound,11,Yên Nghĩa,08:46:00,08:46:00,0
+54,Tàu 04,Inbound,10,Văn Khê,08:47:49,08:48:31,42
+54,Tàu 04,Inbound,9,La Khê,08:50:04,08:50:46,42
+54,Tàu 04,Inbound,8,Hà Đông,08:52:13,08:52:53,40
+54,Tàu 04,Inbound,7,Văn Quán,08:54:11,08:54:52,41
+54,Tàu 04,Inbound,6,Phùng Khoang,08:56:05,08:56:47,42
+54,Tàu 04,Inbound,5,Vành Đai 3,08:58:10,08:58:50,40
+54,Tàu 04,Inbound,4,Thượng Đình,09:00:01,09:00:44,43
+54,Tàu 04,Inbound,3,Láng,09:02:09,09:02:54,45
+54,Tàu 04,Inbound,2,Thái Hà,09:04:05,09:04:45,40
+54,Tàu 04,Inbound,1,La Thành,09:05:51,09:06:33,42
+54,Tàu 04,Inbound,0,Cát Linh,09:07:42,09:08:12,30
+55,Tàu 05,Outbound,0,Cát Linh,08:56:00,08:56:00,0
+55,Tàu 05,Outbound,1,La Thành,08:57:08,08:57:50,42
+55,Tàu 05,Outbound,2,Thái Hà,08:58:56,08:59:36,40
+55,Tàu 05,Outbound,3,Láng,09:00:47,09:01:32,45
+55,Tàu 05,Outbound,4,Thượng Đình,09:02:57,09:03:40,43
+55,Tàu 05,Outbound,5,Vành Đai 3,09:04:51,09:05:31,40
+55,Tàu 05,Outbound,6,Phùng Khoang,09:06:54,09:07:36,42
+55,Tàu 05,Outbound,7,Văn Quán,09:08:49,09:09:30,41
+55,Tàu 05,Outbound,8,Hà Đông,09:10:48,09:11:28,40
+55,Tàu 05,Outbound,9,La Khê,09:12:55,09:13:37,42
+55,Tàu 05,Outbound,10,Văn Khê,09:15:10,09:15:52,42
+55,Tàu 05,Outbound,11,Yên Nghĩa,09:17:42,09:18:18,36
+56,Tàu 06,Inbound,11,Yên Nghĩa,08:56:00,08:56:00,0
+56,Tàu 06,Inbound,10,Văn Khê,08:57:49,08:58:31,42
+56,Tàu 06,Inbound,9,La Khê,09:00:04,09:00:46,42
+56,Tàu 06,Inbound,8,Hà Đông,09:02:13,09:02:53,40
+56,Tàu 06,Inbound,7,Văn Quán,09:04:11,09:04:52,41
+56,Tàu 06,Inbound,6,Phùng Khoang,09:06:05,09:06:47,42
+56,Tàu 06,Inbound,5,Vành Đai 3,09:08:10,09:08:50,40
+56,Tàu 06,Inbound,4,Thượng Đình,09:10:01,09:10:44,43
+56,Tàu 06,Inbound,3,Láng,09:12:09,09:12:54,45
+56,Tàu 06,Inbound,2,Thái Hà,09:14:05,09:14:45,40
+56,Tàu 06,Inbound,1,La Thành,09:15:51,09:16:33,42
+56,Tàu 06,Inbound,0,Cát Linh,09:17:42,09:18:12,30
+57,Tàu 07,Outbound,0,Cát Linh,09:06:00,09:06:00,0
+57,Tàu 07,Outbound,1,La Thành,09:07:08,09:07:50,42
+57,Tàu 07,Outbound,2,Thái Hà,09:08:56,09:09:36,40
+57,Tàu 07,Outbound,3,Láng,09:10:47,09:11:32,45
+57,Tàu 07,Outbound,4,Thượng Đình,09:12:57,09:13:40,43
+57,Tàu 07,Outbound,5,Vành Đai 3,09:14:51,09:15:31,40
+57,Tàu 07,Outbound,6,Phùng Khoang,09:16:54,09:17:36,42
+57,Tàu 07,Outbound,7,Văn Quán,09:18:49,09:19:30,41
+57,Tàu 07,Outbound,8,Hà Đông,09:20:48,09:21:28,40
+57,Tàu 07,Outbound,9,La Khê,09:22:55,09:23:37,42
+57,Tàu 07,Outbound,10,Văn Khê,09:25:10,09:25:52,42
+57,Tàu 07,Outbound,11,Yên Nghĩa,09:27:42,09:28:18,36
+58,Tàu 08,Inbound,11,Yên Nghĩa,09:06:00,09:06:00,0
+58,Tàu 08,Inbound,10,Văn Khê,09:07:49,09:08:31,42
+58,Tàu 08,Inbound,9,La Khê,09:10:04,09:10:46,42
+58,Tàu 08,Inbound,8,Hà Đông,09:12:13,09:12:53,40
+58,Tàu 08,Inbound,7,Văn Quán,09:14:11,09:14:52,41
+58,Tàu 08,Inbound,6,Phùng Khoang,09:16:05,09:16:47,42
+58,Tàu 08,Inbound,5,Vành Đai 3,09:18:10,09:18:50,40
+58,Tàu 08,Inbound,4,Thượng Đình,09:20:01,09:20:44,43
+58,Tàu 08,Inbound,3,Láng,09:22:09,09:22:54,45
+58,Tàu 08,Inbound,2,Thái Hà,09:24:05,09:24:45,40
+58,Tàu 08,Inbound,1,La Thành,09:25:51,09:26:33,42
+58,Tàu 08,Inbound,0,Cát Linh,09:27:42,09:28:12,30
+59,Tàu 09,Outbound,0,Cát Linh,09:16:00,09:16:00,0
+59,Tàu 09,Outbound,1,La Thành,09:17:08,09:17:50,42
+59,Tàu 09,Outbound,2,Thái Hà,09:18:56,09:19:36,40
+59,Tàu 09,Outbound,3,Láng,09:20:47,09:21:32,45
+59,Tàu 09,Outbound,4,Thượng Đình,09:22:57,09:23:40,43
+59,Tàu 09,Outbound,5,Vành Đai 3,09:24:51,09:25:31,40
+59,Tàu 09,Outbound,6,Phùng Khoang,09:26:54,09:27:36,42
+59,Tàu 09,Outbound,7,Văn Quán,09:28:49,09:29:30,41
+59,Tàu 09,Outbound,8,Hà Đông,09:30:48,09:31:28,40
+59,Tàu 09,Outbound,9,La Khê,09:32:55,09:33:37,42
+59,Tàu 09,Outbound,10,Văn Khê,09:35:10,09:35:52,42
+59,Tàu 09,Outbound,11,Yên Nghĩa,09:37:42,09:38:18,36
+60,Tàu 10,Inbound,11,Yên Nghĩa,09:16:00,09:16:00,0
+60,Tàu 10,Inbound,10,Văn Khê,09:17:49,09:18:31,42
+60,Tàu 10,Inbound,9,La Khê,09:20:04,09:20:46,42
+60,Tàu 10,Inbound,8,Hà Đông,09:22:13,09:22:53,40
+60,Tàu 10,Inbound,7,Văn Quán,09:24:11,09:24:52,41
+60,Tàu 10,Inbound,6,Phùng Khoang,09:26:05,09:26:47,42
+60,Tàu 10,Inbound,5,Vành Đai 3,09:28:10,09:28:50,40
+60,Tàu 10,Inbound,4,Thượng Đình,09:30:01,09:30:44,43
+60,Tàu 10,Inbound,3,Láng,09:32:09,09:32:54,45
+60,Tàu 10,Inbound,2,Thái Hà,09:34:05,09:34:45,40
+60,Tàu 10,Inbound,1,La Thành,09:35:51,09:36:33,42
+60,Tàu 10,Inbound,0,Cát Linh,09:37:42,09:38:12,30
+61,Tàu 01,Outbound,0,Cát Linh,09:26:00,09:26:00,0
+61,Tàu 01,Outbound,1,La Thành,09:27:08,09:27:50,42
+61,Tàu 01,Outbound,2,Thái Hà,09:28:56,09:29:36,40
+61,Tàu 01,Outbound,3,Láng,09:30:47,09:31:32,45
+61,Tàu 01,Outbound,4,Thượng Đình,09:32:57,09:33:40,43
+61,Tàu 01,Outbound,5,Vành Đai 3,09:34:51,09:35:31,40
+61,Tàu 01,Outbound,6,Phùng Khoang,09:36:54,09:37:36,42
+61,Tàu 01,Outbound,7,Văn Quán,09:38:49,09:39:30,41
+61,Tàu 01,Outbound,8,Hà Đông,09:40:48,09:41:28,40
+61,Tàu 01,Outbound,9,La Khê,09:42:55,09:43:37,42
+61,Tàu 01,Outbound,10,Văn Khê,09:45:10,09:45:52,42
+61,Tàu 01,Outbound,11,Yên Nghĩa,09:47:42,09:48:18,36
+62,Tàu 02,Inbound,11,Yên Nghĩa,09:26:00,09:26:00,0
+62,Tàu 02,Inbound,10,Văn Khê,09:27:49,09:28:31,42
+62,Tàu 02,Inbound,9,La Khê,09:30:04,09:30:46,42
+62,Tàu 02,Inbound,8,Hà Đông,09:32:13,09:32:53,40
+62,Tàu 02,Inbound,7,Văn Quán,09:34:11,09:34:52,41
+62,Tàu 02,Inbound,6,Phùng Khoang,09:36:05,09:36:47,42
+62,Tàu 02,Inbound,5,Vành Đai 3,09:38:10,09:38:50,40
+62,Tàu 02,Inbound,4,Thượng Đình,09:40:01,09:40:44,43
+62,Tàu 02,Inbound,3,Láng,09:42:09,09:42:54,45
+62,Tàu 02,Inbound,2,Thái Hà,09:44:05,09:44:45,40
+62,Tàu 02,Inbound,1,La Thành,09:45:51,09:46:33,42
+62,Tàu 02,Inbound,0,Cát Linh,09:47:42,09:48:12,30
+63,Tàu 03,Outbound,0,Cát Linh,09:36:00,09:36:00,0
+63,Tàu 03,Outbound,1,La Thành,09:37:08,09:37:50,42
+63,Tàu 03,Outbound,2,Thái Hà,09:38:56,09:39:36,40
+63,Tàu 03,Outbound,3,Láng,09:40:47,09:41:32,45
+63,Tàu 03,Outbound,4,Thượng Đình,09:42:57,09:43:40,43
+63,Tàu 03,Outbound,5,Vành Đai 3,09:44:51,09:45:31,40
+63,Tàu 03,Outbound,6,Phùng Khoang,09:46:54,09:47:36,42
+63,Tàu 03,Outbound,7,Văn Quán,09:48:49,09:49:30,41
+63,Tàu 03,Outbound,8,Hà Đông,09:50:48,09:51:28,40
+63,Tàu 03,Outbound,9,La Khê,09:52:55,09:53:37,42
+63,Tàu 03,Outbound,10,Văn Khê,09:55:10,09:55:52,42
+63,Tàu 03,Outbound,11,Yên Nghĩa,09:57:42,09:58:18,36
+64,Tàu 04,Inbound,11,Yên Nghĩa,09:36:00,09:36:00,0
+64,Tàu 04,Inbound,10,Văn Khê,09:37:49,09:38:31,42
+64,Tàu 04,Inbound,9,La Khê,09:40:04,09:40:46,42
+64,Tàu 04,Inbound,8,Hà Đông,09:42:13,09:42:53,40
+64,Tàu 04,Inbound,7,Văn Quán,09:44:11,09:44:52,41
+64,Tàu 04,Inbound,6,Phùng Khoang,09:46:05,09:46:47,42
+64,Tàu 04,Inbound,5,Vành Đai 3,09:48:10,09:48:50,40
+64,Tàu 04,Inbound,4,Thượng Đình,09:50:01,09:50:44,43
+64,Tàu 04,Inbound,3,Láng,09:52:09,09:52:54,45
+64,Tàu 04,Inbound,2,Thái Hà,09:54:05,09:54:45,40
+64,Tàu 04,Inbound,1,La Thành,09:55:51,09:56:33,42
+64,Tàu 04,Inbound,0,Cát Linh,09:57:42,09:58:12,30
+65,Tàu 05,Outbound,0,Cát Linh,09:46:00,09:46:00,0
+65,Tàu 05,Outbound,1,La Thành,09:47:08,09:47:50,42
+65,Tàu 05,Outbound,2,Thái Hà,09:48:56,09:49:36,40
+65,Tàu 05,Outbound,3,Láng,09:50:47,09:51:32,45
+65,Tàu 05,Outbound,4,Thượng Đình,09:52:57,09:53:40,43
+65,Tàu 05,Outbound,5,Vành Đai 3,09:54:51,09:55:31,40
+65,Tàu 05,Outbound,6,Phùng Khoang,09:56:54,09:57:36,42
+65,Tàu 05,Outbound,7,Văn Quán,09:58:49,09:59:30,41
+65,Tàu 05,Outbound,8,Hà Đông,10:00:48,10:01:28,40
+65,Tàu 05,Outbound,9,La Khê,10:02:55,10:03:37,42
+65,Tàu 05,Outbound,10,Văn Khê,10:05:10,10:05:52,42
+65,Tàu 05,Outbound,11,Yên Nghĩa,10:07:42,10:08:18,36
+66,Tàu 06,Inbound,11,Yên Nghĩa,09:46:00,09:46:00,0
+66,Tàu 06,Inbound,10,Văn Khê,09:47:49,09:48:31,42
+66,Tàu 06,Inbound,9,La Khê,09:50:04,09:50:46,42
+66,Tàu 06,Inbound,8,Hà Đông,09:52:13,09:52:53,40
+66,Tàu 06,Inbound,7,Văn Quán,09:54:11,09:54:52,41
+66,Tàu 06,Inbound,6,Phùng Khoang,09:56:05,09:56:47,42
+66,Tàu 06,Inbound,5,Vành Đai 3,09:58:10,09:58:50,40
+66,Tàu 06,Inbound,4,Thượng Đình,10:00:01,10:00:44,43
+66,Tàu 06,Inbound,3,Láng,10:02:09,10:02:54,45
+66,Tàu 06,Inbound,2,Thái Hà,10:04:05,10:04:45,40
+66,Tàu 06,Inbound,1,La Thành,10:05:51,10:06:33,42
+66,Tàu 06,Inbound,0,Cát Linh,10:07:42,10:08:12,30
+67,Tàu 07,Outbound,0,Cát Linh,09:56:00,09:56:00,0
+67,Tàu 07,Outbound,1,La Thành,09:57:08,09:57:50,42
+67,Tàu 07,Outbound,2,Thái Hà,09:58:56,09:59:36,40
+67,Tàu 07,Outbound,3,Láng,10:00:47,10:01:32,45
+67,Tàu 07,Outbound,4,Thượng Đình,10:02:57,10:03:40,43
+67,Tàu 07,Outbound,5,Vành Đai 3,10:04:51,10:05:31,40
+67,Tàu 07,Outbound,6,Phùng Khoang,10:06:54,10:07:36,42
+67,Tàu 07,Outbound,7,Văn Quán,10:08:49,10:09:30,41
+67,Tàu 07,Outbound,8,Hà Đông,10:10:48,10:11:28,40
+67,Tàu 07,Outbound,9,La Khê,10:12:55,10:13:37,42
+67,Tàu 07,Outbound,10,Văn Khê,10:15:10,10:15:52,42
+67,Tàu 07,Outbound,11,Yên Nghĩa,10:17:42,10:18:18,36
+68,Tàu 08,Inbound,11,Yên Nghĩa,09:56:00,09:56:00,0
+68,Tàu 08,Inbound,10,Văn Khê,09:57:49,09:58:31,42
+68,Tàu 08,Inbound,9,La Khê,10:00:04,10:00:46,42
+68,Tàu 08,Inbound,8,Hà Đông,10:02:13,10:02:53,40
+68,Tàu 08,Inbound,7,Văn Quán,10:04:11,10:04:52,41
+68,Tàu 08,Inbound,6,Phùng Khoang,10:06:05,10:06:47,42
+68,Tàu 08,Inbound,5,Vành Đai 3,10:08:10,10:08:50,40
+68,Tàu 08,Inbound,4,Thượng Đình,10:10:01,10:10:44,43
+68,Tàu 08,Inbound,3,Láng,10:12:09,10:12:54,45
+68,Tàu 08,Inbound,2,Thái Hà,10:14:05,10:14:45,40
+68,Tàu 08,Inbound,1,La Thành,10:15:51,10:16:33,42
+68,Tàu 08,Inbound,0,Cát Linh,10:17:42,10:18:12,30
+69,Tàu 09,Outbound,0,Cát Linh,10:06:00,10:06:00,0
+69,Tàu 09,Outbound,1,La Thành,10:07:08,10:07:50,42
+69,Tàu 09,Outbound,2,Thái Hà,10:08:56,10:09:36,40
+69,Tàu 09,Outbound,3,Láng,10:10:47,10:11:32,45
+69,Tàu 09,Outbound,4,Thượng Đình,10:12:57,10:13:40,43
+69,Tàu 09,Outbound,5,Vành Đai 3,10:14:51,10:15:31,40
+69,Tàu 09,Outbound,6,Phùng Khoang,10:16:54,10:17:36,42
+69,Tàu 09,Outbound,7,Văn Quán,10:18:49,10:19:30,41
+69,Tàu 09,Outbound,8,Hà Đông,10:20:48,10:21:28,40
+69,Tàu 09,Outbound,9,La Khê,10:22:55,10:23:37,42
+69,Tàu 09,Outbound,10,Văn Khê,10:25:10,10:25:52,42
+69,Tàu 09,Outbound,11,Yên Nghĩa,10:27:42,10:28:18,36
+70,Tàu 10,Inbound,11,Yên Nghĩa,10:06:00,10:06:00,0
+70,Tàu 10,Inbound,10,Văn Khê,10:07:49,10:08:31,42
+70,Tàu 10,Inbound,9,La Khê,10:10:04,10:10:46,42
+70,Tàu 10,Inbound,8,Hà Đông,10:12:13,10:12:53,40
+70,Tàu 10,Inbound,7,Văn Quán,10:14:11,10:14:52,41
+70,Tàu 10,Inbound,6,Phùng Khoang,10:16:05,10:16:47,42
+70,Tàu 10,Inbound,5,Vành Đai 3,10:18:10,10:18:50,40
+70,Tàu 10,Inbound,4,Thượng Đình,10:20:01,10:20:44,43
+70,Tàu 10,Inbound,3,Láng,10:22:09,10:22:54,45
+70,Tàu 10,Inbound,2,Thái Hà,10:24:05,10:24:45,40
+70,Tàu 10,Inbound,1,La Thành,10:25:51,10:26:33,42
+70,Tàu 10,Inbound,0,Cát Linh,10:27:42,10:28:12,30
+71,Tàu 01,Outbound,0,Cát Linh,10:16:00,10:16:00,0
+71,Tàu 01,Outbound,1,La Thành,10:17:08,10:17:50,42
+71,Tàu 01,Outbound,2,Thái Hà,10:18:56,10:19:36,40
+71,Tàu 01,Outbound,3,Láng,10:20:47,10:21:32,45
+71,Tàu 01,Outbound,4,Thượng Đình,10:22:57,10:23:40,43
+71,Tàu 01,Outbound,5,Vành Đai 3,10:24:51,10:25:31,40
+71,Tàu 01,Outbound,6,Phùng Khoang,10:26:54,10:27:36,42
+71,Tàu 01,Outbound,7,Văn Quán,10:28:49,10:29:30,41
+71,Tàu 01,Outbound,8,Hà Đông,10:30:48,10:31:28,40
+71,Tàu 01,Outbound,9,La Khê,10:32:55,10:33:37,42
+71,Tàu 01,Outbound,10,Văn Khê,10:35:10,10:35:52,42
+71,Tàu 01,Outbound,11,Yên Nghĩa,10:37:42,10:38:18,36
+72,Tàu 02,Inbound,11,Yên Nghĩa,10:16:00,10:16:00,0
+72,Tàu 02,Inbound,10,Văn Khê,10:17:49,10:18:31,42
+72,Tàu 02,Inbound,9,La Khê,10:20:04,10:20:46,42
+72,Tàu 02,Inbound,8,Hà Đông,10:22:13,10:22:53,40
+72,Tàu 02,Inbound,7,Văn Quán,10:24:11,10:24:52,41
+72,Tàu 02,Inbound,6,Phùng Khoang,10:26:05,10:26:47,42
+72,Tàu 02,Inbound,5,Vành Đai 3,10:28:10,10:28:50,40
+72,Tàu 02,Inbound,4,Thượng Đình,10:30:01,10:30:44,43
+72,Tàu 02,Inbound,3,Láng,10:32:09,10:32:54,45
+72,Tàu 02,Inbound,2,Thái Hà,10:34:05,10:34:45,40
+72,Tàu 02,Inbound,1,La Thành,10:35:51,10:36:33,42
+72,Tàu 02,Inbound,0,Cát Linh,10:37:42,10:38:12,30
+73,Tàu 03,Outbound,0,Cát Linh,10:26:00,10:26:00,0
+73,Tàu 03,Outbound,1,La Thành,10:27:08,10:27:50,42
+73,Tàu 03,Outbound,2,Thái Hà,10:28:56,10:29:36,40
+73,Tàu 03,Outbound,3,Láng,10:30:47,10:31:32,45
+73,Tàu 03,Outbound,4,Thượng Đình,10:32:57,10:33:40,43
+73,Tàu 03,Outbound,5,Vành Đai 3,10:34:51,10:35:31,40
+73,Tàu 03,Outbound,6,Phùng Khoang,10:36:54,10:37:36,42
+73,Tàu 03,Outbound,7,Văn Quán,10:38:49,10:39:30,41
+73,Tàu 03,Outbound,8,Hà Đông,10:40:48,10:41:28,40
+73,Tàu 03,Outbound,9,La Khê,10:42:55,10:43:37,42
+73,Tàu 03,Outbound,10,Văn Khê,10:45:10,10:45:52,42
+73,Tàu 03,Outbound,11,Yên Nghĩa,10:47:42,10:48:18,36
+74,Tàu 04,Inbound,11,Yên Nghĩa,10:26:00,10:26:00,0
+74,Tàu 04,Inbound,10,Văn Khê,10:27:49,10:28:31,42
+74,Tàu 04,Inbound,9,La Khê,10:30:04,10:30:46,42
+74,Tàu 04,Inbound,8,Hà Đông,10:32:13,10:32:53,40
+74,Tàu 04,Inbound,7,Văn Quán,10:34:11,10:34:52,41
+74,Tàu 04,Inbound,6,Phùng Khoang,10:36:05,10:36:47,42
+74,Tàu 04,Inbound,5,Vành Đai 3,10:38:10,10:38:50,40
+74,Tàu 04,Inbound,4,Thượng Đình,10:40:01,10:40:44,43
+74,Tàu 04,Inbound,3,Láng,10:42:09,10:42:54,45
+74,Tàu 04,Inbound,2,Thái Hà,10:44:05,10:44:45,40
+74,Tàu 04,Inbound,1,La Thành,10:45:51,10:46:33,42
+74,Tàu 04,Inbound,0,Cát Linh,10:47:42,10:48:12,30
+75,Tàu 05,Outbound,0,Cát Linh,10:36:00,10:36:00,0
+75,Tàu 05,Outbound,1,La Thành,10:37:08,10:37:50,42
+75,Tàu 05,Outbound,2,Thái Hà,10:38:56,10:39:36,40
+75,Tàu 05,Outbound,3,Láng,10:40:47,10:41:32,45
+75,Tàu 05,Outbound,4,Thượng Đình,10:42:57,10:43:40,43
+75,Tàu 05,Outbound,5,Vành Đai 3,10:44:51,10:45:31,40
+75,Tàu 05,Outbound,6,Phùng Khoang,10:46:54,10:47:36,42
+75,Tàu 05,Outbound,7,Văn Quán,10:48:49,10:49:30,41
+75,Tàu 05,Outbound,8,Hà Đông,10:50:48,10:51:28,40
+75,Tàu 05,Outbound,9,La Khê,10:52:55,10:53:37,42
+75,Tàu 05,Outbound,10,Văn Khê,10:55:10,10:55:52,42
+75,Tàu 05,Outbound,11,Yên Nghĩa,10:57:42,10:58:18,36
+76,Tàu 06,Inbound,11,Yên Nghĩa,10:36:00,10:36:00,0
+76,Tàu 06,Inbound,10,Văn Khê,10:37:49,10:38:31,42
+76,Tàu 06,Inbound,9,La Khê,10:40:04,10:40:46,42
+76,Tàu 06,Inbound,8,Hà Đông,10:42:13,10:42:53,40
+76,Tàu 06,Inbound,7,Văn Quán,10:44:11,10:44:52,41
+76,Tàu 06,Inbound,6,Phùng Khoang,10:46:05,10:46:47,42
+76,Tàu 06,Inbound,5,Vành Đai 3,10:48:10,10:48:50,40
+76,Tàu 06,Inbound,4,Thượng Đình,10:50:01,10:50:44,43
+76,Tàu 06,Inbound,3,Láng,10:52:09,10:52:54,45
+76,Tàu 06,Inbound,2,Thái Hà,10:54:05,10:54:45,40
+76,Tàu 06,Inbound,1,La Thành,10:55:51,10:56:33,42
+76,Tàu 06,Inbound,0,Cát Linh,10:57:42,10:58:12,30
+77,Tàu 07,Outbound,0,Cát Linh,10:46:00,10:46:00,0
+77,Tàu 07,Outbound,1,La Thành,10:47:08,10:47:50,42
+77,Tàu 07,Outbound,2,Thái Hà,10:48:56,10:49:36,40
+77,Tàu 07,Outbound,3,Láng,10:50:47,10:51:32,45
+77,Tàu 07,Outbound,4,Thượng Đình,10:52:57,10:53:40,43
+77,Tàu 07,Outbound,5,Vành Đai 3,10:54:51,10:55:31,40
+77,Tàu 07,Outbound,6,Phùng Khoang,10:56:54,10:57:36,42
+77,Tàu 07,Outbound,7,Văn Quán,10:58:49,10:59:30,41
+77,Tàu 07,Outbound,8,Hà Đông,11:00:48,11:01:28,40
+77,Tàu 07,Outbound,9,La Khê,11:02:55,11:03:37,42
+77,Tàu 07,Outbound,10,Văn Khê,11:05:10,11:05:52,42
+77,Tàu 07,Outbound,11,Yên Nghĩa,11:07:42,11:08:18,36
+78,Tàu 08,Inbound,11,Yên Nghĩa,10:46:00,10:46:00,0
+78,Tàu 08,Inbound,10,Văn Khê,10:47:49,10:48:31,42
+78,Tàu 08,Inbound,9,La Khê,10:50:04,10:50:46,42
+78,Tàu 08,Inbound,8,Hà Đông,10:52:13,10:52:53,40
+78,Tàu 08,Inbound,7,Văn Quán,10:54:11,10:54:52,41
+78,Tàu 08,Inbound,6,Phùng Khoang,10:56:05,10:56:47,42
+78,Tàu 08,Inbound,5,Vành Đai 3,10:58:10,10:58:50,40
+78,Tàu 08,Inbound,4,Thượng Đình,11:00:01,11:00:44,43
+78,Tàu 08,Inbound,3,Láng,11:02:09,11:02:54,45
+78,Tàu 08,Inbound,2,Thái Hà,11:04:05,11:04:45,40
+78,Tàu 08,Inbound,1,La Thành,11:05:51,11:06:33,42
+78,Tàu 08,Inbound,0,Cát Linh,11:07:42,11:08:12,30
+79,Tàu 09,Outbound,0,Cát Linh,10:56:00,10:56:00,0
+79,Tàu 09,Outbound,1,La Thành,10:57:08,10:57:50,42
+79,Tàu 09,Outbound,2,Thái Hà,10:58:56,10:59:36,40
+79,Tàu 09,Outbound,3,Láng,11:00:47,11:01:32,45
+79,Tàu 09,Outbound,4,Thượng Đình,11:02:57,11:03:40,43
+79,Tàu 09,Outbound,5,Vành Đai 3,11:04:51,11:05:31,40
+79,Tàu 09,Outbound,6,Phùng Khoang,11:06:54,11:07:36,42
+79,Tàu 09,Outbound,7,Văn Quán,11:08:49,11:09:30,41
+79,Tàu 09,Outbound,8,Hà Đông,11:10:48,11:11:28,40
+79,Tàu 09,Outbound,9,La Khê,11:12:55,11:13:37,42
+79,Tàu 09,Outbound,10,Văn Khê,11:15:10,11:15:52,42
+79,Tàu 09,Outbound,11,Yên Nghĩa,11:17:42,11:18:18,36
+80,Tàu 10,Inbound,11,Yên Nghĩa,10:56:00,10:56:00,0
+80,Tàu 10,Inbound,10,Văn Khê,10:57:49,10:58:31,42
+80,Tàu 10,Inbound,9,La Khê,11:00:04,11:00:46,42
+80,Tàu 10,Inbound,8,Hà Đông,11:02:13,11:02:53,40
+80,Tàu 10,Inbound,7,Văn Quán,11:04:11,11:04:52,41
+80,Tàu 10,Inbound,6,Phùng Khoang,11:06:05,11:06:47,42
+80,Tàu 10,Inbound,5,Vành Đai 3,11:08:10,11:08:50,40
+80,Tàu 10,Inbound,4,Thượng Đình,11:10:01,11:10:44,43
+80,Tàu 10,Inbound,3,Láng,11:12:09,11:12:54,45
+80,Tàu 10,Inbound,2,Thái Hà,11:14:05,11:14:45,40
+80,Tàu 10,Inbound,1,La Thành,11:15:51,11:16:33,42
+80,Tàu 10,Inbound,0,Cát Linh,11:17:42,11:18:12,30
+81,Tàu 01,Outbound,0,Cát Linh,11:06:00,11:06:00,0
+81,Tàu 01,Outbound,1,La Thành,11:07:08,11:07:50,42
+81,Tàu 01,Outbound,2,Thái Hà,11:08:56,11:09:36,40
+81,Tàu 01,Outbound,3,Láng,11:10:47,11:11:32,45
+81,Tàu 01,Outbound,4,Thượng Đình,11:12:57,11:13:40,43
+81,Tàu 01,Outbound,5,Vành Đai 3,11:14:51,11:15:31,40
+81,Tàu 01,Outbound,6,Phùng Khoang,11:16:54,11:17:36,42
+81,Tàu 01,Outbound,7,Văn Quán,11:18:49,11:19:30,41
+81,Tàu 01,Outbound,8,Hà Đông,11:20:48,11:21:28,40
+81,Tàu 01,Outbound,9,La Khê,11:22:55,11:23:37,42
+81,Tàu 01,Outbound,10,Văn Khê,11:25:10,11:25:52,42
+81,Tàu 01,Outbound,11,Yên Nghĩa,11:27:42,11:28:18,36
+82,Tàu 02,Inbound,11,Yên Nghĩa,11:06:00,11:06:00,0
+82,Tàu 02,Inbound,10,Văn Khê,11:07:49,11:08:31,42
+82,Tàu 02,Inbound,9,La Khê,11:10:04,11:10:46,42
+82,Tàu 02,Inbound,8,Hà Đông,11:12:13,11:12:53,40
+82,Tàu 02,Inbound,7,Văn Quán,11:14:11,11:14:52,41
+82,Tàu 02,Inbound,6,Phùng Khoang,11:16:05,11:16:47,42
+82,Tàu 02,Inbound,5,Vành Đai 3,11:18:10,11:18:50,40
+82,Tàu 02,Inbound,4,Thượng Đình,11:20:01,11:20:44,43
+82,Tàu 02,Inbound,3,Láng,11:22:09,11:22:54,45
+82,Tàu 02,Inbound,2,Thái Hà,11:24:05,11:24:45,40
+82,Tàu 02,Inbound,1,La Thành,11:25:51,11:26:33,42
+82,Tàu 02,Inbound,0,Cát Linh,11:27:42,11:28:12,30
+83,Tàu 03,Outbound,0,Cát Linh,11:16:00,11:16:00,0
+83,Tàu 03,Outbound,1,La Thành,11:17:08,11:17:50,42
+83,Tàu 03,Outbound,2,Thái Hà,11:18:56,11:19:36,40
+83,Tàu 03,Outbound,3,Láng,11:20:47,11:21:32,45
+83,Tàu 03,Outbound,4,Thượng Đình,11:22:57,11:23:40,43
+83,Tàu 03,Outbound,5,Vành Đai 3,11:24:51,11:25:31,40
+83,Tàu 03,Outbound,6,Phùng Khoang,11:26:54,11:27:36,42
+83,Tàu 03,Outbound,7,Văn Quán,11:28:49,11:29:30,41
+83,Tàu 03,Outbound,8,Hà Đông,11:30:48,11:31:28,40
+83,Tàu 03,Outbound,9,La Khê,11:32:55,11:33:37,42
+83,Tàu 03,Outbound,10,Văn Khê,11:35:10,11:35:52,42
+83,Tàu 03,Outbound,11,Yên Nghĩa,11:37:42,11:38:18,36
+84,Tàu 04,Inbound,11,Yên Nghĩa,11:16:00,11:16:00,0
+84,Tàu 04,Inbound,10,Văn Khê,11:17:49,11:18:31,42
+84,Tàu 04,Inbound,9,La Khê,11:20:04,11:20:46,42
+84,Tàu 04,Inbound,8,Hà Đông,11:22:13,11:22:53,40
+84,Tàu 04,Inbound,7,Văn Quán,11:24:11,11:24:52,41
+84,Tàu 04,Inbound,6,Phùng Khoang,11:26:05,11:26:47,42
+84,Tàu 04,Inbound,5,Vành Đai 3,11:28:10,11:28:50,40
+84,Tàu 04,Inbound,4,Thượng Đình,11:30:01,11:30:44,43
+84,Tàu 04,Inbound,3,Láng,11:32:09,11:32:54,45
+84,Tàu 04,Inbound,2,Thái Hà,11:34:05,11:34:45,40
+84,Tàu 04,Inbound,1,La Thành,11:35:51,11:36:33,42
+84,Tàu 04,Inbound,0,Cát Linh,11:37:42,11:38:12,30
+85,Tàu 05,Outbound,0,Cát Linh,11:26:00,11:26:00,0
+85,Tàu 05,Outbound,1,La Thành,11:27:08,11:27:50,42
+85,Tàu 05,Outbound,2,Thái Hà,11:28:56,11:29:36,40
+85,Tàu 05,Outbound,3,Láng,11:30:47,11:31:32,45
+85,Tàu 05,Outbound,4,Thượng Đình,11:32:57,11:33:40,43
+85,Tàu 05,Outbound,5,Vành Đai 3,11:34:51,11:35:31,40
+85,Tàu 05,Outbound,6,Phùng Khoang,11:36:54,11:37:36,42
+85,Tàu 05,Outbound,7,Văn Quán,11:38:49,11:39:30,41
+85,Tàu 05,Outbound,8,Hà Đông,11:40:48,11:41:28,40
+85,Tàu 05,Outbound,9,La Khê,11:42:55,11:43:37,42
+85,Tàu 05,Outbound,10,Văn Khê,11:45:10,11:45:52,42
+85,Tàu 05,Outbound,11,Yên Nghĩa,11:47:42,11:48:18,36
+86,Tàu 06,Inbound,11,Yên Nghĩa,11:26:00,11:26:00,0
+86,Tàu 06,Inbound,10,Văn Khê,11:27:49,11:28:31,42
+86,Tàu 06,Inbound,9,La Khê,11:30:04,11:30:46,42
+86,Tàu 06,Inbound,8,Hà Đông,11:32:13,11:32:53,40
+86,Tàu 06,Inbound,7,Văn Quán,11:34:11,11:34:52,41
+86,Tàu 06,Inbound,6,Phùng Khoang,11:36:05,11:36:47,42
+86,Tàu 06,Inbound,5,Vành Đai 3,11:38:10,11:38:50,40
+86,Tàu 06,Inbound,4,Thượng Đình,11:40:01,11:40:44,43
+86,Tàu 06,Inbound,3,Láng,11:42:09,11:42:54,45
+86,Tàu 06,Inbound,2,Thái Hà,11:44:05,11:44:45,40
+86,Tàu 06,Inbound,1,La Thành,11:45:51,11:46:33,42
+86,Tàu 06,Inbound,0,Cát Linh,11:47:42,11:48:12,30
+87,Tàu 07,Outbound,0,Cát Linh,11:36:00,11:36:00,0
+87,Tàu 07,Outbound,1,La Thành,11:37:08,11:37:50,42
+87,Tàu 07,Outbound,2,Thái Hà,11:38:56,11:39:36,40
+87,Tàu 07,Outbound,3,Láng,11:40:47,11:41:32,45
+87,Tàu 07,Outbound,4,Thượng Đình,11:42:57,11:43:40,43
+87,Tàu 07,Outbound,5,Vành Đai 3,11:44:51,11:45:31,40
+87,Tàu 07,Outbound,6,Phùng Khoang,11:46:54,11:47:36,42
+87,Tàu 07,Outbound,7,Văn Quán,11:48:49,11:49:30,41
+87,Tàu 07,Outbound,8,Hà Đông,11:50:48,11:51:28,40
+87,Tàu 07,Outbound,9,La Khê,11:52:55,11:53:37,42
+87,Tàu 07,Outbound,10,Văn Khê,11:55:10,11:55:52,42
+87,Tàu 07,Outbound,11,Yên Nghĩa,11:57:42,11:58:18,36
+88,Tàu 08,Inbound,11,Yên Nghĩa,11:36:00,11:36:00,0
+88,Tàu 08,Inbound,10,Văn Khê,11:37:49,11:38:31,42
+88,Tàu 08,Inbound,9,La Khê,11:40:04,11:40:46,42
+88,Tàu 08,Inbound,8,Hà Đông,11:42:13,11:42:53,40
+88,Tàu 08,Inbound,7,Văn Quán,11:44:11,11:44:52,41
+88,Tàu 08,Inbound,6,Phùng Khoang,11:46:05,11:46:47,42
+88,Tàu 08,Inbound,5,Vành Đai 3,11:48:10,11:48:50,40
+88,Tàu 08,Inbound,4,Thượng Đình,11:50:01,11:50:44,43
+88,Tàu 08,Inbound,3,Láng,11:52:09,11:52:54,45
+88,Tàu 08,Inbound,2,Thái Hà,11:54:05,11:54:45,40
+88,Tàu 08,Inbound,1,La Thành,11:55:51,11:56:33,42
+88,Tàu 08,Inbound,0,Cát Linh,11:57:42,11:58:12,30
+89,Tàu 09,Outbound,0,Cát Linh,11:46:00,11:46:00,0
+89,Tàu 09,Outbound,1,La Thành,11:47:08,11:47:50,42
+89,Tàu 09,Outbound,2,Thái Hà,11:48:56,11:49:36,40
+89,Tàu 09,Outbound,3,Láng,11:50:47,11:51:32,45
+89,Tàu 09,Outbound,4,Thượng Đình,11:52:57,11:53:40,43
+89,Tàu 09,Outbound,5,Vành Đai 3,11:54:51,11:55:31,40
+89,Tàu 09,Outbound,6,Phùng Khoang,11:56:54,11:57:36,42
+89,Tàu 09,Outbound,7,Văn Quán,11:58:49,11:59:30,41
+89,Tàu 09,Outbound,8,Hà Đông,12:00:48,12:01:28,40
+89,Tàu 09,Outbound,9,La Khê,12:02:55,12:03:37,42
+89,Tàu 09,Outbound,10,Văn Khê,12:05:10,12:05:52,42
+89,Tàu 09,Outbound,11,Yên Nghĩa,12:07:42,12:08:18,36
+90,Tàu 10,Inbound,11,Yên Nghĩa,11:46:00,11:46:00,0
+90,Tàu 10,Inbound,10,Văn Khê,11:47:49,11:48:31,42
+90,Tàu 10,Inbound,9,La Khê,11:50:04,11:50:46,42
+90,Tàu 10,Inbound,8,Hà Đông,11:52:13,11:52:53,40
+90,Tàu 10,Inbound,7,Văn Quán,11:54:11,11:54:52,41
+90,Tàu 10,Inbound,6,Phùng Khoang,11:56:05,11:56:47,42
+90,Tàu 10,Inbound,5,Vành Đai 3,11:58:10,11:58:50,40
+90,Tàu 10,Inbound,4,Thượng Đình,12:00:01,12:00:44,43
+90,Tàu 10,Inbound,3,Láng,12:02:09,12:02:54,45
+90,Tàu 10,Inbound,2,Thái Hà,12:04:05,12:04:45,40
+90,Tàu 10,Inbound,1,La Thành,12:05:51,12:06:33,42
+90,Tàu 10,Inbound,0,Cát Linh,12:07:42,12:08:12,30
+91,Tàu 01,Outbound,0,Cát Linh,11:56:00,11:56:00,0
+91,Tàu 01,Outbound,1,La Thành,11:57:08,11:57:50,42
+91,Tàu 01,Outbound,2,Thái Hà,11:58:56,11:59:36,40
+91,Tàu 01,Outbound,3,Láng,12:00:47,12:01:32,45
+91,Tàu 01,Outbound,4,Thượng Đình,12:02:57,12:03:40,43
+91,Tàu 01,Outbound,5,Vành Đai 3,12:04:51,12:05:31,40
+91,Tàu 01,Outbound,6,Phùng Khoang,12:06:54,12:07:36,42
+91,Tàu 01,Outbound,7,Văn Quán,12:08:49,12:09:30,41
+91,Tàu 01,Outbound,8,Hà Đông,12:10:48,12:11:28,40
+91,Tàu 01,Outbound,9,La Khê,12:12:55,12:13:37,42
+91,Tàu 01,Outbound,10,Văn Khê,12:15:10,12:15:52,42
+91,Tàu 01,Outbound,11,Yên Nghĩa,12:17:42,12:18:18,36
+92,Tàu 02,Inbound,11,Yên Nghĩa,11:56:00,11:56:00,0
+92,Tàu 02,Inbound,10,Văn Khê,11:57:49,11:58:31,42
+92,Tàu 02,Inbound,9,La Khê,12:00:04,12:00:46,42
+92,Tàu 02,Inbound,8,Hà Đông,12:02:13,12:02:53,40
+92,Tàu 02,Inbound,7,Văn Quán,12:04:11,12:04:52,41
+92,Tàu 02,Inbound,6,Phùng Khoang,12:06:05,12:06:47,42
+92,Tàu 02,Inbound,5,Vành Đai 3,12:08:10,12:08:50,40
+92,Tàu 02,Inbound,4,Thượng Đình,12:10:01,12:10:44,43
+92,Tàu 02,Inbound,3,Láng,12:12:09,12:12:54,45
+92,Tàu 02,Inbound,2,Thái Hà,12:14:05,12:14:45,40
+92,Tàu 02,Inbound,1,La Thành,12:15:51,12:16:33,42
+92,Tàu 02,Inbound,0,Cát Linh,12:17:42,12:18:12,30
+93,Tàu 03,Outbound,0,Cát Linh,12:06:00,12:06:00,0
+93,Tàu 03,Outbound,1,La Thành,12:07:08,12:07:50,42
+93,Tàu 03,Outbound,2,Thái Hà,12:08:56,12:09:36,40
+93,Tàu 03,Outbound,3,Láng,12:10:47,12:11:32,45
+93,Tàu 03,Outbound,4,Thượng Đình,12:12:57,12:13:40,43
+93,Tàu 03,Outbound,5,Vành Đai 3,12:14:51,12:15:31,40
+93,Tàu 03,Outbound,6,Phùng Khoang,12:16:54,12:17:36,42
+93,Tàu 03,Outbound,7,Văn Quán,12:18:49,12:19:30,41
+93,Tàu 03,Outbound,8,Hà Đông,12:20:48,12:21:28,40
+93,Tàu 03,Outbound,9,La Khê,12:22:55,12:23:37,42
+93,Tàu 03,Outbound,10,Văn Khê,12:25:10,12:25:52,42
+93,Tàu 03,Outbound,11,Yên Nghĩa,12:27:42,12:28:18,36
+94,Tàu 04,Inbound,11,Yên Nghĩa,12:06:00,12:06:00,0
+94,Tàu 04,Inbound,10,Văn Khê,12:07:49,12:08:31,42
+94,Tàu 04,Inbound,9,La Khê,12:10:04,12:10:46,42
+94,Tàu 04,Inbound,8,Hà Đông,12:12:13,12:12:53,40
+94,Tàu 04,Inbound,7,Văn Quán,12:14:11,12:14:52,41
+94,Tàu 04,Inbound,6,Phùng Khoang,12:16:05,12:16:47,42
+94,Tàu 04,Inbound,5,Vành Đai 3,12:18:10,12:18:50,40
+94,Tàu 04,Inbound,4,Thượng Đình,12:20:01,12:20:44,43
+94,Tàu 04,Inbound,3,Láng,12:22:09,12:22:54,45
+94,Tàu 04,Inbound,2,Thái Hà,12:24:05,12:24:45,40
+94,Tàu 04,Inbound,1,La Thành,12:25:51,12:26:33,42
+94,Tàu 04,Inbound,0,Cát Linh,12:27:42,12:28:12,30
+95,Tàu 05,Outbound,0,Cát Linh,12:16:00,12:16:00,0
+95,Tàu 05,Outbound,1,La Thành,12:17:08,12:17:50,42
+95,Tàu 05,Outbound,2,Thái Hà,12:18:56,12:19:36,40
+95,Tàu 05,Outbound,3,Láng,12:20:47,12:21:32,45
+95,Tàu 05,Outbound,4,Thượng Đình,12:22:57,12:23:40,43
+95,Tàu 05,Outbound,5,Vành Đai 3,12:24:51,12:25:31,40
+95,Tàu 05,Outbound,6,Phùng Khoang,12:26:54,12:27:36,42
+95,Tàu 05,Outbound,7,Văn Quán,12:28:49,12:29:30,41
+95,Tàu 05,Outbound,8,Hà Đông,12:30:48,12:31:28,40
+95,Tàu 05,Outbound,9,La Khê,12:32:55,12:33:37,42
+95,Tàu 05,Outbound,10,Văn Khê,12:35:10,12:35:52,42
+95,Tàu 05,Outbound,11,Yên Nghĩa,12:37:42,12:38:18,36
+96,Tàu 06,Inbound,11,Yên Nghĩa,12:16:00,12:16:00,0
+96,Tàu 06,Inbound,10,Văn Khê,12:17:49,12:18:31,42
+96,Tàu 06,Inbound,9,La Khê,12:20:04,12:20:46,42
+96,Tàu 06,Inbound,8,Hà Đông,12:22:13,12:22:53,40
+96,Tàu 06,Inbound,7,Văn Quán,12:24:11,12:24:52,41
+96,Tàu 06,Inbound,6,Phùng Khoang,12:26:05,12:26:47,42
+96,Tàu 06,Inbound,5,Vành Đai 3,12:28:10,12:28:50,40
+96,Tàu 06,Inbound,4,Thượng Đình,12:30:01,12:30:44,43
+96,Tàu 06,Inbound,3,Láng,12:32:09,12:32:54,45
+96,Tàu 06,Inbound,2,Thái Hà,12:34:05,12:34:45,40
+96,Tàu 06,Inbound,1,La Thành,12:35:51,12:36:33,42
+96,Tàu 06,Inbound,0,Cát Linh,12:37:42,12:38:12,30
+97,Tàu 07,Outbound,0,Cát Linh,12:26:00,12:26:00,0
+97,Tàu 07,Outbound,1,La Thành,12:27:08,12:27:50,42
+97,Tàu 07,Outbound,2,Thái Hà,12:28:56,12:29:36,40
+97,Tàu 07,Outbound,3,Láng,12:30:47,12:31:32,45
+97,Tàu 07,Outbound,4,Thượng Đình,12:32:57,12:33:40,43
+97,Tàu 07,Outbound,5,Vành Đai 3,12:34:51,12:35:31,40
+97,Tàu 07,Outbound,6,Phùng Khoang,12:36:54,12:37:36,42
+97,Tàu 07,Outbound,7,Văn Quán,12:38:49,12:39:30,41
+97,Tàu 07,Outbound,8,Hà Đông,12:40:48,12:41:28,40
+97,Tàu 07,Outbound,9,La Khê,12:42:55,12:43:37,42
+97,Tàu 07,Outbound,10,Văn Khê,12:45:10,12:45:52,42
+97,Tàu 07,Outbound,11,Yên Nghĩa,12:47:42,12:48:18,36
+98,Tàu 08,Inbound,11,Yên Nghĩa,12:26:00,12:26:00,0
+98,Tàu 08,Inbound,10,Văn Khê,12:27:49,12:28:31,42
+98,Tàu 08,Inbound,9,La Khê,12:30:04,12:30:46,42
+98,Tàu 08,Inbound,8,Hà Đông,12:32:13,12:32:53,40
+98,Tàu 08,Inbound,7,Văn Quán,12:34:11,12:34:52,41
+98,Tàu 08,Inbound,6,Phùng Khoang,12:36:05,12:36:47,42
+98,Tàu 08,Inbound,5,Vành Đai 3,12:38:10,12:38:50,40
+98,Tàu 08,Inbound,4,Thượng Đình,12:40:01,12:40:44,43
+98,Tàu 08,Inbound,3,Láng,12:42:09,12:42:54,45
+98,Tàu 08,Inbound,2,Thái Hà,12:44:05,12:44:45,40
+98,Tàu 08,Inbound,1,La Thành,12:45:51,12:46:33,42
+98,Tàu 08,Inbound,0,Cát Linh,12:47:42,12:48:12,30
+99,Tàu 09,Outbound,0,Cát Linh,12:36:00,12:36:00,0
+99,Tàu 09,Outbound,1,La Thành,12:37:08,12:37:50,42
+99,Tàu 09,Outbound,2,Thái Hà,12:38:56,12:39:36,40
+99,Tàu 09,Outbound,3,Láng,12:40:47,12:41:32,45
+99,Tàu 09,Outbound,4,Thượng Đình,12:42:57,12:43:40,43
+99,Tàu 09,Outbound,5,Vành Đai 3,12:44:51,12:45:31,40
+99,Tàu 09,Outbound,6,Phùng Khoang,12:46:54,12:47:36,42
+99,Tàu 09,Outbound,7,Văn Quán,12:48:49,12:49:30,41
+99,Tàu 09,Outbound,8,Hà Đông,12:50:48,12:51:28,40
+99,Tàu 09,Outbound,9,La Khê,12:52:55,12:53:37,42
+99,Tàu 09,Outbound,10,Văn Khê,12:55:10,12:55:52,42
+99,Tàu 09,Outbound,11,Yên Nghĩa,12:57:42,12:58:18,36
+100,Tàu 10,Inbound,11,Yên Nghĩa,12:36:00,12:36:00,0
+100,Tàu 10,Inbound,10,Văn Khê,12:37:49,12:38:31,42
+100,Tàu 10,Inbound,9,La Khê,12:40:04,12:40:46,42
+100,Tàu 10,Inbound,8,Hà Đông,12:42:13,12:42:53,40
+100,Tàu 10,Inbound,7,Văn Quán,12:44:11,12:44:52,41
+100,Tàu 10,Inbound,6,Phùng Khoang,12:46:05,12:46:47,42
+100,Tàu 10,Inbound,5,Vành Đai 3,12:48:10,12:48:50,40
+100,Tàu 10,Inbound,4,Thượng Đình,12:50:01,12:50:44,43
+100,Tàu 10,Inbound,3,Láng,12:52:09,12:52:54,45
+100,Tàu 10,Inbound,2,Thái Hà,12:54:05,12:54:45,40
+100,Tàu 10,Inbound,1,La Thành,12:55:51,12:56:33,42
+100,Tàu 10,Inbound,0,Cát Linh,12:57:42,12:58:12,30
+101,Tàu 01,Outbound,0,Cát Linh,12:46:00,12:46:00,0
+101,Tàu 01,Outbound,1,La Thành,12:47:08,12:47:50,42
+101,Tàu 01,Outbound,2,Thái Hà,12:48:56,12:49:36,40
+101,Tàu 01,Outbound,3,Láng,12:50:47,12:51:32,45
+101,Tàu 01,Outbound,4,Thượng Đình,12:52:57,12:53:40,43
+101,Tàu 01,Outbound,5,Vành Đai 3,12:54:51,12:55:31,40
+101,Tàu 01,Outbound,6,Phùng Khoang,12:56:54,12:57:36,42
+101,Tàu 01,Outbound,7,Văn Quán,12:58:49,12:59:30,41
+101,Tàu 01,Outbound,8,Hà Đông,13:00:48,13:01:28,40
+101,Tàu 01,Outbound,9,La Khê,13:02:55,13:03:37,42
+101,Tàu 01,Outbound,10,Văn Khê,13:05:10,13:05:52,42
+101,Tàu 01,Outbound,11,Yên Nghĩa,13:07:42,13:08:18,36
+102,Tàu 02,Inbound,11,Yên Nghĩa,12:46:00,12:46:00,0
+102,Tàu 02,Inbound,10,Văn Khê,12:47:49,12:48:31,42
+102,Tàu 02,Inbound,9,La Khê,12:50:04,12:50:46,42
+102,Tàu 02,Inbound,8,Hà Đông,12:52:13,12:52:53,40
+102,Tàu 02,Inbound,7,Văn Quán,12:54:11,12:54:52,41
+102,Tàu 02,Inbound,6,Phùng Khoang,12:56:05,12:56:47,42
+102,Tàu 02,Inbound,5,Vành Đai 3,12:58:10,12:58:50,40
+102,Tàu 02,Inbound,4,Thượng Đình,13:00:01,13:00:44,43
+102,Tàu 02,Inbound,3,Láng,13:02:09,13:02:54,45
+102,Tàu 02,Inbound,2,Thái Hà,13:04:05,13:04:45,40
+102,Tàu 02,Inbound,1,La Thành,13:05:51,13:06:33,42
+102,Tàu 02,Inbound,0,Cát Linh,13:07:42,13:08:12,30
+103,Tàu 03,Outbound,0,Cát Linh,12:56:00,12:56:00,0
+103,Tàu 03,Outbound,1,La Thành,12:57:08,12:57:50,42
+103,Tàu 03,Outbound,2,Thái Hà,12:58:56,12:59:36,40
+103,Tàu 03,Outbound,3,Láng,13:00:47,13:01:32,45
+103,Tàu 03,Outbound,4,Thượng Đình,13:02:57,13:03:40,43
+103,Tàu 03,Outbound,5,Vành Đai 3,13:04:51,13:05:31,40
+103,Tàu 03,Outbound,6,Phùng Khoang,13:06:54,13:07:36,42
+103,Tàu 03,Outbound,7,Văn Quán,13:08:49,13:09:30,41
+103,Tàu 03,Outbound,8,Hà Đông,13:10:48,13:11:28,40
+103,Tàu 03,Outbound,9,La Khê,13:12:55,13:13:37,42
+103,Tàu 03,Outbound,10,Văn Khê,13:15:10,13:15:52,42
+103,Tàu 03,Outbound,11,Yên Nghĩa,13:17:42,13:18:18,36
+104,Tàu 04,Inbound,11,Yên Nghĩa,12:56:00,12:56:00,0
+104,Tàu 04,Inbound,10,Văn Khê,12:57:49,12:58:31,42
+104,Tàu 04,Inbound,9,La Khê,13:00:04,13:00:46,42
+104,Tàu 04,Inbound,8,Hà Đông,13:02:13,13:02:53,40
+104,Tàu 04,Inbound,7,Văn Quán,13:04:11,13:04:52,41
+104,Tàu 04,Inbound,6,Phùng Khoang,13:06:05,13:06:47,42
+104,Tàu 04,Inbound,5,Vành Đai 3,13:08:10,13:08:50,40
+104,Tàu 04,Inbound,4,Thượng Đình,13:10:01,13:10:44,43
+104,Tàu 04,Inbound,3,Láng,13:12:09,13:12:54,45
+104,Tàu 04,Inbound,2,Thái Hà,13:14:05,13:14:45,40
+104,Tàu 04,Inbound,1,La Thành,13:15:51,13:16:33,42
+104,Tàu 04,Inbound,0,Cát Linh,13:17:42,13:18:12,30
+105,Tàu 05,Outbound,0,Cát Linh,13:06:00,13:06:00,0
+105,Tàu 05,Outbound,1,La Thành,13:07:08,13:07:50,42
+105,Tàu 05,Outbound,2,Thái Hà,13:08:56,13:09:36,40
+105,Tàu 05,Outbound,3,Láng,13:10:47,13:11:32,45
+105,Tàu 05,Outbound,4,Thượng Đình,13:12:57,13:13:40,43
+105,Tàu 05,Outbound,5,Vành Đai 3,13:14:51,13:15:31,40
+105,Tàu 05,Outbound,6,Phùng Khoang,13:16:54,13:17:36,42
+105,Tàu 05,Outbound,7,Văn Quán,13:18:49,13:19:30,41
+105,Tàu 05,Outbound,8,Hà Đông,13:20:48,13:21:28,40
+105,Tàu 05,Outbound,9,La Khê,13:22:55,13:23:37,42
+105,Tàu 05,Outbound,10,Văn Khê,13:25:10,13:25:52,42
+105,Tàu 05,Outbound,11,Yên Nghĩa,13:27:42,13:28:18,36
+106,Tàu 06,Inbound,11,Yên Nghĩa,13:06:00,13:06:00,0
+106,Tàu 06,Inbound,10,Văn Khê,13:07:49,13:08:31,42
+106,Tàu 06,Inbound,9,La Khê,13:10:04,13:10:46,42
+106,Tàu 06,Inbound,8,Hà Đông,13:12:13,13:12:53,40
+106,Tàu 06,Inbound,7,Văn Quán,13:14:11,13:14:52,41
+106,Tàu 06,Inbound,6,Phùng Khoang,13:16:05,13:16:47,42
+106,Tàu 06,Inbound,5,Vành Đai 3,13:18:10,13:18:50,40
+106,Tàu 06,Inbound,4,Thượng Đình,13:20:01,13:20:44,43
+106,Tàu 06,Inbound,3,Láng,13:22:09,13:22:54,45
+106,Tàu 06,Inbound,2,Thái Hà,13:24:05,13:24:45,40
+106,Tàu 06,Inbound,1,La Thành,13:25:51,13:26:33,42
+106,Tàu 06,Inbound,0,Cát Linh,13:27:42,13:28:12,30
+107,Tàu 07,Outbound,0,Cát Linh,13:16:00,13:16:00,0
+107,Tàu 07,Outbound,1,La Thành,13:17:08,13:17:50,42
+107,Tàu 07,Outbound,2,Thái Hà,13:18:56,13:19:36,40
+107,Tàu 07,Outbound,3,Láng,13:20:47,13:21:32,45
+107,Tàu 07,Outbound,4,Thượng Đình,13:22:57,13:23:40,43
+107,Tàu 07,Outbound,5,Vành Đai 3,13:24:51,13:25:31,40
+107,Tàu 07,Outbound,6,Phùng Khoang,13:26:54,13:27:36,42
+107,Tàu 07,Outbound,7,Văn Quán,13:28:49,13:29:30,41
+107,Tàu 07,Outbound,8,Hà Đông,13:30:48,13:31:28,40
+107,Tàu 07,Outbound,9,La Khê,13:32:55,13:33:37,42
+107,Tàu 07,Outbound,10,Văn Khê,13:35:10,13:35:52,42
+107,Tàu 07,Outbound,11,Yên Nghĩa,13:37:42,13:38:18,36
+108,Tàu 08,Inbound,11,Yên Nghĩa,13:16:00,13:16:00,0
+108,Tàu 08,Inbound,10,Văn Khê,13:17:49,13:18:31,42
+108,Tàu 08,Inbound,9,La Khê,13:20:04,13:20:46,42
+108,Tàu 08,Inbound,8,Hà Đông,13:22:13,13:22:53,40
+108,Tàu 08,Inbound,7,Văn Quán,13:24:11,13:24:52,41
+108,Tàu 08,Inbound,6,Phùng Khoang,13:26:05,13:26:47,42
+108,Tàu 08,Inbound,5,Vành Đai 3,13:28:10,13:28:50,40
+108,Tàu 08,Inbound,4,Thượng Đình,13:30:01,13:30:44,43
+108,Tàu 08,Inbound,3,Láng,13:32:09,13:32:54,45
+108,Tàu 08,Inbound,2,Thái Hà,13:34:05,13:34:45,40
+108,Tàu 08,Inbound,1,La Thành,13:35:51,13:36:33,42
+108,Tàu 08,Inbound,0,Cát Linh,13:37:42,13:38:12,30
+109,Tàu 09,Outbound,0,Cát Linh,13:26:00,13:26:00,0
+109,Tàu 09,Outbound,1,La Thành,13:27:08,13:27:50,42
+109,Tàu 09,Outbound,2,Thái Hà,13:28:56,13:29:36,40
+109,Tàu 09,Outbound,3,Láng,13:30:47,13:31:32,45
+109,Tàu 09,Outbound,4,Thượng Đình,13:32:57,13:33:40,43
+109,Tàu 09,Outbound,5,Vành Đai 3,13:34:51,13:35:31,40
+109,Tàu 09,Outbound,6,Phùng Khoang,13:36:54,13:37:36,42
+109,Tàu 09,Outbound,7,Văn Quán,13:38:49,13:39:30,41
+109,Tàu 09,Outbound,8,Hà Đông,13:40:48,13:41:28,40
+109,Tàu 09,Outbound,9,La Khê,13:42:55,13:43:37,42
+109,Tàu 09,Outbound,10,Văn Khê,13:45:10,13:45:52,42
+109,Tàu 09,Outbound,11,Yên Nghĩa,13:47:42,13:48:18,36
+110,Tàu 10,Inbound,11,Yên Nghĩa,13:26:00,13:26:00,0
+110,Tàu 10,Inbound,10,Văn Khê,13:27:49,13:28:31,42
+110,Tàu 10,Inbound,9,La Khê,13:30:04,13:30:46,42
+110,Tàu 10,Inbound,8,Hà Đông,13:32:13,13:32:53,40
+110,Tàu 10,Inbound,7,Văn Quán,13:34:11,13:34:52,41
+110,Tàu 10,Inbound,6,Phùng Khoang,13:36:05,13:36:47,42
+110,Tàu 10,Inbound,5,Vành Đai 3,13:38:10,13:38:50,40
+110,Tàu 10,Inbound,4,Thượng Đình,13:40:01,13:40:44,43
+110,Tàu 10,Inbound,3,Láng,13:42:09,13:42:54,45
+110,Tàu 10,Inbound,2,Thái Hà,13:44:05,13:44:45,40
+110,Tàu 10,Inbound,1,La Thành,13:45:51,13:46:33,42
+110,Tàu 10,Inbound,0,Cát Linh,13:47:42,13:48:12,30
+111,Tàu 01,Outbound,0,Cát Linh,13:36:00,13:36:00,0
+111,Tàu 01,Outbound,1,La Thành,13:37:08,13:37:50,42
+111,Tàu 01,Outbound,2,Thái Hà,13:38:56,13:39:36,40
+111,Tàu 01,Outbound,3,Láng,13:40:47,13:41:32,45
+111,Tàu 01,Outbound,4,Thượng Đình,13:42:57,13:43:40,43
+111,Tàu 01,Outbound,5,Vành Đai 3,13:44:51,13:45:31,40
+111,Tàu 01,Outbound,6,Phùng Khoang,13:46:54,13:47:36,42
+111,Tàu 01,Outbound,7,Văn Quán,13:48:49,13:49:30,41
+111,Tàu 01,Outbound,8,Hà Đông,13:50:48,13:51:28,40
+111,Tàu 01,Outbound,9,La Khê,13:52:55,13:53:37,42
+111,Tàu 01,Outbound,10,Văn Khê,13:55:10,13:55:52,42
+111,Tàu 01,Outbound,11,Yên Nghĩa,13:57:42,13:58:18,36
+112,Tàu 02,Inbound,11,Yên Nghĩa,13:36:00,13:36:00,0
+112,Tàu 02,Inbound,10,Văn Khê,13:37:49,13:38:31,42
+112,Tàu 02,Inbound,9,La Khê,13:40:04,13:40:46,42
+112,Tàu 02,Inbound,8,Hà Đông,13:42:13,13:42:53,40
+112,Tàu 02,Inbound,7,Văn Quán,13:44:11,13:44:52,41
+112,Tàu 02,Inbound,6,Phùng Khoang,13:46:05,13:46:47,42
+112,Tàu 02,Inbound,5,Vành Đai 3,13:48:10,13:48:50,40
+112,Tàu 02,Inbound,4,Thượng Đình,13:50:01,13:50:44,43
+112,Tàu 02,Inbound,3,Láng,13:52:09,13:52:54,45
+112,Tàu 02,Inbound,2,Thái Hà,13:54:05,13:54:45,40
+112,Tàu 02,Inbound,1,La Thành,13:55:51,13:56:33,42
+112,Tàu 02,Inbound,0,Cát Linh,13:57:42,13:58:12,30
+113,Tàu 03,Outbound,0,Cát Linh,13:46:00,13:46:00,0
+113,Tàu 03,Outbound,1,La Thành,13:47:08,13:47:50,42
+113,Tàu 03,Outbound,2,Thái Hà,13:48:56,13:49:36,40
+113,Tàu 03,Outbound,3,Láng,13:50:47,13:51:32,45
+113,Tàu 03,Outbound,4,Thượng Đình,13:52:57,13:53:40,43
+113,Tàu 03,Outbound,5,Vành Đai 3,13:54:51,13:55:31,40
+113,Tàu 03,Outbound,6,Phùng Khoang,13:56:54,13:57:36,42
+113,Tàu 03,Outbound,7,Văn Quán,13:58:49,13:59:30,41
+113,Tàu 03,Outbound,8,Hà Đông,14:00:48,14:01:28,40
+113,Tàu 03,Outbound,9,La Khê,14:02:55,14:03:37,42
+113,Tàu 03,Outbound,10,Văn Khê,14:05:10,14:05:52,42
+113,Tàu 03,Outbound,11,Yên Nghĩa,14:07:42,14:08:18,36
+114,Tàu 04,Inbound,11,Yên Nghĩa,13:46:00,13:46:00,0
+114,Tàu 04,Inbound,10,Văn Khê,13:47:49,13:48:31,42
+114,Tàu 04,Inbound,9,La Khê,13:50:04,13:50:46,42
+114,Tàu 04,Inbound,8,Hà Đông,13:52:13,13:52:53,40
+114,Tàu 04,Inbound,7,Văn Quán,13:54:11,13:54:52,41
+114,Tàu 04,Inbound,6,Phùng Khoang,13:56:05,13:56:47,42
+114,Tàu 04,Inbound,5,Vành Đai 3,13:58:10,13:58:50,40
+114,Tàu 04,Inbound,4,Thượng Đình,14:00:01,14:00:44,43
+114,Tàu 04,Inbound,3,Láng,14:02:09,14:02:54,45
+114,Tàu 04,Inbound,2,Thái Hà,14:04:05,14:04:45,40
+114,Tàu 04,Inbound,1,La Thành,14:05:51,14:06:33,42
+114,Tàu 04,Inbound,0,Cát Linh,14:07:42,14:08:12,30
+115,Tàu 05,Outbound,0,Cát Linh,13:56:00,13:56:00,0
+115,Tàu 05,Outbound,1,La Thành,13:57:08,13:57:50,42
+115,Tàu 05,Outbound,2,Thái Hà,13:58:56,13:59:36,40
+115,Tàu 05,Outbound,3,Láng,14:00:47,14:01:32,45
+115,Tàu 05,Outbound,4,Thượng Đình,14:02:57,14:03:40,43
+115,Tàu 05,Outbound,5,Vành Đai 3,14:04:51,14:05:31,40
+115,Tàu 05,Outbound,6,Phùng Khoang,14:06:54,14:07:36,42
+115,Tàu 05,Outbound,7,Văn Quán,14:08:49,14:09:30,41
+115,Tàu 05,Outbound,8,Hà Đông,14:10:48,14:11:28,40
+115,Tàu 05,Outbound,9,La Khê,14:12:55,14:13:37,42
+115,Tàu 05,Outbound,10,Văn Khê,14:15:10,14:15:52,42
+115,Tàu 05,Outbound,11,Yên Nghĩa,14:17:42,14:18:18,36
+116,Tàu 06,Inbound,11,Yên Nghĩa,13:56:00,13:56:00,0
+116,Tàu 06,Inbound,10,Văn Khê,13:57:49,13:58:31,42
+116,Tàu 06,Inbound,9,La Khê,14:00:04,14:00:46,42
+116,Tàu 06,Inbound,8,Hà Đông,14:02:13,14:02:53,40
+116,Tàu 06,Inbound,7,Văn Quán,14:04:11,14:04:52,41
+116,Tàu 06,Inbound,6,Phùng Khoang,14:06:05,14:06:47,42
+116,Tàu 06,Inbound,5,Vành Đai 3,14:08:10,14:08:50,40
+116,Tàu 06,Inbound,4,Thượng Đình,14:10:01,14:10:44,43
+116,Tàu 06,Inbound,3,Láng,14:12:09,14:12:54,45
+116,Tàu 06,Inbound,2,Thái Hà,14:14:05,14:14:45,40
+116,Tàu 06,Inbound,1,La Thành,14:15:51,14:16:33,42
+116,Tàu 06,Inbound,0,Cát Linh,14:17:42,14:18:12,30
+117,Tàu 07,Outbound,0,Cát Linh,14:06:00,14:06:00,0
+117,Tàu 07,Outbound,1,La Thành,14:07:08,14:07:50,42
+117,Tàu 07,Outbound,2,Thái Hà,14:08:56,14:09:36,40
+117,Tàu 07,Outbound,3,Láng,14:10:47,14:11:32,45
+117,Tàu 07,Outbound,4,Thượng Đình,14:12:57,14:13:40,43
+117,Tàu 07,Outbound,5,Vành Đai 3,14:14:51,14:15:31,40
+117,Tàu 07,Outbound,6,Phùng Khoang,14:16:54,14:17:36,42
+117,Tàu 07,Outbound,7,Văn Quán,14:18:49,14:19:30,41
+117,Tàu 07,Outbound,8,Hà Đông,14:20:48,14:21:28,40
+117,Tàu 07,Outbound,9,La Khê,14:22:55,14:23:37,42
+117,Tàu 07,Outbound,10,Văn Khê,14:25:10,14:25:52,42
+117,Tàu 07,Outbound,11,Yên Nghĩa,14:27:42,14:28:18,36
+118,Tàu 08,Inbound,11,Yên Nghĩa,14:06:00,14:06:00,0
+118,Tàu 08,Inbound,10,Văn Khê,14:07:49,14:08:31,42
+118,Tàu 08,Inbound,9,La Khê,14:10:04,14:10:46,42
+118,Tàu 08,Inbound,8,Hà Đông,14:12:13,14:12:53,40
+118,Tàu 08,Inbound,7,Văn Quán,14:14:11,14:14:52,41
+118,Tàu 08,Inbound,6,Phùng Khoang,14:16:05,14:16:47,42
+118,Tàu 08,Inbound,5,Vành Đai 3,14:18:10,14:18:50,40
+118,Tàu 08,Inbound,4,Thượng Đình,14:20:01,14:20:44,43
+118,Tàu 08,Inbound,3,Láng,14:22:09,14:22:54,45
+118,Tàu 08,Inbound,2,Thái Hà,14:24:05,14:24:45,40
+118,Tàu 08,Inbound,1,La Thành,14:25:51,14:26:33,42
+118,Tàu 08,Inbound,0,Cát Linh,14:27:42,14:28:12,30
+119,Tàu 09,Outbound,0,Cát Linh,14:16:00,14:16:00,0
+119,Tàu 09,Outbound,1,La Thành,14:17:08,14:17:50,42
+119,Tàu 09,Outbound,2,Thái Hà,14:18:56,14:19:36,40
+119,Tàu 09,Outbound,3,Láng,14:20:47,14:21:32,45
+119,Tàu 09,Outbound,4,Thượng Đình,14:22:57,14:23:40,43
+119,Tàu 09,Outbound,5,Vành Đai 3,14:24:51,14:25:31,40
+119,Tàu 09,Outbound,6,Phùng Khoang,14:26:54,14:27:36,42
+119,Tàu 09,Outbound,7,Văn Quán,14:28:49,14:29:30,41
+119,Tàu 09,Outbound,8,Hà Đông,14:30:48,14:31:28,40
+119,Tàu 09,Outbound,9,La Khê,14:32:55,14:33:37,42
+119,Tàu 09,Outbound,10,Văn Khê,14:35:10,14:35:52,42
+119,Tàu 09,Outbound,11,Yên Nghĩa,14:37:42,14:38:18,36
+120,Tàu 10,Inbound,11,Yên Nghĩa,14:16:00,14:16:00,0
+120,Tàu 10,Inbound,10,Văn Khê,14:17:49,14:18:31,42
+120,Tàu 10,Inbound,9,La Khê,14:20:04,14:20:46,42
+120,Tàu 10,Inbound,8,Hà Đông,14:22:13,14:22:53,40
+120,Tàu 10,Inbound,7,Văn Quán,14:24:11,14:24:52,41
+120,Tàu 10,Inbound,6,Phùng Khoang,14:26:05,14:26:47,42
+120,Tàu 10,Inbound,5,Vành Đai 3,14:28:10,14:28:50,40
+120,Tàu 10,Inbound,4,Thượng Đình,14:30:01,14:30:44,43
+120,Tàu 10,Inbound,3,Láng,14:32:09,14:32:54,45
+120,Tàu 10,Inbound,2,Thái Hà,14:34:05,14:34:45,40
+120,Tàu 10,Inbound,1,La Thành,14:35:51,14:36:33,42
+120,Tàu 10,Inbound,0,Cát Linh,14:37:42,14:38:12,30
+121,Tàu 01,Outbound,0,Cát Linh,14:26:00,14:26:00,0
+121,Tàu 01,Outbound,1,La Thành,14:27:08,14:27:50,42
+121,Tàu 01,Outbound,2,Thái Hà,14:28:56,14:29:36,40
+121,Tàu 01,Outbound,3,Láng,14:30:47,14:31:32,45
+121,Tàu 01,Outbound,4,Thượng Đình,14:32:57,14:33:40,43
+121,Tàu 01,Outbound,5,Vành Đai 3,14:34:51,14:35:31,40
+121,Tàu 01,Outbound,6,Phùng Khoang,14:36:54,14:37:36,42
+121,Tàu 01,Outbound,7,Văn Quán,14:38:49,14:39:30,41
+121,Tàu 01,Outbound,8,Hà Đông,14:40:48,14:41:28,40
+121,Tàu 01,Outbound,9,La Khê,14:42:55,14:43:37,42
+121,Tàu 01,Outbound,10,Văn Khê,14:45:10,14:45:52,42
+121,Tàu 01,Outbound,11,Yên Nghĩa,14:47:42,14:48:18,36
+122,Tàu 02,Inbound,11,Yên Nghĩa,14:26:00,14:26:00,0
+122,Tàu 02,Inbound,10,Văn Khê,14:27:49,14:28:31,42
+122,Tàu 02,Inbound,9,La Khê,14:30:04,14:30:46,42
+122,Tàu 02,Inbound,8,Hà Đông,14:32:13,14:32:53,40
+122,Tàu 02,Inbound,7,Văn Quán,14:34:11,14:34:52,41
+122,Tàu 02,Inbound,6,Phùng Khoang,14:36:05,14:36:47,42
+122,Tàu 02,Inbound,5,Vành Đai 3,14:38:10,14:38:50,40
+122,Tàu 02,Inbound,4,Thượng Đình,14:40:01,14:40:44,43
+122,Tàu 02,Inbound,3,Láng,14:42:09,14:42:54,45
+122,Tàu 02,Inbound,2,Thái Hà,14:44:05,14:44:45,40
+122,Tàu 02,Inbound,1,La Thành,14:45:51,14:46:33,42
+122,Tàu 02,Inbound,0,Cát Linh,14:47:42,14:48:12,30
+123,Tàu 03,Outbound,0,Cát Linh,14:36:00,14:36:00,0
+123,Tàu 03,Outbound,1,La Thành,14:37:08,14:37:50,42
+123,Tàu 03,Outbound,2,Thái Hà,14:38:56,14:39:36,40
+123,Tàu 03,Outbound,3,Láng,14:40:47,14:41:32,45
+123,Tàu 03,Outbound,4,Thượng Đình,14:42:57,14:43:40,43
+123,Tàu 03,Outbound,5,Vành Đai 3,14:44:51,14:45:31,40
+123,Tàu 03,Outbound,6,Phùng Khoang,14:46:54,14:47:36,42
+123,Tàu 03,Outbound,7,Văn Quán,14:48:49,14:49:30,41
+123,Tàu 03,Outbound,8,Hà Đông,14:50:48,14:51:28,40
+123,Tàu 03,Outbound,9,La Khê,14:52:55,14:53:37,42
+123,Tàu 03,Outbound,10,Văn Khê,14:55:10,14:55:52,42
+123,Tàu 03,Outbound,11,Yên Nghĩa,14:57:42,14:58:18,36
+124,Tàu 04,Inbound,11,Yên Nghĩa,14:36:00,14:36:00,0
+124,Tàu 04,Inbound,10,Văn Khê,14:37:49,14:38:31,42
+124,Tàu 04,Inbound,9,La Khê,14:40:04,14:40:46,42
+124,Tàu 04,Inbound,8,Hà Đông,14:42:13,14:42:53,40
+124,Tàu 04,Inbound,7,Văn Quán,14:44:11,14:44:52,41
+124,Tàu 04,Inbound,6,Phùng Khoang,14:46:05,14:46:47,42
+124,Tàu 04,Inbound,5,Vành Đai 3,14:48:10,14:48:50,40
+124,Tàu 04,Inbound,4,Thượng Đình,14:50:01,14:50:44,43
+124,Tàu 04,Inbound,3,Láng,14:52:09,14:52:54,45
+124,Tàu 04,Inbound,2,Thái Hà,14:54:05,14:54:45,40
+124,Tàu 04,Inbound,1,La Thành,14:55:51,14:56:33,42
+124,Tàu 04,Inbound,0,Cát Linh,14:57:42,14:58:12,30
+125,Tàu 05,Outbound,0,Cát Linh,14:46:00,14:46:00,0
+125,Tàu 05,Outbound,1,La Thành,14:47:08,14:47:50,42
+125,Tàu 05,Outbound,2,Thái Hà,14:48:56,14:49:36,40
+125,Tàu 05,Outbound,3,Láng,14:50:47,14:51:32,45
+125,Tàu 05,Outbound,4,Thượng Đình,14:52:57,14:53:40,43
+125,Tàu 05,Outbound,5,Vành Đai 3,14:54:51,14:55:31,40
+125,Tàu 05,Outbound,6,Phùng Khoang,14:56:54,14:57:36,42
+125,Tàu 05,Outbound,7,Văn Quán,14:58:49,14:59:30,41
+125,Tàu 05,Outbound,8,Hà Đông,15:00:48,15:01:28,40
+125,Tàu 05,Outbound,9,La Khê,15:02:55,15:03:37,42
+125,Tàu 05,Outbound,10,Văn Khê,15:05:10,15:05:52,42
+125,Tàu 05,Outbound,11,Yên Nghĩa,15:07:42,15:08:18,36
+126,Tàu 06,Inbound,11,Yên Nghĩa,14:46:00,14:46:00,0
+126,Tàu 06,Inbound,10,Văn Khê,14:47:49,14:48:31,42
+126,Tàu 06,Inbound,9,La Khê,14:50:04,14:50:46,42
+126,Tàu 06,Inbound,8,Hà Đông,14:52:13,14:52:53,40
+126,Tàu 06,Inbound,7,Văn Quán,14:54:11,14:54:52,41
+126,Tàu 06,Inbound,6,Phùng Khoang,14:56:05,14:56:47,42
+126,Tàu 06,Inbound,5,Vành Đai 3,14:58:10,14:58:50,40
+126,Tàu 06,Inbound,4,Thượng Đình,15:00:01,15:00:44,43
+126,Tàu 06,Inbound,3,Láng,15:02:09,15:02:54,45
+126,Tàu 06,Inbound,2,Thái Hà,15:04:05,15:04:45,40
+126,Tàu 06,Inbound,1,La Thành,15:05:51,15:06:33,42
+126,Tàu 06,Inbound,0,Cát Linh,15:07:42,15:08:12,30
+127,Tàu 07,Outbound,0,Cát Linh,14:56:00,14:56:00,0
+127,Tàu 07,Outbound,1,La Thành,14:57:08,14:57:50,42
+127,Tàu 07,Outbound,2,Thái Hà,14:58:56,14:59:36,40
+127,Tàu 07,Outbound,3,Láng,15:00:47,15:01:32,45
+127,Tàu 07,Outbound,4,Thượng Đình,15:02:57,15:03:40,43
+127,Tàu 07,Outbound,5,Vành Đai 3,15:04:51,15:05:31,40
+127,Tàu 07,Outbound,6,Phùng Khoang,15:06:54,15:07:36,42
+127,Tàu 07,Outbound,7,Văn Quán,15:08:49,15:09:30,41
+127,Tàu 07,Outbound,8,Hà Đông,15:10:48,15:11:28,40
+127,Tàu 07,Outbound,9,La Khê,15:12:55,15:13:37,42
+127,Tàu 07,Outbound,10,Văn Khê,15:15:10,15:15:52,42
+127,Tàu 07,Outbound,11,Yên Nghĩa,15:17:42,15:18:18,36
+128,Tàu 08,Inbound,11,Yên Nghĩa,14:56:00,14:56:00,0
+128,Tàu 08,Inbound,10,Văn Khê,14:57:49,14:58:31,42
+128,Tàu 08,Inbound,9,La Khê,15:00:04,15:00:46,42
+128,Tàu 08,Inbound,8,Hà Đông,15:02:13,15:02:53,40
+128,Tàu 08,Inbound,7,Văn Quán,15:04:11,15:04:52,41
+128,Tàu 08,Inbound,6,Phùng Khoang,15:06:05,15:06:47,42
+128,Tàu 08,Inbound,5,Vành Đai 3,15:08:10,15:08:50,40
+128,Tàu 08,Inbound,4,Thượng Đình,15:10:01,15:10:44,43
+128,Tàu 08,Inbound,3,Láng,15:12:09,15:12:54,45
+128,Tàu 08,Inbound,2,Thái Hà,15:14:05,15:14:45,40
+128,Tàu 08,Inbound,1,La Thành,15:15:51,15:16:33,42
+128,Tàu 08,Inbound,0,Cát Linh,15:17:42,15:18:12,30
+129,Tàu 09,Outbound,0,Cát Linh,15:06:00,15:06:00,0
+129,Tàu 09,Outbound,1,La Thành,15:07:08,15:07:50,42
+129,Tàu 09,Outbound,2,Thái Hà,15:08:56,15:09:36,40
+129,Tàu 09,Outbound,3,Láng,15:10:47,15:11:32,45
+129,Tàu 09,Outbound,4,Thượng Đình,15:12:57,15:13:40,43
+129,Tàu 09,Outbound,5,Vành Đai 3,15:14:51,15:15:31,40
+129,Tàu 09,Outbound,6,Phùng Khoang,15:16:54,15:17:36,42
+129,Tàu 09,Outbound,7,Văn Quán,15:18:49,15:19:30,41
+129,Tàu 09,Outbound,8,Hà Đông,15:20:48,15:21:28,40
+129,Tàu 09,Outbound,9,La Khê,15:22:55,15:23:37,42
+129,Tàu 09,Outbound,10,Văn Khê,15:25:10,15:25:52,42
+129,Tàu 09,Outbound,11,Yên Nghĩa,15:27:42,15:28:18,36
+130,Tàu 10,Inbound,11,Yên Nghĩa,15:06:00,15:06:00,0
+130,Tàu 10,Inbound,10,Văn Khê,15:07:49,15:08:31,42
+130,Tàu 10,Inbound,9,La Khê,15:10:04,15:10:46,42
+130,Tàu 10,Inbound,8,Hà Đông,15:12:13,15:12:53,40
+130,Tàu 10,Inbound,7,Văn Quán,15:14:11,15:14:52,41
+130,Tàu 10,Inbound,6,Phùng Khoang,15:16:05,15:16:47,42
+130,Tàu 10,Inbound,5,Vành Đai 3,15:18:10,15:18:50,40
+130,Tàu 10,Inbound,4,Thượng Đình,15:20:01,15:20:44,43
+130,Tàu 10,Inbound,3,Láng,15:22:09,15:22:54,45
+130,Tàu 10,Inbound,2,Thái Hà,15:24:05,15:24:45,40
+130,Tàu 10,Inbound,1,La Thành,15:25:51,15:26:33,42
+130,Tàu 10,Inbound,0,Cát Linh,15:27:42,15:28:12,30
+131,Tàu 01,Outbound,0,Cát Linh,15:16:00,15:16:00,0
+131,Tàu 01,Outbound,1,La Thành,15:17:08,15:17:50,42
+131,Tàu 01,Outbound,2,Thái Hà,15:18:56,15:19:36,40
+131,Tàu 01,Outbound,3,Láng,15:20:47,15:21:32,45
+131,Tàu 01,Outbound,4,Thượng Đình,15:22:57,15:23:40,43
+131,Tàu 01,Outbound,5,Vành Đai 3,15:24:51,15:25:31,40
+131,Tàu 01,Outbound,6,Phùng Khoang,15:26:54,15:27:36,42
+131,Tàu 01,Outbound,7,Văn Quán,15:28:49,15:29:30,41
+131,Tàu 01,Outbound,8,Hà Đông,15:30:48,15:31:28,40
+131,Tàu 01,Outbound,9,La Khê,15:32:55,15:33:37,42
+131,Tàu 01,Outbound,10,Văn Khê,15:35:10,15:35:52,42
+131,Tàu 01,Outbound,11,Yên Nghĩa,15:37:42,15:38:18,36
+132,Tàu 02,Inbound,11,Yên Nghĩa,15:16:00,15:16:00,0
+132,Tàu 02,Inbound,10,Văn Khê,15:17:49,15:18:31,42
+132,Tàu 02,Inbound,9,La Khê,15:20:04,15:20:46,42
+132,Tàu 02,Inbound,8,Hà Đông,15:22:13,15:22:53,40
+132,Tàu 02,Inbound,7,Văn Quán,15:24:11,15:24:52,41
+132,Tàu 02,Inbound,6,Phùng Khoang,15:26:05,15:26:47,42
+132,Tàu 02,Inbound,5,Vành Đai 3,15:28:10,15:28:50,40
+132,Tàu 02,Inbound,4,Thượng Đình,15:30:01,15:30:44,43
+132,Tàu 02,Inbound,3,Láng,15:32:09,15:32:54,45
+132,Tàu 02,Inbound,2,Thái Hà,15:34:05,15:34:45,40
+132,Tàu 02,Inbound,1,La Thành,15:35:51,15:36:33,42
+132,Tàu 02,Inbound,0,Cát Linh,15:37:42,15:38:12,30
+133,Tàu 03,Outbound,0,Cát Linh,15:26:00,15:26:00,0
+133,Tàu 03,Outbound,1,La Thành,15:27:08,15:27:50,42
+133,Tàu 03,Outbound,2,Thái Hà,15:28:56,15:29:36,40
+133,Tàu 03,Outbound,3,Láng,15:30:47,15:31:32,45
+133,Tàu 03,Outbound,4,Thượng Đình,15:32:57,15:33:40,43
+133,Tàu 03,Outbound,5,Vành Đai 3,15:34:51,15:35:31,40
+133,Tàu 03,Outbound,6,Phùng Khoang,15:36:54,15:37:36,42
+133,Tàu 03,Outbound,7,Văn Quán,15:38:49,15:39:30,41
+133,Tàu 03,Outbound,8,Hà Đông,15:40:48,15:41:28,40
+133,Tàu 03,Outbound,9,La Khê,15:42:55,15:43:37,42
+133,Tàu 03,Outbound,10,Văn Khê,15:45:10,15:45:52,42
+133,Tàu 03,Outbound,11,Yên Nghĩa,15:47:42,15:48:18,36
+134,Tàu 04,Inbound,11,Yên Nghĩa,15:26:00,15:26:00,0
+134,Tàu 04,Inbound,10,Văn Khê,15:27:49,15:28:31,42
+134,Tàu 04,Inbound,9,La Khê,15:30:04,15:30:46,42
+134,Tàu 04,Inbound,8,Hà Đông,15:32:13,15:32:53,40
+134,Tàu 04,Inbound,7,Văn Quán,15:34:11,15:34:52,41
+134,Tàu 04,Inbound,6,Phùng Khoang,15:36:05,15:36:47,42
+134,Tàu 04,Inbound,5,Vành Đai 3,15:38:10,15:38:50,40
+134,Tàu 04,Inbound,4,Thượng Đình,15:40:01,15:40:44,43
+134,Tàu 04,Inbound,3,Láng,15:42:09,15:42:54,45
+134,Tàu 04,Inbound,2,Thái Hà,15:44:05,15:44:45,40
+134,Tàu 04,Inbound,1,La Thành,15:45:51,15:46:33,42
+134,Tàu 04,Inbound,0,Cát Linh,15:47:42,15:48:12,30
+135,Tàu 05,Outbound,0,Cát Linh,15:36:00,15:36:00,0
+135,Tàu 05,Outbound,1,La Thành,15:37:08,15:37:50,42
+135,Tàu 05,Outbound,2,Thái Hà,15:38:56,15:39:36,40
+135,Tàu 05,Outbound,3,Láng,15:40:47,15:41:32,45
+135,Tàu 05,Outbound,4,Thượng Đình,15:42:57,15:43:40,43
+135,Tàu 05,Outbound,5,Vành Đai 3,15:44:51,15:45:31,40
+135,Tàu 05,Outbound,6,Phùng Khoang,15:46:54,15:47:36,42
+135,Tàu 05,Outbound,7,Văn Quán,15:48:49,15:49:30,41
+135,Tàu 05,Outbound,8,Hà Đông,15:50:48,15:51:28,40
+135,Tàu 05,Outbound,9,La Khê,15:52:55,15:53:37,42
+135,Tàu 05,Outbound,10,Văn Khê,15:55:10,15:55:52,42
+135,Tàu 05,Outbound,11,Yên Nghĩa,15:57:42,15:58:18,36
+136,Tàu 06,Inbound,11,Yên Nghĩa,15:36:00,15:36:00,0
+136,Tàu 06,Inbound,10,Văn Khê,15:37:49,15:38:31,42
+136,Tàu 06,Inbound,9,La Khê,15:40:04,15:40:46,42
+136,Tàu 06,Inbound,8,Hà Đông,15:42:13,15:42:53,40
+136,Tàu 06,Inbound,7,Văn Quán,15:44:11,15:44:52,41
+136,Tàu 06,Inbound,6,Phùng Khoang,15:46:05,15:46:47,42
+136,Tàu 06,Inbound,5,Vành Đai 3,15:48:10,15:48:50,40
+136,Tàu 06,Inbound,4,Thượng Đình,15:50:01,15:50:44,43
+136,Tàu 06,Inbound,3,Láng,15:52:09,15:52:54,45
+136,Tàu 06,Inbound,2,Thái Hà,15:54:05,15:54:45,40
+136,Tàu 06,Inbound,1,La Thành,15:55:51,15:56:33,42
+136,Tàu 06,Inbound,0,Cát Linh,15:57:42,15:58:12,30
+137,Tàu 07,Outbound,0,Cát Linh,15:46:00,15:46:00,0
+137,Tàu 07,Outbound,1,La Thành,15:47:08,15:47:50,42
+137,Tàu 07,Outbound,2,Thái Hà,15:48:56,15:49:36,40
+137,Tàu 07,Outbound,3,Láng,15:50:47,15:51:32,45
+137,Tàu 07,Outbound,4,Thượng Đình,15:52:57,15:53:40,43
+137,Tàu 07,Outbound,5,Vành Đai 3,15:54:51,15:55:31,40
+137,Tàu 07,Outbound,6,Phùng Khoang,15:56:54,15:57:36,42
+137,Tàu 07,Outbound,7,Văn Quán,15:58:49,15:59:30,41
+137,Tàu 07,Outbound,8,Hà Đông,16:00:48,16:01:28,40
+137,Tàu 07,Outbound,9,La Khê,16:02:55,16:03:37,42
+137,Tàu 07,Outbound,10,Văn Khê,16:05:10,16:05:52,42
+137,Tàu 07,Outbound,11,Yên Nghĩa,16:07:42,16:08:18,36
+138,Tàu 08,Inbound,11,Yên Nghĩa,15:46:00,15:46:00,0
+138,Tàu 08,Inbound,10,Văn Khê,15:47:49,15:48:31,42
+138,Tàu 08,Inbound,9,La Khê,15:50:04,15:50:46,42
+138,Tàu 08,Inbound,8,Hà Đông,15:52:13,15:52:53,40
+138,Tàu 08,Inbound,7,Văn Quán,15:54:11,15:54:52,41
+138,Tàu 08,Inbound,6,Phùng Khoang,15:56:05,15:56:47,42
+138,Tàu 08,Inbound,5,Vành Đai 3,15:58:10,15:58:50,40
+138,Tàu 08,Inbound,4,Thượng Đình,16:00:01,16:00:44,43
+138,Tàu 08,Inbound,3,Láng,16:02:09,16:02:54,45
+138,Tàu 08,Inbound,2,Thái Hà,16:04:05,16:04:45,40
+138,Tàu 08,Inbound,1,La Thành,16:05:51,16:06:33,42
+138,Tàu 08,Inbound,0,Cát Linh,16:07:42,16:08:12,30
+139,Tàu 09,Outbound,0,Cát Linh,15:56:00,15:56:00,0
+139,Tàu 09,Outbound,1,La Thành,15:57:08,15:57:50,42
+139,Tàu 09,Outbound,2,Thái Hà,15:58:56,15:59:36,40
+139,Tàu 09,Outbound,3,Láng,16:00:47,16:01:32,45
+139,Tàu 09,Outbound,4,Thượng Đình,16:02:57,16:03:40,43
+139,Tàu 09,Outbound,5,Vành Đai 3,16:04:51,16:05:31,40
+139,Tàu 09,Outbound,6,Phùng Khoang,16:06:54,16:07:36,42
+139,Tàu 09,Outbound,7,Văn Quán,16:08:49,16:09:30,41
+139,Tàu 09,Outbound,8,Hà Đông,16:10:48,16:11:28,40
+139,Tàu 09,Outbound,9,La Khê,16:12:55,16:13:37,42
+139,Tàu 09,Outbound,10,Văn Khê,16:15:10,16:15:52,42
+139,Tàu 09,Outbound,11,Yên Nghĩa,16:17:42,16:18:18,36
+140,Tàu 10,Inbound,11,Yên Nghĩa,15:56:00,15:56:00,0
+140,Tàu 10,Inbound,10,Văn Khê,15:57:49,15:58:31,42
+140,Tàu 10,Inbound,9,La Khê,16:00:04,16:00:46,42
+140,Tàu 10,Inbound,8,Hà Đông,16:02:13,16:02:53,40
+140,Tàu 10,Inbound,7,Văn Quán,16:04:11,16:04:52,41
+140,Tàu 10,Inbound,6,Phùng Khoang,16:06:05,16:06:47,42
+140,Tàu 10,Inbound,5,Vành Đai 3,16:08:10,16:08:50,40
+140,Tàu 10,Inbound,4,Thượng Đình,16:10:01,16:10:44,43
+140,Tàu 10,Inbound,3,Láng,16:12:09,16:12:54,45
+140,Tàu 10,Inbound,2,Thái Hà,16:14:05,16:14:45,40
+140,Tàu 10,Inbound,1,La Thành,16:15:51,16:16:33,42
+140,Tàu 10,Inbound,0,Cát Linh,16:17:42,16:18:12,30
+141,Tàu 01,Outbound,0,Cát Linh,16:06:00,16:06:00,0
+141,Tàu 01,Outbound,1,La Thành,16:07:08,16:07:50,42
+141,Tàu 01,Outbound,2,Thái Hà,16:08:56,16:09:36,40
+141,Tàu 01,Outbound,3,Láng,16:10:47,16:11:32,45
+141,Tàu 01,Outbound,4,Thượng Đình,16:12:57,16:13:40,43
+141,Tàu 01,Outbound,5,Vành Đai 3,16:14:51,16:15:31,40
+141,Tàu 01,Outbound,6,Phùng Khoang,16:16:54,16:17:36,42
+141,Tàu 01,Outbound,7,Văn Quán,16:18:49,16:19:30,41
+141,Tàu 01,Outbound,8,Hà Đông,16:20:48,16:21:28,40
+141,Tàu 01,Outbound,9,La Khê,16:22:55,16:23:37,42
+141,Tàu 01,Outbound,10,Văn Khê,16:25:10,16:25:52,42
+141,Tàu 01,Outbound,11,Yên Nghĩa,16:27:42,16:28:18,36
+142,Tàu 02,Inbound,11,Yên Nghĩa,16:06:00,16:06:00,0
+142,Tàu 02,Inbound,10,Văn Khê,16:07:49,16:08:31,42
+142,Tàu 02,Inbound,9,La Khê,16:10:04,16:10:46,42
+142,Tàu 02,Inbound,8,Hà Đông,16:12:13,16:12:53,40
+142,Tàu 02,Inbound,7,Văn Quán,16:14:11,16:14:52,41
+142,Tàu 02,Inbound,6,Phùng Khoang,16:16:05,16:16:47,42
+142,Tàu 02,Inbound,5,Vành Đai 3,16:18:10,16:18:50,40
+142,Tàu 02,Inbound,4,Thượng Đình,16:20:01,16:20:44,43
+142,Tàu 02,Inbound,3,Láng,16:22:09,16:22:54,45
+142,Tàu 02,Inbound,2,Thái Hà,16:24:05,16:24:45,40
+142,Tàu 02,Inbound,1,La Thành,16:25:51,16:26:33,42
+142,Tàu 02,Inbound,0,Cát Linh,16:27:42,16:28:12,30
+143,Tàu 03,Outbound,0,Cát Linh,16:16:00,16:16:00,0
+143,Tàu 03,Outbound,1,La Thành,16:17:08,16:17:50,42
+143,Tàu 03,Outbound,2,Thái Hà,16:18:56,16:19:36,40
+143,Tàu 03,Outbound,3,Láng,16:20:47,16:21:32,45
+143,Tàu 03,Outbound,4,Thượng Đình,16:22:57,16:23:40,43
+143,Tàu 03,Outbound,5,Vành Đai 3,16:24:51,16:25:31,40
+143,Tàu 03,Outbound,6,Phùng Khoang,16:26:54,16:27:36,42
+143,Tàu 03,Outbound,7,Văn Quán,16:28:49,16:29:30,41
+143,Tàu 03,Outbound,8,Hà Đông,16:30:48,16:31:28,40
+143,Tàu 03,Outbound,9,La Khê,16:32:55,16:33:37,42
+143,Tàu 03,Outbound,10,Văn Khê,16:35:10,16:35:52,42
+143,Tàu 03,Outbound,11,Yên Nghĩa,16:37:42,16:38:18,36
+144,Tàu 04,Inbound,11,Yên Nghĩa,16:16:00,16:16:00,0
+144,Tàu 04,Inbound,10,Văn Khê,16:17:49,16:18:31,42
+144,Tàu 04,Inbound,9,La Khê,16:20:04,16:20:46,42
+144,Tàu 04,Inbound,8,Hà Đông,16:22:13,16:22:53,40
+144,Tàu 04,Inbound,7,Văn Quán,16:24:11,16:24:52,41
+144,Tàu 04,Inbound,6,Phùng Khoang,16:26:05,16:26:47,42
+144,Tàu 04,Inbound,5,Vành Đai 3,16:28:10,16:28:50,40
+144,Tàu 04,Inbound,4,Thượng Đình,16:30:01,16:30:44,43
+144,Tàu 04,Inbound,3,Láng,16:32:09,16:32:54,45
+144,Tàu 04,Inbound,2,Thái Hà,16:34:05,16:34:45,40
+144,Tàu 04,Inbound,1,La Thành,16:35:51,16:36:33,42
+144,Tàu 04,Inbound,0,Cát Linh,16:37:42,16:38:12,30
+145,Tàu 05,Outbound,0,Cát Linh,16:26:00,16:26:00,0
+145,Tàu 05,Outbound,1,La Thành,16:27:08,16:27:50,42
+145,Tàu 05,Outbound,2,Thái Hà,16:28:56,16:29:36,40
+145,Tàu 05,Outbound,3,Láng,16:30:47,16:31:32,45
+145,Tàu 05,Outbound,4,Thượng Đình,16:32:57,16:33:40,43
+145,Tàu 05,Outbound,5,Vành Đai 3,16:34:51,16:35:31,40
+145,Tàu 05,Outbound,6,Phùng Khoang,16:36:54,16:37:36,42
+145,Tàu 05,Outbound,7,Văn Quán,16:38:49,16:39:30,41
+145,Tàu 05,Outbound,8,Hà Đông,16:40:48,16:41:28,40
+145,Tàu 05,Outbound,9,La Khê,16:42:55,16:43:37,42
+145,Tàu 05,Outbound,10,Văn Khê,16:45:10,16:45:52,42
+145,Tàu 05,Outbound,11,Yên Nghĩa,16:47:42,16:48:18,36
+146,Tàu 06,Inbound,11,Yên Nghĩa,16:26:00,16:26:00,0
+146,Tàu 06,Inbound,10,Văn Khê,16:27:49,16:28:31,42
+146,Tàu 06,Inbound,9,La Khê,16:30:04,16:30:46,42
+146,Tàu 06,Inbound,8,Hà Đông,16:32:13,16:32:53,40
+146,Tàu 06,Inbound,7,Văn Quán,16:34:11,16:34:52,41
+146,Tàu 06,Inbound,6,Phùng Khoang,16:36:05,16:36:47,42
+146,Tàu 06,Inbound,5,Vành Đai 3,16:38:10,16:38:50,40
+146,Tàu 06,Inbound,4,Thượng Đình,16:40:01,16:40:44,43
+146,Tàu 06,Inbound,3,Láng,16:42:09,16:42:54,45
+146,Tàu 06,Inbound,2,Thái Hà,16:44:05,16:44:45,40
+146,Tàu 06,Inbound,1,La Thành,16:45:51,16:46:33,42
+146,Tàu 06,Inbound,0,Cát Linh,16:47:42,16:48:12,30
+147,Tàu 07,Outbound,0,Cát Linh,16:36:00,16:36:00,0
+147,Tàu 07,Outbound,1,La Thành,16:37:08,16:37:50,42
+147,Tàu 07,Outbound,2,Thái Hà,16:38:56,16:39:36,40
+147,Tàu 07,Outbound,3,Láng,16:40:47,16:41:32,45
+147,Tàu 07,Outbound,4,Thượng Đình,16:42:57,16:43:40,43
+147,Tàu 07,Outbound,5,Vành Đai 3,16:44:51,16:45:31,40
+147,Tàu 07,Outbound,6,Phùng Khoang,16:46:54,16:47:36,42
+147,Tàu 07,Outbound,7,Văn Quán,16:48:49,16:49:30,41
+147,Tàu 07,Outbound,8,Hà Đông,16:50:48,16:51:28,40
+147,Tàu 07,Outbound,9,La Khê,16:52:55,16:53:37,42
+147,Tàu 07,Outbound,10,Văn Khê,16:55:10,16:55:52,42
+147,Tàu 07,Outbound,11,Yên Nghĩa,16:57:42,16:58:18,36
+148,Tàu 08,Inbound,11,Yên Nghĩa,16:36:00,16:36:00,0
+148,Tàu 08,Inbound,10,Văn Khê,16:37:49,16:38:31,42
+148,Tàu 08,Inbound,9,La Khê,16:40:04,16:40:46,42
+148,Tàu 08,Inbound,8,Hà Đông,16:42:13,16:42:53,40
+148,Tàu 08,Inbound,7,Văn Quán,16:44:11,16:44:52,41
+148,Tàu 08,Inbound,6,Phùng Khoang,16:46:05,16:46:47,42
+148,Tàu 08,Inbound,5,Vành Đai 3,16:48:10,16:48:50,40
+148,Tàu 08,Inbound,4,Thượng Đình,16:50:01,16:50:44,43
+148,Tàu 08,Inbound,3,Láng,16:52:09,16:52:54,45
+148,Tàu 08,Inbound,2,Thái Hà,16:54:05,16:54:45,40
+148,Tàu 08,Inbound,1,La Thành,16:55:51,16:56:33,42
+148,Tàu 08,Inbound,0,Cát Linh,16:57:42,16:58:12,30
+149,Tàu 09,Outbound,0,Cát Linh,16:42:00,16:42:00,0
+149,Tàu 09,Outbound,1,La Thành,16:43:08,16:43:50,42
+149,Tàu 09,Outbound,2,Thái Hà,16:44:56,16:45:36,40
+149,Tàu 09,Outbound,3,Láng,16:46:47,16:47:32,45
+149,Tàu 09,Outbound,4,Thượng Đình,16:48:57,16:49:40,43
+149,Tàu 09,Outbound,5,Vành Đai 3,16:50:51,16:51:31,40
+149,Tàu 09,Outbound,6,Phùng Khoang,16:52:54,16:53:36,42
+149,Tàu 09,Outbound,7,Văn Quán,16:54:49,16:55:30,41
+149,Tàu 09,Outbound,8,Hà Đông,16:56:48,16:57:28,40
+149,Tàu 09,Outbound,9,La Khê,16:58:55,16:59:37,42
+149,Tàu 09,Outbound,10,Văn Khê,17:01:10,17:01:52,42
+149,Tàu 09,Outbound,11,Yên Nghĩa,17:03:42,17:04:18,36
+150,Tàu 10,Inbound,11,Yên Nghĩa,16:42:00,16:42:00,0
+150,Tàu 10,Inbound,10,Văn Khê,16:43:49,16:44:31,42
+150,Tàu 10,Inbound,9,La Khê,16:46:04,16:46:46,42
+150,Tàu 10,Inbound,8,Hà Đông,16:48:13,16:48:53,40
+150,Tàu 10,Inbound,7,Văn Quán,16:50:11,16:50:52,41
+150,Tàu 10,Inbound,6,Phùng Khoang,16:52:05,16:52:47,42
+150,Tàu 10,Inbound,5,Vành Đai 3,16:54:10,16:54:50,40
+150,Tàu 10,Inbound,4,Thượng Đình,16:56:01,16:56:44,43
+150,Tàu 10,Inbound,3,Láng,16:58:09,16:58:54,45
+150,Tàu 10,Inbound,2,Thái Hà,17:00:05,17:00:45,40
+150,Tàu 10,Inbound,1,La Thành,17:01:51,17:02:33,42
+150,Tàu 10,Inbound,0,Cát Linh,17:03:42,17:04:12,30
+151,Tàu 01,Outbound,0,Cát Linh,16:48:00,16:48:00,0
+151,Tàu 01,Outbound,1,La Thành,16:49:08,16:49:50,42
+151,Tàu 01,Outbound,2,Thái Hà,16:50:56,16:51:36,40
+151,Tàu 01,Outbound,3,Láng,16:52:47,16:53:32,45
+151,Tàu 01,Outbound,4,Thượng Đình,16:54:57,16:55:40,43
+151,Tàu 01,Outbound,5,Vành Đai 3,16:56:51,16:57:31,40
+151,Tàu 01,Outbound,6,Phùng Khoang,16:58:54,16:59:36,42
+151,Tàu 01,Outbound,7,Văn Quán,17:00:49,17:01:30,41
+151,Tàu 01,Outbound,8,Hà Đông,17:02:48,17:03:28,40
+151,Tàu 01,Outbound,9,La Khê,17:04:55,17:05:37,42
+151,Tàu 01,Outbound,10,Văn Khê,17:07:10,17:07:52,42
+151,Tàu 01,Outbound,11,Yên Nghĩa,17:09:42,17:10:18,36
+152,Tàu 02,Inbound,11,Yên Nghĩa,16:48:00,16:48:00,0
+152,Tàu 02,Inbound,10,Văn Khê,16:49:49,16:50:31,42
+152,Tàu 02,Inbound,9,La Khê,16:52:04,16:52:46,42
+152,Tàu 02,Inbound,8,Hà Đông,16:54:13,16:54:53,40
+152,Tàu 02,Inbound,7,Văn Quán,16:56:11,16:56:52,41
+152,Tàu 02,Inbound,6,Phùng Khoang,16:58:05,16:58:47,42
+152,Tàu 02,Inbound,5,Vành Đai 3,17:00:10,17:00:50,40
+152,Tàu 02,Inbound,4,Thượng Đình,17:02:01,17:02:44,43
+152,Tàu 02,Inbound,3,Láng,17:04:09,17:04:54,45
+152,Tàu 02,Inbound,2,Thái Hà,17:06:05,17:06:45,40
+152,Tàu 02,Inbound,1,La Thành,17:07:51,17:08:33,42
+152,Tàu 02,Inbound,0,Cát Linh,17:09:42,17:10:12,30
+153,Tàu 03,Outbound,0,Cát Linh,16:54:00,16:54:00,0
+153,Tàu 03,Outbound,1,La Thành,16:55:08,16:55:50,42
+153,Tàu 03,Outbound,2,Thái Hà,16:56:56,16:57:36,40
+153,Tàu 03,Outbound,3,Láng,16:58:47,16:59:32,45
+153,Tàu 03,Outbound,4,Thượng Đình,17:00:57,17:01:40,43
+153,Tàu 03,Outbound,5,Vành Đai 3,17:02:51,17:03:31,40
+153,Tàu 03,Outbound,6,Phùng Khoang,17:04:54,17:05:36,42
+153,Tàu 03,Outbound,7,Văn Quán,17:06:49,17:07:30,41
+153,Tàu 03,Outbound,8,Hà Đông,17:08:48,17:09:28,40
+153,Tàu 03,Outbound,9,La Khê,17:10:55,17:11:37,42
+153,Tàu 03,Outbound,10,Văn Khê,17:13:10,17:13:52,42
+153,Tàu 03,Outbound,11,Yên Nghĩa,17:15:42,17:16:18,36
+154,Tàu 04,Inbound,11,Yên Nghĩa,16:54:00,16:54:00,0
+154,Tàu 04,Inbound,10,Văn Khê,16:55:49,16:56:31,42
+154,Tàu 04,Inbound,9,La Khê,16:58:04,16:58:46,42
+154,Tàu 04,Inbound,8,Hà Đông,17:00:13,17:00:53,40
+154,Tàu 04,Inbound,7,Văn Quán,17:02:11,17:02:52,41
+154,Tàu 04,Inbound,6,Phùng Khoang,17:04:05,17:04:47,42
+154,Tàu 04,Inbound,5,Vành Đai 3,17:06:10,17:06:50,40
+154,Tàu 04,Inbound,4,Thượng Đình,17:08:01,17:08:44,43
+154,Tàu 04,Inbound,3,Láng,17:10:09,17:10:54,45
+154,Tàu 04,Inbound,2,Thái Hà,17:12:05,17:12:45,40
+154,Tàu 04,Inbound,1,La Thành,17:13:51,17:14:33,42
+154,Tàu 04,Inbound,0,Cát Linh,17:15:42,17:16:12,30
+155,Tàu 05,Outbound,0,Cát Linh,17:00:00,17:00:00,0
+155,Tàu 05,Outbound,1,La Thành,17:01:08,17:01:50,42
+155,Tàu 05,Outbound,2,Thái Hà,17:02:56,17:03:36,40
+155,Tàu 05,Outbound,3,Láng,17:04:47,17:05:32,45
+155,Tàu 05,Outbound,4,Thượng Đình,17:06:57,17:07:40,43
+155,Tàu 05,Outbound,5,Vành Đai 3,17:08:51,17:09:31,40
+155,Tàu 05,Outbound,6,Phùng Khoang,17:10:54,17:11:36,42
+155,Tàu 05,Outbound,7,Văn Quán,17:12:49,17:13:30,41
+155,Tàu 05,Outbound,8,Hà Đông,17:14:48,17:15:28,40
+155,Tàu 05,Outbound,9,La Khê,17:16:55,17:17:37,42
+155,Tàu 05,Outbound,10,Văn Khê,17:19:10,17:19:52,42
+155,Tàu 05,Outbound,11,Yên Nghĩa,17:21:42,17:22:18,36
+156,Tàu 06,Inbound,11,Yên Nghĩa,17:00:00,17:00:00,0
+156,Tàu 06,Inbound,10,Văn Khê,17:01:49,17:02:31,42
+156,Tàu 06,Inbound,9,La Khê,17:04:04,17:04:46,42
+156,Tàu 06,Inbound,8,Hà Đông,17:06:13,17:06:53,40
+156,Tàu 06,Inbound,7,Văn Quán,17:08:11,17:08:52,41
+156,Tàu 06,Inbound,6,Phùng Khoang,17:10:05,17:10:47,42
+156,Tàu 06,Inbound,5,Vành Đai 3,17:12:10,17:12:50,40
+156,Tàu 06,Inbound,4,Thượng Đình,17:14:01,17:14:44,43
+156,Tàu 06,Inbound,3,Láng,17:16:09,17:16:54,45
+156,Tàu 06,Inbound,2,Thái Hà,17:18:05,17:18:45,40
+156,Tàu 06,Inbound,1,La Thành,17:19:51,17:20:33,42
+156,Tàu 06,Inbound,0,Cát Linh,17:21:42,17:22:12,30
+157,Tàu 07,Outbound,0,Cát Linh,17:06:00,17:06:00,0
+157,Tàu 07,Outbound,1,La Thành,17:07:08,17:07:50,42
+157,Tàu 07,Outbound,2,Thái Hà,17:08:56,17:09:36,40
+157,Tàu 07,Outbound,3,Láng,17:10:47,17:11:32,45
+157,Tàu 07,Outbound,4,Thượng Đình,17:12:57,17:13:40,43
+157,Tàu 07,Outbound,5,Vành Đai 3,17:14:51,17:15:31,40
+157,Tàu 07,Outbound,6,Phùng Khoang,17:16:54,17:17:36,42
+157,Tàu 07,Outbound,7,Văn Quán,17:18:49,17:19:30,41
+157,Tàu 07,Outbound,8,Hà Đông,17:20:48,17:21:28,40
+157,Tàu 07,Outbound,9,La Khê,17:22:55,17:23:37,42
+157,Tàu 07,Outbound,10,Văn Khê,17:25:10,17:25:52,42
+157,Tàu 07,Outbound,11,Yên Nghĩa,17:27:42,17:28:18,36
+158,Tàu 08,Inbound,11,Yên Nghĩa,17:06:00,17:06:00,0
+158,Tàu 08,Inbound,10,Văn Khê,17:07:49,17:08:31,42
+158,Tàu 08,Inbound,9,La Khê,17:10:04,17:10:46,42
+158,Tàu 08,Inbound,8,Hà Đông,17:12:13,17:12:53,40
+158,Tàu 08,Inbound,7,Văn Quán,17:14:11,17:14:52,41
+158,Tàu 08,Inbound,6,Phùng Khoang,17:16:05,17:16:47,42
+158,Tàu 08,Inbound,5,Vành Đai 3,17:18:10,17:18:50,40
+158,Tàu 08,Inbound,4,Thượng Đình,17:20:01,17:20:44,43
+158,Tàu 08,Inbound,3,Láng,17:22:09,17:22:54,45
+158,Tàu 08,Inbound,2,Thái Hà,17:24:05,17:24:45,40
+158,Tàu 08,Inbound,1,La Thành,17:25:51,17:26:33,42
+158,Tàu 08,Inbound,0,Cát Linh,17:27:42,17:28:12,30
+159,Tàu 09,Outbound,0,Cát Linh,17:12:00,17:12:00,0
+159,Tàu 09,Outbound,1,La Thành,17:13:08,17:13:50,42
+159,Tàu 09,Outbound,2,Thái Hà,17:14:56,17:15:36,40
+159,Tàu 09,Outbound,3,Láng,17:16:47,17:17:32,45
+159,Tàu 09,Outbound,4,Thượng Đình,17:18:57,17:19:40,43
+159,Tàu 09,Outbound,5,Vành Đai 3,17:20:51,17:21:31,40
+159,Tàu 09,Outbound,6,Phùng Khoang,17:22:54,17:23:36,42
+159,Tàu 09,Outbound,7,Văn Quán,17:24:49,17:25:30,41
+159,Tàu 09,Outbound,8,Hà Đông,17:26:48,17:27:28,40
+159,Tàu 09,Outbound,9,La Khê,17:28:55,17:29:37,42
+159,Tàu 09,Outbound,10,Văn Khê,17:31:10,17:31:52,42
+159,Tàu 09,Outbound,11,Yên Nghĩa,17:33:42,17:34:18,36
+160,Tàu 10,Inbound,11,Yên Nghĩa,17:12:00,17:12:00,0
+160,Tàu 10,Inbound,10,Văn Khê,17:13:49,17:14:31,42
+160,Tàu 10,Inbound,9,La Khê,17:16:04,17:16:46,42
+160,Tàu 10,Inbound,8,Hà Đông,17:18:13,17:18:53,40
+160,Tàu 10,Inbound,7,Văn Quán,17:20:11,17:20:52,41
+160,Tàu 10,Inbound,6,Phùng Khoang,17:22:05,17:22:47,42
+160,Tàu 10,Inbound,5,Vành Đai 3,17:24:10,17:24:50,40
+160,Tàu 10,Inbound,4,Thượng Đình,17:26:01,17:26:44,43
+160,Tàu 10,Inbound,3,Láng,17:28:09,17:28:54,45
+160,Tàu 10,Inbound,2,Thái Hà,17:30:05,17:30:45,40
+160,Tàu 10,Inbound,1,La Thành,17:31:51,17:32:33,42
+160,Tàu 10,Inbound,0,Cát Linh,17:33:42,17:34:12,30
+161,Tàu 01,Outbound,0,Cát Linh,17:18:00,17:18:00,0
+161,Tàu 01,Outbound,1,La Thành,17:19:08,17:19:50,42
+161,Tàu 01,Outbound,2,Thái Hà,17:20:56,17:21:36,40
+161,Tàu 01,Outbound,3,Láng,17:22:47,17:23:32,45
+161,Tàu 01,Outbound,4,Thượng Đình,17:24:57,17:25:40,43
+161,Tàu 01,Outbound,5,Vành Đai 3,17:26:51,17:27:31,40
+161,Tàu 01,Outbound,6,Phùng Khoang,17:28:54,17:29:36,42
+161,Tàu 01,Outbound,7,Văn Quán,17:30:49,17:31:30,41
+161,Tàu 01,Outbound,8,Hà Đông,17:32:48,17:33:28,40
+161,Tàu 01,Outbound,9,La Khê,17:34:55,17:35:37,42
+161,Tàu 01,Outbound,10,Văn Khê,17:37:10,17:37:52,42
+161,Tàu 01,Outbound,11,Yên Nghĩa,17:39:42,17:40:18,36
+162,Tàu 02,Inbound,11,Yên Nghĩa,17:18:00,17:18:00,0
+162,Tàu 02,Inbound,10,Văn Khê,17:19:49,17:20:31,42
+162,Tàu 02,Inbound,9,La Khê,17:22:04,17:22:46,42
+162,Tàu 02,Inbound,8,Hà Đông,17:24:13,17:24:53,40
+162,Tàu 02,Inbound,7,Văn Quán,17:26:11,17:26:52,41
+162,Tàu 02,Inbound,6,Phùng Khoang,17:28:05,17:28:47,42
+162,Tàu 02,Inbound,5,Vành Đai 3,17:30:10,17:30:50,40
+162,Tàu 02,Inbound,4,Thượng Đình,17:32:01,17:32:44,43
+162,Tàu 02,Inbound,3,Láng,17:34:09,17:34:54,45
+162,Tàu 02,Inbound,2,Thái Hà,17:36:05,17:36:45,40
+162,Tàu 02,Inbound,1,La Thành,17:37:51,17:38:33,42
+162,Tàu 02,Inbound,0,Cát Linh,17:39:42,17:40:12,30
+163,Tàu 03,Outbound,0,Cát Linh,17:24:00,17:24:00,0
+163,Tàu 03,Outbound,1,La Thành,17:25:08,17:25:50,42
+163,Tàu 03,Outbound,2,Thái Hà,17:26:56,17:27:36,40
+163,Tàu 03,Outbound,3,Láng,17:28:47,17:29:32,45
+163,Tàu 03,Outbound,4,Thượng Đình,17:30:57,17:31:40,43
+163,Tàu 03,Outbound,5,Vành Đai 3,17:32:51,17:33:31,40
+163,Tàu 03,Outbound,6,Phùng Khoang,17:34:54,17:35:36,42
+163,Tàu 03,Outbound,7,Văn Quán,17:36:49,17:37:30,41
+163,Tàu 03,Outbound,8,Hà Đông,17:38:48,17:39:28,40
+163,Tàu 03,Outbound,9,La Khê,17:40:55,17:41:37,42
+163,Tàu 03,Outbound,10,Văn Khê,17:43:10,17:43:52,42
+163,Tàu 03,Outbound,11,Yên Nghĩa,17:45:42,17:46:18,36
+164,Tàu 04,Inbound,11,Yên Nghĩa,17:24:00,17:24:00,0
+164,Tàu 04,Inbound,10,Văn Khê,17:25:49,17:26:31,42
+164,Tàu 04,Inbound,9,La Khê,17:28:04,17:28:46,42
+164,Tàu 04,Inbound,8,Hà Đông,17:30:13,17:30:53,40
+164,Tàu 04,Inbound,7,Văn Quán,17:32:11,17:32:52,41
+164,Tàu 04,Inbound,6,Phùng Khoang,17:34:05,17:34:47,42
+164,Tàu 04,Inbound,5,Vành Đai 3,17:36:10,17:36:50,40
+164,Tàu 04,Inbound,4,Thượng Đình,17:38:01,17:38:44,43
+164,Tàu 04,Inbound,3,Láng,17:40:09,17:40:54,45
+164,Tàu 04,Inbound,2,Thái Hà,17:42:05,17:42:45,40
+164,Tàu 04,Inbound,1,La Thành,17:43:51,17:44:33,42
+164,Tàu 04,Inbound,0,Cát Linh,17:45:42,17:46:12,30
+165,Tàu 05,Outbound,0,Cát Linh,17:30:00,17:30:00,0
+165,Tàu 05,Outbound,1,La Thành,17:31:08,17:31:50,42
+165,Tàu 05,Outbound,2,Thái Hà,17:32:56,17:33:36,40
+165,Tàu 05,Outbound,3,Láng,17:34:47,17:35:32,45
+165,Tàu 05,Outbound,4,Thượng Đình,17:36:57,17:37:40,43
+165,Tàu 05,Outbound,5,Vành Đai 3,17:38:51,17:39:31,40
+165,Tàu 05,Outbound,6,Phùng Khoang,17:40:54,17:41:36,42
+165,Tàu 05,Outbound,7,Văn Quán,17:42:49,17:43:30,41
+165,Tàu 05,Outbound,8,Hà Đông,17:44:48,17:45:28,40
+165,Tàu 05,Outbound,9,La Khê,17:46:55,17:47:37,42
+165,Tàu 05,Outbound,10,Văn Khê,17:49:10,17:49:52,42
+165,Tàu 05,Outbound,11,Yên Nghĩa,17:51:42,17:52:18,36
+166,Tàu 06,Inbound,11,Yên Nghĩa,17:30:00,17:30:00,0
+166,Tàu 06,Inbound,10,Văn Khê,17:31:49,17:32:31,42
+166,Tàu 06,Inbound,9,La Khê,17:34:04,17:34:46,42
+166,Tàu 06,Inbound,8,Hà Đông,17:36:13,17:36:53,40
+166,Tàu 06,Inbound,7,Văn Quán,17:38:11,17:38:52,41
+166,Tàu 06,Inbound,6,Phùng Khoang,17:40:05,17:40:47,42
+166,Tàu 06,Inbound,5,Vành Đai 3,17:42:10,17:42:50,40
+166,Tàu 06,Inbound,4,Thượng Đình,17:44:01,17:44:44,43
+166,Tàu 06,Inbound,3,Láng,17:46:09,17:46:54,45
+166,Tàu 06,Inbound,2,Thái Hà,17:48:05,17:48:45,40
+166,Tàu 06,Inbound,1,La Thành,17:49:51,17:50:33,42
+166,Tàu 06,Inbound,0,Cát Linh,17:51:42,17:52:12,30
+167,Tàu 07,Outbound,0,Cát Linh,17:36:00,17:36:00,0
+167,Tàu 07,Outbound,1,La Thành,17:37:08,17:37:50,42
+167,Tàu 07,Outbound,2,Thái Hà,17:38:56,17:39:36,40
+167,Tàu 07,Outbound,3,Láng,17:40:47,17:41:32,45
+167,Tàu 07,Outbound,4,Thượng Đình,17:42:57,17:43:40,43
+167,Tàu 07,Outbound,5,Vành Đai 3,17:44:51,17:45:31,40
+167,Tàu 07,Outbound,6,Phùng Khoang,17:46:54,17:47:36,42
+167,Tàu 07,Outbound,7,Văn Quán,17:48:49,17:49:30,41
+167,Tàu 07,Outbound,8,Hà Đông,17:50:48,17:51:28,40
+167,Tàu 07,Outbound,9,La Khê,17:52:55,17:53:37,42
+167,Tàu 07,Outbound,10,Văn Khê,17:55:10,17:55:52,42
+167,Tàu 07,Outbound,11,Yên Nghĩa,17:57:42,17:58:18,36
+168,Tàu 08,Inbound,11,Yên Nghĩa,17:36:00,17:36:00,0
+168,Tàu 08,Inbound,10,Văn Khê,17:37:49,17:38:31,42
+168,Tàu 08,Inbound,9,La Khê,17:40:04,17:40:46,42
+168,Tàu 08,Inbound,8,Hà Đông,17:42:13,17:42:53,40
+168,Tàu 08,Inbound,7,Văn Quán,17:44:11,17:44:52,41
+168,Tàu 08,Inbound,6,Phùng Khoang,17:46:05,17:46:47,42
+168,Tàu 08,Inbound,5,Vành Đai 3,17:48:10,17:48:50,40
+168,Tàu 08,Inbound,4,Thượng Đình,17:50:01,17:50:44,43
+168,Tàu 08,Inbound,3,Láng,17:52:09,17:52:54,45
+168,Tàu 08,Inbound,2,Thái Hà,17:54:05,17:54:45,40
+168,Tàu 08,Inbound,1,La Thành,17:55:51,17:56:33,42
+168,Tàu 08,Inbound,0,Cát Linh,17:57:42,17:58:12,30
+169,Tàu 09,Outbound,0,Cát Linh,17:42:00,17:42:00,0
+169,Tàu 09,Outbound,1,La Thành,17:43:08,17:43:50,42
+169,Tàu 09,Outbound,2,Thái Hà,17:44:56,17:45:36,40
+169,Tàu 09,Outbound,3,Láng,17:46:47,17:47:32,45
+169,Tàu 09,Outbound,4,Thượng Đình,17:48:57,17:49:40,43
+169,Tàu 09,Outbound,5,Vành Đai 3,17:50:51,17:51:31,40
+169,Tàu 09,Outbound,6,Phùng Khoang,17:52:54,17:53:36,42
+169,Tàu 09,Outbound,7,Văn Quán,17:54:49,17:55:30,41
+169,Tàu 09,Outbound,8,Hà Đông,17:56:48,17:57:28,40
+169,Tàu 09,Outbound,9,La Khê,17:58:55,17:59:37,42
+169,Tàu 09,Outbound,10,Văn Khê,18:01:10,18:01:52,42
+169,Tàu 09,Outbound,11,Yên Nghĩa,18:03:42,18:04:18,36
+170,Tàu 10,Inbound,11,Yên Nghĩa,17:42:00,17:42:00,0
+170,Tàu 10,Inbound,10,Văn Khê,17:43:49,17:44:31,42
+170,Tàu 10,Inbound,9,La Khê,17:46:04,17:46:46,42
+170,Tàu 10,Inbound,8,Hà Đông,17:48:13,17:48:53,40
+170,Tàu 10,Inbound,7,Văn Quán,17:50:11,17:50:52,41
+170,Tàu 10,Inbound,6,Phùng Khoang,17:52:05,17:52:47,42
+170,Tàu 10,Inbound,5,Vành Đai 3,17:54:10,17:54:50,40
+170,Tàu 10,Inbound,4,Thượng Đình,17:56:01,17:56:44,43
+170,Tàu 10,Inbound,3,Láng,17:58:09,17:58:54,45
+170,Tàu 10,Inbound,2,Thái Hà,18:00:05,18:00:45,40
+170,Tàu 10,Inbound,1,La Thành,18:01:51,18:02:33,42
+170,Tàu 10,Inbound,0,Cát Linh,18:03:42,18:04:12,30
+171,Tàu 01,Outbound,0,Cát Linh,17:48:00,17:48:00,0
+171,Tàu 01,Outbound,1,La Thành,17:49:08,17:49:50,42
+171,Tàu 01,Outbound,2,Thái Hà,17:50:56,17:51:36,40
+171,Tàu 01,Outbound,3,Láng,17:52:47,17:53:32,45
+171,Tàu 01,Outbound,4,Thượng Đình,17:54:57,17:55:40,43
+171,Tàu 01,Outbound,5,Vành Đai 3,17:56:51,17:57:31,40
+171,Tàu 01,Outbound,6,Phùng Khoang,17:58:54,17:59:36,42
+171,Tàu 01,Outbound,7,Văn Quán,18:00:49,18:01:30,41
+171,Tàu 01,Outbound,8,Hà Đông,18:02:48,18:03:28,40
+171,Tàu 01,Outbound,9,La Khê,18:04:55,18:05:37,42
+171,Tàu 01,Outbound,10,Văn Khê,18:07:10,18:07:52,42
+171,Tàu 01,Outbound,11,Yên Nghĩa,18:09:42,18:10:18,36
+172,Tàu 02,Inbound,11,Yên Nghĩa,17:48:00,17:48:00,0
+172,Tàu 02,Inbound,10,Văn Khê,17:49:49,17:50:31,42
+172,Tàu 02,Inbound,9,La Khê,17:52:04,17:52:46,42
+172,Tàu 02,Inbound,8,Hà Đông,17:54:13,17:54:53,40
+172,Tàu 02,Inbound,7,Văn Quán,17:56:11,17:56:52,41
+172,Tàu 02,Inbound,6,Phùng Khoang,17:58:05,17:58:47,42
+172,Tàu 02,Inbound,5,Vành Đai 3,18:00:10,18:00:50,40
+172,Tàu 02,Inbound,4,Thượng Đình,18:02:01,18:02:44,43
+172,Tàu 02,Inbound,3,Láng,18:04:09,18:04:54,45
+172,Tàu 02,Inbound,2,Thái Hà,18:06:05,18:06:45,40
+172,Tàu 02,Inbound,1,La Thành,18:07:51,18:08:33,42
+172,Tàu 02,Inbound,0,Cát Linh,18:09:42,18:10:12,30
+173,Tàu 03,Outbound,0,Cát Linh,17:54:00,17:54:00,0
+173,Tàu 03,Outbound,1,La Thành,17:55:08,17:55:50,42
+173,Tàu 03,Outbound,2,Thái Hà,17:56:56,17:57:36,40
+173,Tàu 03,Outbound,3,Láng,17:58:47,17:59:32,45
+173,Tàu 03,Outbound,4,Thượng Đình,18:00:57,18:01:40,43
+173,Tàu 03,Outbound,5,Vành Đai 3,18:02:51,18:03:31,40
+173,Tàu 03,Outbound,6,Phùng Khoang,18:04:54,18:05:36,42
+173,Tàu 03,Outbound,7,Văn Quán,18:06:49,18:07:30,41
+173,Tàu 03,Outbound,8,Hà Đông,18:08:48,18:09:28,40
+173,Tàu 03,Outbound,9,La Khê,18:10:55,18:11:37,42
+173,Tàu 03,Outbound,10,Văn Khê,18:13:10,18:13:52,42
+173,Tàu 03,Outbound,11,Yên Nghĩa,18:15:42,18:16:18,36
+174,Tàu 04,Inbound,11,Yên Nghĩa,17:54:00,17:54:00,0
+174,Tàu 04,Inbound,10,Văn Khê,17:55:49,17:56:31,42
+174,Tàu 04,Inbound,9,La Khê,17:58:04,17:58:46,42
+174,Tàu 04,Inbound,8,Hà Đông,18:00:13,18:00:53,40
+174,Tàu 04,Inbound,7,Văn Quán,18:02:11,18:02:52,41
+174,Tàu 04,Inbound,6,Phùng Khoang,18:04:05,18:04:47,42
+174,Tàu 04,Inbound,5,Vành Đai 3,18:06:10,18:06:50,40
+174,Tàu 04,Inbound,4,Thượng Đình,18:08:01,18:08:44,43
+174,Tàu 04,Inbound,3,Láng,18:10:09,18:10:54,45
+174,Tàu 04,Inbound,2,Thái Hà,18:12:05,18:12:45,40
+174,Tàu 04,Inbound,1,La Thành,18:13:51,18:14:33,42
+174,Tàu 04,Inbound,0,Cát Linh,18:15:42,18:16:12,30
+175,Tàu 05,Outbound,0,Cát Linh,18:00:00,18:00:00,0
+175,Tàu 05,Outbound,1,La Thành,18:01:08,18:01:50,42
+175,Tàu 05,Outbound,2,Thái Hà,18:02:56,18:03:36,40
+175,Tàu 05,Outbound,3,Láng,18:04:47,18:05:32,45
+175,Tàu 05,Outbound,4,Thượng Đình,18:06:57,18:07:40,43
+175,Tàu 05,Outbound,5,Vành Đai 3,18:08:51,18:09:31,40
+175,Tàu 05,Outbound,6,Phùng Khoang,18:10:54,18:11:36,42
+175,Tàu 05,Outbound,7,Văn Quán,18:12:49,18:13:30,41
+175,Tàu 05,Outbound,8,Hà Đông,18:14:48,18:15:28,40
+175,Tàu 05,Outbound,9,La Khê,18:16:55,18:17:37,42
+175,Tàu 05,Outbound,10,Văn Khê,18:19:10,18:19:52,42
+175,Tàu 05,Outbound,11,Yên Nghĩa,18:21:42,18:22:18,36
+176,Tàu 06,Inbound,11,Yên Nghĩa,18:00:00,18:00:00,0
+176,Tàu 06,Inbound,10,Văn Khê,18:01:49,18:02:31,42
+176,Tàu 06,Inbound,9,La Khê,18:04:04,18:04:46,42
+176,Tàu 06,Inbound,8,Hà Đông,18:06:13,18:06:53,40
+176,Tàu 06,Inbound,7,Văn Quán,18:08:11,18:08:52,41
+176,Tàu 06,Inbound,6,Phùng Khoang,18:10:05,18:10:47,42
+176,Tàu 06,Inbound,5,Vành Đai 3,18:12:10,18:12:50,40
+176,Tàu 06,Inbound,4,Thượng Đình,18:14:01,18:14:44,43
+176,Tàu 06,Inbound,3,Láng,18:16:09,18:16:54,45
+176,Tàu 06,Inbound,2,Thái Hà,18:18:05,18:18:45,40
+176,Tàu 06,Inbound,1,La Thành,18:19:51,18:20:33,42
+176,Tàu 06,Inbound,0,Cát Linh,18:21:42,18:22:12,30
+177,Tàu 07,Outbound,0,Cát Linh,18:06:00,18:06:00,0
+177,Tàu 07,Outbound,1,La Thành,18:07:08,18:07:50,42
+177,Tàu 07,Outbound,2,Thái Hà,18:08:56,18:09:36,40
+177,Tàu 07,Outbound,3,Láng,18:10:47,18:11:32,45
+177,Tàu 07,Outbound,4,Thượng Đình,18:12:57,18:13:40,43
+177,Tàu 07,Outbound,5,Vành Đai 3,18:14:51,18:15:31,40
+177,Tàu 07,Outbound,6,Phùng Khoang,18:16:54,18:17:36,42
+177,Tàu 07,Outbound,7,Văn Quán,18:18:49,18:19:30,41
+177,Tàu 07,Outbound,8,Hà Đông,18:20:48,18:21:28,40
+177,Tàu 07,Outbound,9,La Khê,18:22:55,18:23:37,42
+177,Tàu 07,Outbound,10,Văn Khê,18:25:10,18:25:52,42
+177,Tàu 07,Outbound,11,Yên Nghĩa,18:27:42,18:28:18,36
+178,Tàu 08,Inbound,11,Yên Nghĩa,18:06:00,18:06:00,0
+178,Tàu 08,Inbound,10,Văn Khê,18:07:49,18:08:31,42
+178,Tàu 08,Inbound,9,La Khê,18:10:04,18:10:46,42
+178,Tàu 08,Inbound,8,Hà Đông,18:12:13,18:12:53,40
+178,Tàu 08,Inbound,7,Văn Quán,18:14:11,18:14:52,41
+178,Tàu 08,Inbound,6,Phùng Khoang,18:16:05,18:16:47,42
+178,Tàu 08,Inbound,5,Vành Đai 3,18:18:10,18:18:50,40
+178,Tàu 08,Inbound,4,Thượng Đình,18:20:01,18:20:44,43
+178,Tàu 08,Inbound,3,Láng,18:22:09,18:22:54,45
+178,Tàu 08,Inbound,2,Thái Hà,18:24:05,18:24:45,40
+178,Tàu 08,Inbound,1,La Thành,18:25:51,18:26:33,42
+178,Tàu 08,Inbound,0,Cát Linh,18:27:42,18:28:12,30
+179,Tàu 09,Outbound,0,Cát Linh,18:16:00,18:16:00,0
+179,Tàu 09,Outbound,1,La Thành,18:17:08,18:17:50,42
+179,Tàu 09,Outbound,2,Thái Hà,18:18:56,18:19:36,40
+179,Tàu 09,Outbound,3,Láng,18:20:47,18:21:32,45
+179,Tàu 09,Outbound,4,Thượng Đình,18:22:57,18:23:40,43
+179,Tàu 09,Outbound,5,Vành Đai 3,18:24:51,18:25:31,40
+179,Tàu 09,Outbound,6,Phùng Khoang,18:26:54,18:27:36,42
+179,Tàu 09,Outbound,7,Văn Quán,18:28:49,18:29:30,41
+179,Tàu 09,Outbound,8,Hà Đông,18:30:48,18:31:28,40
+179,Tàu 09,Outbound,9,La Khê,18:32:55,18:33:37,42
+179,Tàu 09,Outbound,10,Văn Khê,18:35:10,18:35:52,42
+179,Tàu 09,Outbound,11,Yên Nghĩa,18:37:42,18:38:18,36
+180,Tàu 10,Inbound,11,Yên Nghĩa,18:16:00,18:16:00,0
+180,Tàu 10,Inbound,10,Văn Khê,18:17:49,18:18:31,42
+180,Tàu 10,Inbound,9,La Khê,18:20:04,18:20:46,42
+180,Tàu 10,Inbound,8,Hà Đông,18:22:13,18:22:53,40
+180,Tàu 10,Inbound,7,Văn Quán,18:24:11,18:24:52,41
+180,Tàu 10,Inbound,6,Phùng Khoang,18:26:05,18:26:47,42
+180,Tàu 10,Inbound,5,Vành Đai 3,18:28:10,18:28:50,40
+180,Tàu 10,Inbound,4,Thượng Đình,18:30:01,18:30:44,43
+180,Tàu 10,Inbound,3,Láng,18:32:09,18:32:54,45
+180,Tàu 10,Inbound,2,Thái Hà,18:34:05,18:34:45,40
+180,Tàu 10,Inbound,1,La Thành,18:35:51,18:36:33,42
+180,Tàu 10,Inbound,0,Cát Linh,18:37:42,18:38:12,30
+181,Tàu 01,Outbound,0,Cát Linh,18:26:00,18:26:00,0
+181,Tàu 01,Outbound,1,La Thành,18:27:08,18:27:50,42
+181,Tàu 01,Outbound,2,Thái Hà,18:28:56,18:29:36,40
+181,Tàu 01,Outbound,3,Láng,18:30:47,18:31:32,45
+181,Tàu 01,Outbound,4,Thượng Đình,18:32:57,18:33:40,43
+181,Tàu 01,Outbound,5,Vành Đai 3,18:34:51,18:35:31,40
+181,Tàu 01,Outbound,6,Phùng Khoang,18:36:54,18:37:36,42
+181,Tàu 01,Outbound,7,Văn Quán,18:38:49,18:39:30,41
+181,Tàu 01,Outbound,8,Hà Đông,18:40:48,18:41:28,40
+181,Tàu 01,Outbound,9,La Khê,18:42:55,18:43:37,42
+181,Tàu 01,Outbound,10,Văn Khê,18:45:10,18:45:52,42
+181,Tàu 01,Outbound,11,Yên Nghĩa,18:47:42,18:48:18,36
+182,Tàu 02,Inbound,11,Yên Nghĩa,18:26:00,18:26:00,0
+182,Tàu 02,Inbound,10,Văn Khê,18:27:49,18:28:31,42
+182,Tàu 02,Inbound,9,La Khê,18:30:04,18:30:46,42
+182,Tàu 02,Inbound,8,Hà Đông,18:32:13,18:32:53,40
+182,Tàu 02,Inbound,7,Văn Quán,18:34:11,18:34:52,41
+182,Tàu 02,Inbound,6,Phùng Khoang,18:36:05,18:36:47,42
+182,Tàu 02,Inbound,5,Vành Đai 3,18:38:10,18:38:50,40
+182,Tàu 02,Inbound,4,Thượng Đình,18:40:01,18:40:44,43
+182,Tàu 02,Inbound,3,Láng,18:42:09,18:42:54,45
+182,Tàu 02,Inbound,2,Thái Hà,18:44:05,18:44:45,40
+182,Tàu 02,Inbound,1,La Thành,18:45:51,18:46:33,42
+182,Tàu 02,Inbound,0,Cát Linh,18:47:42,18:48:12,30
+183,Tàu 03,Outbound,0,Cát Linh,18:36:00,18:36:00,0
+183,Tàu 03,Outbound,1,La Thành,18:37:08,18:37:50,42
+183,Tàu 03,Outbound,2,Thái Hà,18:38:56,18:39:36,40
+183,Tàu 03,Outbound,3,Láng,18:40:47,18:41:32,45
+183,Tàu 03,Outbound,4,Thượng Đình,18:42:57,18:43:40,43
+183,Tàu 03,Outbound,5,Vành Đai 3,18:44:51,18:45:31,40
+183,Tàu 03,Outbound,6,Phùng Khoang,18:46:54,18:47:36,42
+183,Tàu 03,Outbound,7,Văn Quán,18:48:49,18:49:30,41
+183,Tàu 03,Outbound,8,Hà Đông,18:50:48,18:51:28,40
+183,Tàu 03,Outbound,9,La Khê,18:52:55,18:53:37,42
+183,Tàu 03,Outbound,10,Văn Khê,18:55:10,18:55:52,42
+183,Tàu 03,Outbound,11,Yên Nghĩa,18:57:42,18:58:18,36
+184,Tàu 04,Inbound,11,Yên Nghĩa,18:36:00,18:36:00,0
+184,Tàu 04,Inbound,10,Văn Khê,18:37:49,18:38:31,42
+184,Tàu 04,Inbound,9,La Khê,18:40:04,18:40:46,42
+184,Tàu 04,Inbound,8,Hà Đông,18:42:13,18:42:53,40
+184,Tàu 04,Inbound,7,Văn Quán,18:44:11,18:44:52,41
+184,Tàu 04,Inbound,6,Phùng Khoang,18:46:05,18:46:47,42
+184,Tàu 04,Inbound,5,Vành Đai 3,18:48:10,18:48:50,40
+184,Tàu 04,Inbound,4,Thượng Đình,18:50:01,18:50:44,43
+184,Tàu 04,Inbound,3,Láng,18:52:09,18:52:54,45
+184,Tàu 04,Inbound,2,Thái Hà,18:54:05,18:54:45,40
+184,Tàu 04,Inbound,1,La Thành,18:55:51,18:56:33,42
+184,Tàu 04,Inbound,0,Cát Linh,18:57:42,18:58:12,30
+185,Tàu 05,Outbound,0,Cát Linh,18:46:00,18:46:00,0
+185,Tàu 05,Outbound,1,La Thành,18:47:08,18:47:50,42
+185,Tàu 05,Outbound,2,Thái Hà,18:48:56,18:49:36,40
+185,Tàu 05,Outbound,3,Láng,18:50:47,18:51:32,45
+185,Tàu 05,Outbound,4,Thượng Đình,18:52:57,18:53:40,43
+185,Tàu 05,Outbound,5,Vành Đai 3,18:54:51,18:55:31,40
+185,Tàu 05,Outbound,6,Phùng Khoang,18:56:54,18:57:36,42
+185,Tàu 05,Outbound,7,Văn Quán,18:58:49,18:59:30,41
+185,Tàu 05,Outbound,8,Hà Đông,19:00:48,19:01:28,40
+185,Tàu 05,Outbound,9,La Khê,19:02:55,19:03:37,42
+185,Tàu 05,Outbound,10,Văn Khê,19:05:10,19:05:52,42
+185,Tàu 05,Outbound,11,Yên Nghĩa,19:07:42,19:08:18,36
+186,Tàu 06,Inbound,11,Yên Nghĩa,18:46:00,18:46:00,0
+186,Tàu 06,Inbound,10,Văn Khê,18:47:49,18:48:31,42
+186,Tàu 06,Inbound,9,La Khê,18:50:04,18:50:46,42
+186,Tàu 06,Inbound,8,Hà Đông,18:52:13,18:52:53,40
+186,Tàu 06,Inbound,7,Văn Quán,18:54:11,18:54:52,41
+186,Tàu 06,Inbound,6,Phùng Khoang,18:56:05,18:56:47,42
+186,Tàu 06,Inbound,5,Vành Đai 3,18:58:10,18:58:50,40
+186,Tàu 06,Inbound,4,Thượng Đình,19:00:01,19:00:44,43
+186,Tàu 06,Inbound,3,Láng,19:02:09,19:02:54,45
+186,Tàu 06,Inbound,2,Thái Hà,19:04:05,19:04:45,40
+186,Tàu 06,Inbound,1,La Thành,19:05:51,19:06:33,42
+186,Tàu 06,Inbound,0,Cát Linh,19:07:42,19:08:12,30
+187,Tàu 07,Outbound,0,Cát Linh,18:56:00,18:56:00,0
+187,Tàu 07,Outbound,1,La Thành,18:57:08,18:57:50,42
+187,Tàu 07,Outbound,2,Thái Hà,18:58:56,18:59:36,40
+187,Tàu 07,Outbound,3,Láng,19:00:47,19:01:32,45
+187,Tàu 07,Outbound,4,Thượng Đình,19:02:57,19:03:40,43
+187,Tàu 07,Outbound,5,Vành Đai 3,19:04:51,19:05:31,40
+187,Tàu 07,Outbound,6,Phùng Khoang,19:06:54,19:07:36,42
+187,Tàu 07,Outbound,7,Văn Quán,19:08:49,19:09:30,41
+187,Tàu 07,Outbound,8,Hà Đông,19:10:48,19:11:28,40
+187,Tàu 07,Outbound,9,La Khê,19:12:55,19:13:37,42
+187,Tàu 07,Outbound,10,Văn Khê,19:15:10,19:15:52,42
+187,Tàu 07,Outbound,11,Yên Nghĩa,19:17:42,19:18:18,36
+188,Tàu 08,Inbound,11,Yên Nghĩa,18:56:00,18:56:00,0
+188,Tàu 08,Inbound,10,Văn Khê,18:57:49,18:58:31,42
+188,Tàu 08,Inbound,9,La Khê,19:00:04,19:00:46,42
+188,Tàu 08,Inbound,8,Hà Đông,19:02:13,19:02:53,40
+188,Tàu 08,Inbound,7,Văn Quán,19:04:11,19:04:52,41
+188,Tàu 08,Inbound,6,Phùng Khoang,19:06:05,19:06:47,42
+188,Tàu 08,Inbound,5,Vành Đai 3,19:08:10,19:08:50,40
+188,Tàu 08,Inbound,4,Thượng Đình,19:10:01,19:10:44,43
+188,Tàu 08,Inbound,3,Láng,19:12:09,19:12:54,45
+188,Tàu 08,Inbound,2,Thái Hà,19:14:05,19:14:45,40
+188,Tàu 08,Inbound,1,La Thành,19:15:51,19:16:33,42
+188,Tàu 08,Inbound,0,Cát Linh,19:17:42,19:18:12,30
+189,Tàu 09,Outbound,0,Cát Linh,19:06:00,19:06:00,0
+189,Tàu 09,Outbound,1,La Thành,19:07:08,19:07:50,42
+189,Tàu 09,Outbound,2,Thái Hà,19:08:56,19:09:36,40
+189,Tàu 09,Outbound,3,Láng,19:10:47,19:11:32,45
+189,Tàu 09,Outbound,4,Thượng Đình,19:12:57,19:13:40,43
+189,Tàu 09,Outbound,5,Vành Đai 3,19:14:51,19:15:31,40
+189,Tàu 09,Outbound,6,Phùng Khoang,19:16:54,19:17:36,42
+189,Tàu 09,Outbound,7,Văn Quán,19:18:49,19:19:30,41
+189,Tàu 09,Outbound,8,Hà Đông,19:20:48,19:21:28,40
+189,Tàu 09,Outbound,9,La Khê,19:22:55,19:23:37,42
+189,Tàu 09,Outbound,10,Văn Khê,19:25:10,19:25:52,42
+189,Tàu 09,Outbound,11,Yên Nghĩa,19:27:42,19:28:18,36
+190,Tàu 10,Inbound,11,Yên Nghĩa,19:06:00,19:06:00,0
+190,Tàu 10,Inbound,10,Văn Khê,19:07:49,19:08:31,42
+190,Tàu 10,Inbound,9,La Khê,19:10:04,19:10:46,42
+190,Tàu 10,Inbound,8,Hà Đông,19:12:13,19:12:53,40
+190,Tàu 10,Inbound,7,Văn Quán,19:14:11,19:14:52,41
+190,Tàu 10,Inbound,6,Phùng Khoang,19:16:05,19:16:47,42
+190,Tàu 10,Inbound,5,Vành Đai 3,19:18:10,19:18:50,40
+190,Tàu 10,Inbound,4,Thượng Đình,19:20:01,19:20:44,43
+190,Tàu 10,Inbound,3,Láng,19:22:09,19:22:54,45
+190,Tàu 10,Inbound,2,Thái Hà,19:24:05,19:24:45,40
+190,Tàu 10,Inbound,1,La Thành,19:25:51,19:26:33,42
+190,Tàu 10,Inbound,0,Cát Linh,19:27:42,19:28:12,30
+191,Tàu 01,Outbound,0,Cát Linh,19:16:00,19:16:00,0
+191,Tàu 01,Outbound,1,La Thành,19:17:08,19:17:50,42
+191,Tàu 01,Outbound,2,Thái Hà,19:18:56,19:19:36,40
+191,Tàu 01,Outbound,3,Láng,19:20:47,19:21:32,45
+191,Tàu 01,Outbound,4,Thượng Đình,19:22:57,19:23:40,43
+191,Tàu 01,Outbound,5,Vành Đai 3,19:24:51,19:25:31,40
+191,Tàu 01,Outbound,6,Phùng Khoang,19:26:54,19:27:36,42
+191,Tàu 01,Outbound,7,Văn Quán,19:28:49,19:29:30,41
+191,Tàu 01,Outbound,8,Hà Đông,19:30:48,19:31:28,40
+191,Tàu 01,Outbound,9,La Khê,19:32:55,19:33:37,42
+191,Tàu 01,Outbound,10,Văn Khê,19:35:10,19:35:52,42
+191,Tàu 01,Outbound,11,Yên Nghĩa,19:37:42,19:38:18,36
+192,Tàu 02,Inbound,11,Yên Nghĩa,19:16:00,19:16:00,0
+192,Tàu 02,Inbound,10,Văn Khê,19:17:49,19:18:31,42
+192,Tàu 02,Inbound,9,La Khê,19:20:04,19:20:46,42
+192,Tàu 02,Inbound,8,Hà Đông,19:22:13,19:22:53,40
+192,Tàu 02,Inbound,7,Văn Quán,19:24:11,19:24:52,41
+192,Tàu 02,Inbound,6,Phùng Khoang,19:26:05,19:26:47,42
+192,Tàu 02,Inbound,5,Vành Đai 3,19:28:10,19:28:50,40
+192,Tàu 02,Inbound,4,Thượng Đình,19:30:01,19:30:44,43
+192,Tàu 02,Inbound,3,Láng,19:32:09,19:32:54,45
+192,Tàu 02,Inbound,2,Thái Hà,19:34:05,19:34:45,40
+192,Tàu 02,Inbound,1,La Thành,19:35:51,19:36:33,42
+192,Tàu 02,Inbound,0,Cát Linh,19:37:42,19:38:12,30
+193,Tàu 03,Outbound,0,Cát Linh,19:26:00,19:26:00,0
+193,Tàu 03,Outbound,1,La Thành,19:27:08,19:27:50,42
+193,Tàu 03,Outbound,2,Thái Hà,19:28:56,19:29:36,40
+193,Tàu 03,Outbound,3,Láng,19:30:47,19:31:32,45
+193,Tàu 03,Outbound,4,Thượng Đình,19:32:57,19:33:40,43
+193,Tàu 03,Outbound,5,Vành Đai 3,19:34:51,19:35:31,40
+193,Tàu 03,Outbound,6,Phùng Khoang,19:36:54,19:37:36,42
+193,Tàu 03,Outbound,7,Văn Quán,19:38:49,19:39:30,41
+193,Tàu 03,Outbound,8,Hà Đông,19:40:48,19:41:28,40
+193,Tàu 03,Outbound,9,La Khê,19:42:55,19:43:37,42
+193,Tàu 03,Outbound,10,Văn Khê,19:45:10,19:45:52,42
+193,Tàu 03,Outbound,11,Yên Nghĩa,19:47:42,19:48:18,36
+194,Tàu 04,Inbound,11,Yên Nghĩa,19:26:00,19:26:00,0
+194,Tàu 04,Inbound,10,Văn Khê,19:27:49,19:28:31,42
+194,Tàu 04,Inbound,9,La Khê,19:30:04,19:30:46,42
+194,Tàu 04,Inbound,8,Hà Đông,19:32:13,19:32:53,40
+194,Tàu 04,Inbound,7,Văn Quán,19:34:11,19:34:52,41
+194,Tàu 04,Inbound,6,Phùng Khoang,19:36:05,19:36:47,42
+194,Tàu 04,Inbound,5,Vành Đai 3,19:38:10,19:38:50,40
+194,Tàu 04,Inbound,4,Thượng Đình,19:40:01,19:40:44,43
+194,Tàu 04,Inbound,3,Láng,19:42:09,19:42:54,45
+194,Tàu 04,Inbound,2,Thái Hà,19:44:05,19:44:45,40
+194,Tàu 04,Inbound,1,La Thành,19:45:51,19:46:33,42
+194,Tàu 04,Inbound,0,Cát Linh,19:47:42,19:48:12,30
+195,Tàu 05,Outbound,0,Cát Linh,19:36:00,19:36:00,0
+195,Tàu 05,Outbound,1,La Thành,19:37:08,19:37:50,42
+195,Tàu 05,Outbound,2,Thái Hà,19:38:56,19:39:36,40
+195,Tàu 05,Outbound,3,Láng,19:40:47,19:41:32,45
+195,Tàu 05,Outbound,4,Thượng Đình,19:42:57,19:43:40,43
+195,Tàu 05,Outbound,5,Vành Đai 3,19:44:51,19:45:31,40
+195,Tàu 05,Outbound,6,Phùng Khoang,19:46:54,19:47:36,42
+195,Tàu 05,Outbound,7,Văn Quán,19:48:49,19:49:30,41
+195,Tàu 05,Outbound,8,Hà Đông,19:50:48,19:51:28,40
+195,Tàu 05,Outbound,9,La Khê,19:52:55,19:53:37,42
+195,Tàu 05,Outbound,10,Văn Khê,19:55:10,19:55:52,42
+195,Tàu 05,Outbound,11,Yên Nghĩa,19:57:42,19:58:18,36
+196,Tàu 06,Inbound,11,Yên Nghĩa,19:36:00,19:36:00,0
+196,Tàu 06,Inbound,10,Văn Khê,19:37:49,19:38:31,42
+196,Tàu 06,Inbound,9,La Khê,19:40:04,19:40:46,42
+196,Tàu 06,Inbound,8,Hà Đông,19:42:13,19:42:53,40
+196,Tàu 06,Inbound,7,Văn Quán,19:44:11,19:44:52,41
+196,Tàu 06,Inbound,6,Phùng Khoang,19:46:05,19:46:47,42
+196,Tàu 06,Inbound,5,Vành Đai 3,19:48:10,19:48:50,40
+196,Tàu 06,Inbound,4,Thượng Đình,19:50:01,19:50:44,43
+196,Tàu 06,Inbound,3,Láng,19:52:09,19:52:54,45
+196,Tàu 06,Inbound,2,Thái Hà,19:54:05,19:54:45,40
+196,Tàu 06,Inbound,1,La Thành,19:55:51,19:56:33,42
+196,Tàu 06,Inbound,0,Cát Linh,19:57:42,19:58:12,30
+197,Tàu 07,Outbound,0,Cát Linh,19:46:00,19:46:00,0
+197,Tàu 07,Outbound,1,La Thành,19:47:08,19:47:50,42
+197,Tàu 07,Outbound,2,Thái Hà,19:48:56,19:49:36,40
+197,Tàu 07,Outbound,3,Láng,19:50:47,19:51:32,45
+197,Tàu 07,Outbound,4,Thượng Đình,19:52:57,19:53:40,43
+197,Tàu 07,Outbound,5,Vành Đai 3,19:54:51,19:55:31,40
+197,Tàu 07,Outbound,6,Phùng Khoang,19:56:54,19:57:36,42
+197,Tàu 07,Outbound,7,Văn Quán,19:58:49,19:59:30,41
+197,Tàu 07,Outbound,8,Hà Đông,20:00:48,20:01:28,40
+197,Tàu 07,Outbound,9,La Khê,20:02:55,20:03:37,42
+197,Tàu 07,Outbound,10,Văn Khê,20:05:10,20:05:52,42
+197,Tàu 07,Outbound,11,Yên Nghĩa,20:07:42,20:08:18,36
+198,Tàu 08,Inbound,11,Yên Nghĩa,19:46:00,19:46:00,0
+198,Tàu 08,Inbound,10,Văn Khê,19:47:49,19:48:31,42
+198,Tàu 08,Inbound,9,La Khê,19:50:04,19:50:46,42
+198,Tàu 08,Inbound,8,Hà Đông,19:52:13,19:52:53,40
+198,Tàu 08,Inbound,7,Văn Quán,19:54:11,19:54:52,41
+198,Tàu 08,Inbound,6,Phùng Khoang,19:56:05,19:56:47,42
+198,Tàu 08,Inbound,5,Vành Đai 3,19:58:10,19:58:50,40
+198,Tàu 08,Inbound,4,Thượng Đình,20:00:01,20:00:44,43
+198,Tàu 08,Inbound,3,Láng,20:02:09,20:02:54,45
+198,Tàu 08,Inbound,2,Thái Hà,20:04:05,20:04:45,40
+198,Tàu 08,Inbound,1,La Thành,20:05:51,20:06:33,42
+198,Tàu 08,Inbound,0,Cát Linh,20:07:42,20:08:12,30
+199,Tàu 09,Outbound,0,Cát Linh,19:56:00,19:56:00,0
+199,Tàu 09,Outbound,1,La Thành,19:57:08,19:57:50,42
+199,Tàu 09,Outbound,2,Thái Hà,19:58:56,19:59:36,40
+199,Tàu 09,Outbound,3,Láng,20:00:47,20:01:32,45
+199,Tàu 09,Outbound,4,Thượng Đình,20:02:57,20:03:40,43
+199,Tàu 09,Outbound,5,Vành Đai 3,20:04:51,20:05:31,40
+199,Tàu 09,Outbound,6,Phùng Khoang,20:06:54,20:07:36,42
+199,Tàu 09,Outbound,7,Văn Quán,20:08:49,20:09:30,41
+199,Tàu 09,Outbound,8,Hà Đông,20:10:48,20:11:28,40
+199,Tàu 09,Outbound,9,La Khê,20:12:55,20:13:37,42
+199,Tàu 09,Outbound,10,Văn Khê,20:15:10,20:15:52,42
+199,Tàu 09,Outbound,11,Yên Nghĩa,20:17:42,20:18:18,36
+200,Tàu 10,Inbound,11,Yên Nghĩa,19:56:00,19:56:00,0
+200,Tàu 10,Inbound,10,Văn Khê,19:57:49,19:58:31,42
+200,Tàu 10,Inbound,9,La Khê,20:00:04,20:00:46,42
+200,Tàu 10,Inbound,8,Hà Đông,20:02:13,20:02:53,40
+200,Tàu 10,Inbound,7,Văn Quán,20:04:11,20:04:52,41
+200,Tàu 10,Inbound,6,Phùng Khoang,20:06:05,20:06:47,42
+200,Tàu 10,Inbound,5,Vành Đai 3,20:08:10,20:08:50,40
+200,Tàu 10,Inbound,4,Thượng Đình,20:10:01,20:10:44,43
+200,Tàu 10,Inbound,3,Láng,20:12:09,20:12:54,45
+200,Tàu 10,Inbound,2,Thái Hà,20:14:05,20:14:45,40
+200,Tàu 10,Inbound,1,La Thành,20:15:51,20:16:33,42
+200,Tàu 10,Inbound,0,Cát Linh,20:17:42,20:18:12,30
+201,Tàu 01,Outbound,0,Cát Linh,20:06:00,20:06:00,0
+201,Tàu 01,Outbound,1,La Thành,20:07:08,20:07:50,42
+201,Tàu 01,Outbound,2,Thái Hà,20:08:56,20:09:36,40
+201,Tàu 01,Outbound,3,Láng,20:10:47,20:11:32,45
+201,Tàu 01,Outbound,4,Thượng Đình,20:12:57,20:13:40,43
+201,Tàu 01,Outbound,5,Vành Đai 3,20:14:51,20:15:31,40
+201,Tàu 01,Outbound,6,Phùng Khoang,20:16:54,20:17:36,42
+201,Tàu 01,Outbound,7,Văn Quán,20:18:49,20:19:30,41
+201,Tàu 01,Outbound,8,Hà Đông,20:20:48,20:21:28,40
+201,Tàu 01,Outbound,9,La Khê,20:22:55,20:23:37,42
+201,Tàu 01,Outbound,10,Văn Khê,20:25:10,20:25:52,42
+201,Tàu 01,Outbound,11,Yên Nghĩa,20:27:42,20:28:18,36
+202,Tàu 02,Inbound,11,Yên Nghĩa,20:06:00,20:06:00,0
+202,Tàu 02,Inbound,10,Văn Khê,20:07:49,20:08:31,42
+202,Tàu 02,Inbound,9,La Khê,20:10:04,20:10:46,42
+202,Tàu 02,Inbound,8,Hà Đông,20:12:13,20:12:53,40
+202,Tàu 02,Inbound,7,Văn Quán,20:14:11,20:14:52,41
+202,Tàu 02,Inbound,6,Phùng Khoang,20:16:05,20:16:47,42
+202,Tàu 02,Inbound,5,Vành Đai 3,20:18:10,20:18:50,40
+202,Tàu 02,Inbound,4,Thượng Đình,20:20:01,20:20:44,43
+202,Tàu 02,Inbound,3,Láng,20:22:09,20:22:54,45
+202,Tàu 02,Inbound,2,Thái Hà,20:24:05,20:24:45,40
+202,Tàu 02,Inbound,1,La Thành,20:25:51,20:26:33,42
+202,Tàu 02,Inbound,0,Cát Linh,20:27:42,20:28:12,30
+203,Tàu 03,Outbound,0,Cát Linh,20:16:00,20:16:00,0
+203,Tàu 03,Outbound,1,La Thành,20:17:08,20:17:50,42
+203,Tàu 03,Outbound,2,Thái Hà,20:18:56,20:19:36,40
+203,Tàu 03,Outbound,3,Láng,20:20:47,20:21:32,45
+203,Tàu 03,Outbound,4,Thượng Đình,20:22:57,20:23:40,43
+203,Tàu 03,Outbound,5,Vành Đai 3,20:24:51,20:25:31,40
+203,Tàu 03,Outbound,6,Phùng Khoang,20:26:54,20:27:36,42
+203,Tàu 03,Outbound,7,Văn Quán,20:28:49,20:29:30,41
+203,Tàu 03,Outbound,8,Hà Đông,20:30:48,20:31:28,40
+203,Tàu 03,Outbound,9,La Khê,20:32:55,20:33:37,42
+203,Tàu 03,Outbound,10,Văn Khê,20:35:10,20:35:52,42
+203,Tàu 03,Outbound,11,Yên Nghĩa,20:37:42,20:38:18,36
+204,Tàu 04,Inbound,11,Yên Nghĩa,20:16:00,20:16:00,0
+204,Tàu 04,Inbound,10,Văn Khê,20:17:49,20:18:31,42
+204,Tàu 04,Inbound,9,La Khê,20:20:04,20:20:46,42
+204,Tàu 04,Inbound,8,Hà Đông,20:22:13,20:22:53,40
+204,Tàu 04,Inbound,7,Văn Quán,20:24:11,20:24:52,41
+204,Tàu 04,Inbound,6,Phùng Khoang,20:26:05,20:26:47,42
+204,Tàu 04,Inbound,5,Vành Đai 3,20:28:10,20:28:50,40
+204,Tàu 04,Inbound,4,Thượng Đình,20:30:01,20:30:44,43
+204,Tàu 04,Inbound,3,Láng,20:32:09,20:32:54,45
+204,Tàu 04,Inbound,2,Thái Hà,20:34:05,20:34:45,40
+204,Tàu 04,Inbound,1,La Thành,20:35:51,20:36:33,42
+204,Tàu 04,Inbound,0,Cát Linh,20:37:42,20:38:12,30
+205,Tàu 05,Outbound,0,Cát Linh,20:26:00,20:26:00,0
+205,Tàu 05,Outbound,1,La Thành,20:27:08,20:27:50,42
+205,Tàu 05,Outbound,2,Thái Hà,20:28:56,20:29:36,40
+205,Tàu 05,Outbound,3,Láng,20:30:47,20:31:32,45
+205,Tàu 05,Outbound,4,Thượng Đình,20:32:57,20:33:40,43
+205,Tàu 05,Outbound,5,Vành Đai 3,20:34:51,20:35:31,40
+205,Tàu 05,Outbound,6,Phùng Khoang,20:36:54,20:37:36,42
+205,Tàu 05,Outbound,7,Văn Quán,20:38:49,20:39:30,41
+205,Tàu 05,Outbound,8,Hà Đông,20:40:48,20:41:28,40
+205,Tàu 05,Outbound,9,La Khê,20:42:55,20:43:37,42
+205,Tàu 05,Outbound,10,Văn Khê,20:45:10,20:45:52,42
+205,Tàu 05,Outbound,11,Yên Nghĩa,20:47:42,20:48:18,36
+206,Tàu 06,Inbound,11,Yên Nghĩa,20:26:00,20:26:00,0
+206,Tàu 06,Inbound,10,Văn Khê,20:27:49,20:28:31,42
+206,Tàu 06,Inbound,9,La Khê,20:30:04,20:30:46,42
+206,Tàu 06,Inbound,8,Hà Đông,20:32:13,20:32:53,40
+206,Tàu 06,Inbound,7,Văn Quán,20:34:11,20:34:52,41
+206,Tàu 06,Inbound,6,Phùng Khoang,20:36:05,20:36:47,42
+206,Tàu 06,Inbound,5,Vành Đai 3,20:38:10,20:38:50,40
+206,Tàu 06,Inbound,4,Thượng Đình,20:40:01,20:40:44,43
+206,Tàu 06,Inbound,3,Láng,20:42:09,20:42:54,45
+206,Tàu 06,Inbound,2,Thái Hà,20:44:05,20:44:45,40
+206,Tàu 06,Inbound,1,La Thành,20:45:51,20:46:33,42
+206,Tàu 06,Inbound,0,Cát Linh,20:47:42,20:48:12,30
+207,Tàu 07,Outbound,0,Cát Linh,20:36:00,20:36:00,0
+207,Tàu 07,Outbound,1,La Thành,20:37:08,20:37:50,42
+207,Tàu 07,Outbound,2,Thái Hà,20:38:56,20:39:36,40
+207,Tàu 07,Outbound,3,Láng,20:40:47,20:41:32,45
+207,Tàu 07,Outbound,4,Thượng Đình,20:42:57,20:43:40,43
+207,Tàu 07,Outbound,5,Vành Đai 3,20:44:51,20:45:31,40
+207,Tàu 07,Outbound,6,Phùng Khoang,20:46:54,20:47:36,42
+207,Tàu 07,Outbound,7,Văn Quán,20:48:49,20:49:30,41
+207,Tàu 07,Outbound,8,Hà Đông,20:50:48,20:51:28,40
+207,Tàu 07,Outbound,9,La Khê,20:52:55,20:53:37,42
+207,Tàu 07,Outbound,10,Văn Khê,20:55:10,20:55:52,42
+207,Tàu 07,Outbound,11,Yên Nghĩa,20:57:42,20:58:18,36
+208,Tàu 08,Inbound,11,Yên Nghĩa,20:36:00,20:36:00,0
+208,Tàu 08,Inbound,10,Văn Khê,20:37:49,20:38:31,42
+208,Tàu 08,Inbound,9,La Khê,20:40:04,20:40:46,42
+208,Tàu 08,Inbound,8,Hà Đông,20:42:13,20:42:53,40
+208,Tàu 08,Inbound,7,Văn Quán,20:44:11,20:44:52,41
+208,Tàu 08,Inbound,6,Phùng Khoang,20:46:05,20:46:47,42
+208,Tàu 08,Inbound,5,Vành Đai 3,20:48:10,20:48:50,40
+208,Tàu 08,Inbound,4,Thượng Đình,20:50:01,20:50:44,43
+208,Tàu 08,Inbound,3,Láng,20:52:09,20:52:54,45
+208,Tàu 08,Inbound,2,Thái Hà,20:54:05,20:54:45,40
+208,Tàu 08,Inbound,1,La Thành,20:55:51,20:56:33,42
+208,Tàu 08,Inbound,0,Cát Linh,20:57:42,20:58:12,30
+209,Tàu 09,Outbound,0,Cát Linh,20:46:00,20:46:00,0
+209,Tàu 09,Outbound,1,La Thành,20:47:08,20:47:50,42
+209,Tàu 09,Outbound,2,Thái Hà,20:48:56,20:49:36,40
+209,Tàu 09,Outbound,3,Láng,20:50:47,20:51:32,45
+209,Tàu 09,Outbound,4,Thượng Đình,20:52:57,20:53:40,43
+209,Tàu 09,Outbound,5,Vành Đai 3,20:54:51,20:55:31,40
+209,Tàu 09,Outbound,6,Phùng Khoang,20:56:54,20:57:36,42
+209,Tàu 09,Outbound,7,Văn Quán,20:58:49,20:59:30,41
+209,Tàu 09,Outbound,8,Hà Đông,21:00:48,21:01:28,40
+209,Tàu 09,Outbound,9,La Khê,21:02:55,21:03:37,42
+209,Tàu 09,Outbound,10,Văn Khê,21:05:10,21:05:52,42
+209,Tàu 09,Outbound,11,Yên Nghĩa,21:07:42,21:08:18,36
+210,Tàu 10,Inbound,11,Yên Nghĩa,20:46:00,20:46:00,0
+210,Tàu 10,Inbound,10,Văn Khê,20:47:49,20:48:31,42
+210,Tàu 10,Inbound,9,La Khê,20:50:04,20:50:46,42
+210,Tàu 10,Inbound,8,Hà Đông,20:52:13,20:52:53,40
+210,Tàu 10,Inbound,7,Văn Quán,20:54:11,20:54:52,41
+210,Tàu 10,Inbound,6,Phùng Khoang,20:56:05,20:56:47,42
+210,Tàu 10,Inbound,5,Vành Đai 3,20:58:10,20:58:50,40
+210,Tàu 10,Inbound,4,Thượng Đình,21:00:01,21:00:44,43
+210,Tàu 10,Inbound,3,Láng,21:02:09,21:02:54,45
+210,Tàu 10,Inbound,2,Thái Hà,21:04:05,21:04:45,40
+210,Tàu 10,Inbound,1,La Thành,21:05:51,21:06:33,42
+210,Tàu 10,Inbound,0,Cát Linh,21:07:42,21:08:12,30
+211,Tàu 01,Outbound,0,Cát Linh,20:56:00,20:56:00,0
+211,Tàu 01,Outbound,1,La Thành,20:57:08,20:57:50,42
+211,Tàu 01,Outbound,2,Thái Hà,20:58:56,20:59:36,40
+211,Tàu 01,Outbound,3,Láng,21:00:47,21:01:32,45
+211,Tàu 01,Outbound,4,Thượng Đình,21:02:57,21:03:40,43
+211,Tàu 01,Outbound,5,Vành Đai 3,21:04:51,21:05:31,40
+211,Tàu 01,Outbound,6,Phùng Khoang,21:06:54,21:07:36,42
+211,Tàu 01,Outbound,7,Văn Quán,21:08:49,21:09:30,41
+211,Tàu 01,Outbound,8,Hà Đông,21:10:48,21:11:28,40
+211,Tàu 01,Outbound,9,La Khê,21:12:55,21:13:37,42
+211,Tàu 01,Outbound,10,Văn Khê,21:15:10,21:15:52,42
+211,Tàu 01,Outbound,11,Yên Nghĩa,21:17:42,21:18:18,36
+212,Tàu 02,Inbound,11,Yên Nghĩa,20:56:00,20:56:00,0
+212,Tàu 02,Inbound,10,Văn Khê,20:57:49,20:58:31,42
+212,Tàu 02,Inbound,9,La Khê,21:00:04,21:00:46,42
+212,Tàu 02,Inbound,8,Hà Đông,21:02:13,21:02:53,40
+212,Tàu 02,Inbound,7,Văn Quán,21:04:11,21:04:52,41
+212,Tàu 02,Inbound,6,Phùng Khoang,21:06:05,21:06:47,42
+212,Tàu 02,Inbound,5,Vành Đai 3,21:08:10,21:08:50,40
+212,Tàu 02,Inbound,4,Thượng Đình,21:10:01,21:10:44,43
+212,Tàu 02,Inbound,3,Láng,21:12:09,21:12:54,45
+212,Tàu 02,Inbound,2,Thái Hà,21:14:05,21:14:45,40
+212,Tàu 02,Inbound,1,La Thành,21:15:51,21:16:33,42
+212,Tàu 02,Inbound,0,Cát Linh,21:17:42,21:18:12,30
+213,Tàu 03,Outbound,0,Cát Linh,21:06:00,21:06:00,0
+213,Tàu 03,Outbound,1,La Thành,21:07:08,21:07:50,42
+213,Tàu 03,Outbound,2,Thái Hà,21:08:56,21:09:36,40
+213,Tàu 03,Outbound,3,Láng,21:10:47,21:11:32,45
+213,Tàu 03,Outbound,4,Thượng Đình,21:12:57,21:13:40,43
+213,Tàu 03,Outbound,5,Vành Đai 3,21:14:51,21:15:31,40
+213,Tàu 03,Outbound,6,Phùng Khoang,21:16:54,21:17:36,42
+213,Tàu 03,Outbound,7,Văn Quán,21:18:49,21:19:30,41
+213,Tàu 03,Outbound,8,Hà Đông,21:20:48,21:21:28,40
+213,Tàu 03,Outbound,9,La Khê,21:22:55,21:23:37,42
+213,Tàu 03,Outbound,10,Văn Khê,21:25:10,21:25:52,42
+213,Tàu 03,Outbound,11,Yên Nghĩa,21:27:42,21:28:18,36
+214,Tàu 04,Inbound,11,Yên Nghĩa,21:06:00,21:06:00,0
+214,Tàu 04,Inbound,10,Văn Khê,21:07:49,21:08:31,42
+214,Tàu 04,Inbound,9,La Khê,21:10:04,21:10:46,42
+214,Tàu 04,Inbound,8,Hà Đông,21:12:13,21:12:53,40
+214,Tàu 04,Inbound,7,Văn Quán,21:14:11,21:14:52,41
+214,Tàu 04,Inbound,6,Phùng Khoang,21:16:05,21:16:47,42
+214,Tàu 04,Inbound,5,Vành Đai 3,21:18:10,21:18:50,40
+214,Tàu 04,Inbound,4,Thượng Đình,21:20:01,21:20:44,43
+214,Tàu 04,Inbound,3,Láng,21:22:09,21:22:54,45
+214,Tàu 04,Inbound,2,Thái Hà,21:24:05,21:24:45,40
+214,Tàu 04,Inbound,1,La Thành,21:25:51,21:26:33,42
+214,Tàu 04,Inbound,0,Cát Linh,21:27:42,21:28:12,30
+215,Tàu 05,Outbound,0,Cát Linh,21:16:00,21:16:00,0
+215,Tàu 05,Outbound,1,La Thành,21:17:08,21:17:50,42
+215,Tàu 05,Outbound,2,Thái Hà,21:18:56,21:19:36,40
+215,Tàu 05,Outbound,3,Láng,21:20:47,21:21:32,45
+215,Tàu 05,Outbound,4,Thượng Đình,21:22:57,21:23:40,43
+215,Tàu 05,Outbound,5,Vành Đai 3,21:24:51,21:25:31,40
+215,Tàu 05,Outbound,6,Phùng Khoang,21:26:54,21:27:36,42
+215,Tàu 05,Outbound,7,Văn Quán,21:28:49,21:29:30,41
+215,Tàu 05,Outbound,8,Hà Đông,21:30:48,21:31:28,40
+215,Tàu 05,Outbound,9,La Khê,21:32:55,21:33:37,42
+215,Tàu 05,Outbound,10,Văn Khê,21:35:10,21:35:52,42
+215,Tàu 05,Outbound,11,Yên Nghĩa,21:37:42,21:38:18,36
+216,Tàu 06,Inbound,11,Yên Nghĩa,21:16:00,21:16:00,0
+216,Tàu 06,Inbound,10,Văn Khê,21:17:49,21:18:31,42
+216,Tàu 06,Inbound,9,La Khê,21:20:04,21:20:46,42
+216,Tàu 06,Inbound,8,Hà Đông,21:22:13,21:22:53,40
+216,Tàu 06,Inbound,7,Văn Quán,21:24:11,21:24:52,41
+216,Tàu 06,Inbound,6,Phùng Khoang,21:26:05,21:26:47,42
+216,Tàu 06,Inbound,5,Vành Đai 3,21:28:10,21:28:50,40
+216,Tàu 06,Inbound,4,Thượng Đình,21:30:01,21:30:44,43
+216,Tàu 06,Inbound,3,Láng,21:32:09,21:32:54,45
+216,Tàu 06,Inbound,2,Thái Hà,21:34:05,21:34:45,40
+216,Tàu 06,Inbound,1,La Thành,21:35:51,21:36:33,42
+216,Tàu 06,Inbound,0,Cát Linh,21:37:42,21:38:12,30
+217,Tàu 07,Outbound,0,Cát Linh,21:26:00,21:26:00,0
+217,Tàu 07,Outbound,1,La Thành,21:27:08,21:27:50,42
+217,Tàu 07,Outbound,2,Thái Hà,21:28:56,21:29:36,40
+217,Tàu 07,Outbound,3,Láng,21:30:47,21:31:32,45
+217,Tàu 07,Outbound,4,Thượng Đình,21:32:57,21:33:40,43
+217,Tàu 07,Outbound,5,Vành Đai 3,21:34:51,21:35:31,40
+217,Tàu 07,Outbound,6,Phùng Khoang,21:36:54,21:37:36,42
+217,Tàu 07,Outbound,7,Văn Quán,21:38:49,21:39:30,41
+217,Tàu 07,Outbound,8,Hà Đông,21:40:48,21:41:28,40
+217,Tàu 07,Outbound,9,La Khê,21:42:55,21:43:37,42
+217,Tàu 07,Outbound,10,Văn Khê,21:45:10,21:45:52,42
+217,Tàu 07,Outbound,11,Yên Nghĩa,21:47:42,21:48:18,36
+218,Tàu 08,Inbound,11,Yên Nghĩa,21:26:00,21:26:00,0
+218,Tàu 08,Inbound,10,Văn Khê,21:27:49,21:28:31,42
+218,Tàu 08,Inbound,9,La Khê,21:30:04,21:30:46,42
+218,Tàu 08,Inbound,8,Hà Đông,21:32:13,21:32:53,40
+218,Tàu 08,Inbound,7,Văn Quán,21:34:11,21:34:52,41
+218,Tàu 08,Inbound,6,Phùng Khoang,21:36:05,21:36:47,42
+218,Tàu 08,Inbound,5,Vành Đai 3,21:38:10,21:38:50,40
+218,Tàu 08,Inbound,4,Thượng Đình,21:40:01,21:40:44,43
+218,Tàu 08,Inbound,3,Láng,21:42:09,21:42:54,45
+218,Tàu 08,Inbound,2,Thái Hà,21:44:05,21:44:45,40
+218,Tàu 08,Inbound,1,La Thành,21:45:51,21:46:33,42
+218,Tàu 08,Inbound,0,Cát Linh,21:47:42,21:48:12,30
+219,Tàu 09,Outbound,0,Cát Linh,21:36:00,21:36:00,0
+219,Tàu 09,Outbound,1,La Thành,21:37:08,21:37:50,42
+219,Tàu 09,Outbound,2,Thái Hà,21:38:56,21:39:36,40
+219,Tàu 09,Outbound,3,Láng,21:40:47,21:41:32,45
+219,Tàu 09,Outbound,4,Thượng Đình,21:42:57,21:43:40,43
+219,Tàu 09,Outbound,5,Vành Đai 3,21:44:51,21:45:31,40
+219,Tàu 09,Outbound,6,Phùng Khoang,21:46:54,21:47:36,42
+219,Tàu 09,Outbound,7,Văn Quán,21:48:49,21:49:30,41
+219,Tàu 09,Outbound,8,Hà Đông,21:50:48,21:51:28,40
+219,Tàu 09,Outbound,9,La Khê,21:52:55,21:53:37,42
+219,Tàu 09,Outbound,10,Văn Khê,21:55:10,21:55:52,42
+219,Tàu 09,Outbound,11,Yên Nghĩa,21:57:42,21:58:18,36
+220,Tàu 10,Inbound,11,Yên Nghĩa,21:36:00,21:36:00,0
+220,Tàu 10,Inbound,10,Văn Khê,21:37:49,21:38:31,42
+220,Tàu 10,Inbound,9,La Khê,21:40:04,21:40:46,42
+220,Tàu 10,Inbound,8,Hà Đông,21:42:13,21:42:53,40
+220,Tàu 10,Inbound,7,Văn Quán,21:44:11,21:44:52,41
+220,Tàu 10,Inbound,6,Phùng Khoang,21:46:05,21:46:47,42
+220,Tàu 10,Inbound,5,Vành Đai 3,21:48:10,21:48:50,40
+220,Tàu 10,Inbound,4,Thượng Đình,21:50:01,21:50:44,43
+220,Tàu 10,Inbound,3,Láng,21:52:09,21:52:54,45
+220,Tàu 10,Inbound,2,Thái Hà,21:54:05,21:54:45,40
+220,Tàu 10,Inbound,1,La Thành,21:55:51,21:56:33,42
+220,Tàu 10,Inbound,0,Cát Linh,21:57:42,21:58:12,30
+221,Tàu 01,Outbound,0,Cát Linh,21:46:00,21:46:00,0
+221,Tàu 01,Outbound,1,La Thành,21:47:08,21:47:50,42
+221,Tàu 01,Outbound,2,Thái Hà,21:48:56,21:49:36,40
+221,Tàu 01,Outbound,3,Láng,21:50:47,21:51:32,45
+221,Tàu 01,Outbound,4,Thượng Đình,21:52:57,21:53:40,43
+221,Tàu 01,Outbound,5,Vành Đai 3,21:54:51,21:55:31,40
+221,Tàu 01,Outbound,6,Phùng Khoang,21:56:54,21:57:36,42
+221,Tàu 01,Outbound,7,Văn Quán,21:58:49,21:59:30,41
+221,Tàu 01,Outbound,8,Hà Đông,22:00:48,22:01:28,40
+221,Tàu 01,Outbound,9,La Khê,22:02:55,22:03:37,42
+221,Tàu 01,Outbound,10,Văn Khê,22:05:10,22:05:52,42
+221,Tàu 01,Outbound,11,Yên Nghĩa,22:07:42,22:08:18,36
+222,Tàu 02,Inbound,11,Yên Nghĩa,21:46:00,21:46:00,0
+222,Tàu 02,Inbound,10,Văn Khê,21:47:49,21:48:31,42
+222,Tàu 02,Inbound,9,La Khê,21:50:04,21:50:46,42
+222,Tàu 02,Inbound,8,Hà Đông,21:52:13,21:52:53,40
+222,Tàu 02,Inbound,7,Văn Quán,21:54:11,21:54:52,41
+222,Tàu 02,Inbound,6,Phùng Khoang,21:56:05,21:56:47,42
+222,Tàu 02,Inbound,5,Vành Đai 3,21:58:10,21:58:50,40
+222,Tàu 02,Inbound,4,Thượng Đình,22:00:01,22:00:44,43
+222,Tàu 02,Inbound,3,Láng,22:02:09,22:02:54,45
+222,Tàu 02,Inbound,2,Thái Hà,22:04:05,22:04:45,40
+222,Tàu 02,Inbound,1,La Thành,22:05:51,22:06:33,42
+222,Tàu 02,Inbound,0,Cát Linh,22:07:42,22:08:12,30
+223,Tàu 03,Outbound,0,Cát Linh,21:56:00,21:56:00,0
+223,Tàu 03,Outbound,1,La Thành,21:57:08,21:57:50,42
+223,Tàu 03,Outbound,2,Thái Hà,21:58:56,21:59:36,40
+223,Tàu 03,Outbound,3,Láng,22:00:47,22:01:32,45
+223,Tàu 03,Outbound,4,Thượng Đình,22:02:57,22:03:40,43
+223,Tàu 03,Outbound,5,Vành Đai 3,22:04:51,22:05:31,40
+223,Tàu 03,Outbound,6,Phùng Khoang,22:06:54,22:07:36,42
+223,Tàu 03,Outbound,7,Văn Quán,22:08:49,22:09:30,41
+223,Tàu 03,Outbound,8,Hà Đông,22:10:48,22:11:28,40
+223,Tàu 03,Outbound,9,La Khê,22:12:55,22:13:37,42
+223,Tàu 03,Outbound,10,Văn Khê,22:15:10,22:15:52,42
+223,Tàu 03,Outbound,11,Yên Nghĩa,22:17:42,22:18:18,36
+224,Tàu 04,Inbound,11,Yên Nghĩa,21:56:00,21:56:00,0
+224,Tàu 04,Inbound,10,Văn Khê,21:57:49,21:58:31,42
+224,Tàu 04,Inbound,9,La Khê,22:00:04,22:00:46,42
+224,Tàu 04,Inbound,8,Hà Đông,22:02:13,22:02:53,40
+224,Tàu 04,Inbound,7,Văn Quán,22:04:11,22:04:52,41
+224,Tàu 04,Inbound,6,Phùng Khoang,22:06:05,22:06:47,42
+224,Tàu 04,Inbound,5,Vành Đai 3,22:08:10,22:08:50,40
+224,Tàu 04,Inbound,4,Thượng Đình,22:10:01,22:10:44,43
+224,Tàu 04,Inbound,3,Láng,22:12:09,22:12:54,45
+224,Tàu 04,Inbound,2,Thái Hà,22:14:05,22:14:45,40
+224,Tàu 04,Inbound,1,La Thành,22:15:51,22:16:33,42
+224,Tàu 04,Inbound,0,Cát Linh,22:17:42,22:18:12,30
